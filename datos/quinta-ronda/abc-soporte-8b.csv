@@ -1,0 +1,31 @@
+caso,sitio,sitio_inyectado,soporte,grado,mascaras_anf,orden_entradas,fuera_ventana,pines_originales,productos_verificados
+filas_8_producto_atasco_01,n0042,n0042,a2 b5,2,3,a2 b5,a2,1,65536
+filas_8_producto_atasco_02,n0035,n0035,a3 b4,2,3,a3 b4,a3,1,65536
+filas_8_producto_atasco_03,n0045,n0045,a5 b5,2,3,a5 b5,a5,1,65536
+filas_8_producto_atasco_04,n0002,n0002,a2 b0,2,3,a2 b0,a2,1,65536
+filas_8_producto_atasco_05,n0029,n0029,a5 b3,2,3,a5 b3,a5,1,65536
+filas_8_producto_reconexion_04,n0034,n0034,a2 b4,2,3,a2 b4,a2,1,65536
+filas_8_producto_reconexion_05,n0033,n0033,a1 b4,2,3,a1 b4,a1,1,65536
+filas_8_reduccion_atasco_05,n0492,n0494,n0048 n0415,1,1 2,n0048 n0415,n0048 n0415,0,65536
+filas_8_reduccion_atasco_06,n0169,n0169,n0019 n0090,1,1 2,n0019 n0090,n0019 n0090,1,65536
+filas_8_reduccion_reconexion_01,n0408,n0409,n0330,1,1,n0330,n0330,0,65536
+filas_8_reduccion_reconexion_02,n0165,n0165,n0163 n0164,1,1 2,n0163 n0164,n0163,1,65536
+filas_8_final_atasco_01,n0604,n0604,n0061 n0525,1,1 2,n0061 n0525,n0061 n0525,1,65536
+filas_8_final_atasco_05,n0614,n0614,n0063 n0533,1,1 2,n0063 n0533,n0063 n0533,0,65536
+filas_8_final_reconexion_03,n0584,n0584,n0057 n0505,1,1 2,n0057 n0505,n0057,1,65536
+filas_8_final_reconexion_04,n0597,n0597,n0593 n0594,2,3,n0593 n0594,n0593,1,65536
+filas_8_final_reconexion_05,n0609,n0609,n0062 n0530,1,1 2,n0062 n0530,n0062,1,65536
+wallace_8_producto_atasco_01,n0061,n0061,a5 b7,2,3,a5 b7,a5,1,65536
+wallace_8_producto_atasco_02,n0036,n0036,a4 b4,2,3,a4 b4,a4,1,65536
+wallace_8_producto_atasco_03,n0015,n0015,a7 b1,2,3,a7 b1,a7,1,65536
+wallace_8_producto_atasco_04,n0055,n0055,a7 b6,2,3,a7 b6,a7,1,65536
+wallace_8_producto_atasco_05,n0050,n0050,a2 b6,2,3,a2 b6,a2,1,65536
+wallace_8_producto_reconexion_02,n0050,n0050,a2 b6,2,3,a2 b6,a2,1,65536
+wallace_8_producto_reconexion_03,n0057,n0057,a1 b7,2,3,a1 b7,a1,1,65536
+wallace_8_producto_reconexion_04,n0014,n0014,a6 b1,2,3,a6 b1,a6,1,65536
+wallace_8_reduccion_atasco_05,n0259,n0259,n0218 n0220,1,1 2,n0218 n0220,n0218 n0220,1,65536
+wallace_8_reduccion_reconexion_02,n0248,n0248,n0183 n0223 n0244,2,1 5 6,n0183 n0223 n0244,n0183,0,65536
+wallace_8_final_atasco_05,n0335,n0335,n0333 n0334,1,1 2,n0333 n0334,n0333,1,65536
+wallace_8_final_reconexion_02,n0335,n0335,n0333 n0334,1,1 2,n0333 n0334,n0333,1,65536
+wallace_8_final_reconexion_04,n0297,n0297,n0200 n0295,2,1 3,n0200 n0295,n0295,0,65536
+wallace_8_final_reconexion_06,n0305,n0305,n0255 n0302,1,1 2,n0255 n0302,n0302,0,65536

@@ -1,0 +1,23 @@
+{
+ "caso": "filas_16_final_reconexion_03",
+ "adapter": 6,
+ "estado": "agotada",
+ "segundos": 0.264,
+ "intentos": [
+  {
+   "site": "n2601",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n2602",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n2603",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  }
+ ]
+}

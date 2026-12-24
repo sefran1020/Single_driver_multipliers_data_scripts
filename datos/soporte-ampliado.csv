@@ -1,0 +1,1081 @@
+caso,sitio,limite,senales,coef
+filas_8_producto_sustitucion_01,n0013,4,a5 b1 a4 n0012,
+filas_8_producto_sustitucion_01,n0013,8,a5 b1 a4 n0012 a3 n0011 a2 n0010,
+filas_8_producto_sustitucion_01,n0013,16,a5 b1 a4 n0012 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7 b0 n0007 a6,
+filas_8_producto_sustitucion_01,n0014,4,a6 b1 a5 n0013,
+filas_8_producto_sustitucion_01,n0014,8,a6 b1 a5 n0013 a4 n0012 a3 n0011,
+filas_8_producto_sustitucion_01,n0014,16,a6 b1 a5 n0013 a4 n0012 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7 b0,
+filas_8_producto_sustitucion_01,n0015,4,a7 b1 a6 n0014,32
+filas_8_producto_sustitucion_01,n0015,8,a7 b1 a6 n0014 a5 n0013 a4 n0012,512
+filas_8_producto_sustitucion_01,n0015,16,a7 b1 a6 n0014 a5 n0013 a4 n0012 a3 n0011 a2 n0010 a1 n0009 a0 n0008,131072
+filas_8_producto_sustitucion_02,n0051,4,a3 b6 a2 n0050,32
+filas_8_producto_sustitucion_02,n0051,8,a3 b6 a2 n0050 a1 n0049 a0 n0048,512
+filas_8_producto_sustitucion_02,n0051,16,a3 b6 a2 n0050 a1 n0049 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045 a4,131072
+filas_8_producto_sustitucion_02,n0052,4,a4 b6 a3 n0051,
+filas_8_producto_sustitucion_02,n0052,8,a4 b6 a3 n0051 a2 n0050 a1 n0049,
+filas_8_producto_sustitucion_02,n0052,16,a4 b6 a3 n0051 a2 n0050 a1 n0049 a0 n0048 a7 b5 n0047 a6 n0046 a5,
+filas_8_producto_sustitucion_02,n0053,4,a5 b6 a4 n0052,
+filas_8_producto_sustitucion_02,n0053,8,a5 b6 a4 n0052 a3 n0051 a2 n0050,
+filas_8_producto_sustitucion_02,n0053,16,a5 b6 a4 n0052 a3 n0051 a2 n0050 a1 n0049 a0 n0048 a7 b5 n0047 a6,
+filas_8_producto_sustitucion_03,n0011,4,a3 b1 a2 n0010,
+filas_8_producto_sustitucion_03,n0011,8,a3 b1 a2 n0010 a1 n0009 a0 n0008,
+filas_8_producto_sustitucion_03,n0011,16,a3 b1 a2 n0010 a1 n0009 a0 n0008 a7 b0 n0007 a6 n0006 a5 n0005 a4,
+filas_8_producto_sustitucion_03,n0012,4,a4 b1 a3 n0011,32
+filas_8_producto_sustitucion_03,n0012,8,a4 b1 a3 n0011 a2 n0010 a1 n0009,512
+filas_8_producto_sustitucion_03,n0012,16,a4 b1 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7 b0 n0007 a6 n0006 a5,131072
+filas_8_producto_sustitucion_03,n0013,4,a5 b1 a4 n0012,
+filas_8_producto_sustitucion_03,n0013,8,a5 b1 a4 n0012 a3 n0011 a2 n0010,
+filas_8_producto_sustitucion_03,n0013,16,a5 b1 a4 n0012 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7 b0 n0007 a6,
+filas_8_producto_sustitucion_04,n0016,4,a0 b2 a7 b1,32
+filas_8_producto_sustitucion_04,n0016,8,a0 b2 a7 b1 n0015 a6 n0014 a5,512
+filas_8_producto_sustitucion_04,n0016,16,a0 b2 a7 b1 n0015 a6 n0014 a5 n0013 a4 n0012 a3 n0011 a2 n0010 a1,131072
+filas_8_producto_sustitucion_04,n0017,4,a1 b2 a0 n0016,
+filas_8_producto_sustitucion_04,n0017,8,a1 b2 a0 n0016 a7 b1 n0015 a6,
+filas_8_producto_sustitucion_04,n0017,16,a1 b2 a0 n0016 a7 b1 n0015 a6 n0014 a5 n0013 a4 n0012 a3 n0011 a2,
+filas_8_producto_sustitucion_04,n0018,4,a2 b2 a1 n0017,
+filas_8_producto_sustitucion_04,n0018,8,a2 b2 a1 n0017 a0 n0016 a7 b1,
+filas_8_producto_sustitucion_04,n0018,16,a2 b2 a1 n0017 a0 n0016 a7 b1 n0015 a6 n0014 a5 n0013 a4 n0012 a3,
+filas_8_producto_sustitucion_05,n0042,4,a2 b5 a1 n0041,
+filas_8_producto_sustitucion_05,n0042,8,a2 b5 a1 n0041 a0 n0040 a7 b4,
+filas_8_producto_sustitucion_05,n0042,16,a2 b5 a1 n0041 a0 n0040 a7 b4 n0039 a6 n0038 a5 n0037 a4 n0036 a3,
+filas_8_producto_sustitucion_05,n0043,4,a3 b5 a2 n0042,32
+filas_8_producto_sustitucion_05,n0043,8,a3 b5 a2 n0042 a1 n0041 a0 n0040,512
+filas_8_producto_sustitucion_05,n0043,16,a3 b5 a2 n0042 a1 n0041 a0 n0040 a7 b4 n0039 a6 n0038 a5 n0037 a4,131072
+filas_8_producto_sustitucion_05,n0044,4,a4 b5 a3 n0043,
+filas_8_producto_sustitucion_05,n0044,8,a4 b5 a3 n0043 a2 n0042 a1 n0041,
+filas_8_producto_sustitucion_05,n0044,16,a4 b5 a3 n0043 a2 n0042 a1 n0041 a0 n0040 a7 b4 n0039 a6 n0038 a5,
+filas_8_producto_atasco_01,n0041,4,a1 b5 a0 n0040,
+filas_8_producto_atasco_01,n0041,8,a1 b5 a0 n0040 a7 b4 n0039 a6,
+filas_8_producto_atasco_01,n0041,16,a1 b5 a0 n0040 a7 b4 n0039 a6 n0038 a5 n0037 a4 n0036 a3 n0035 a2,
+filas_8_producto_atasco_01,n0042,4,a1 b5 n0041 a0,
+filas_8_producto_atasco_01,n0042,8,a1 b5 n0041 a0 n0040 a7 b4 n0039,
+filas_8_producto_atasco_01,n0042,16,a1 b5 n0041 a0 n0040 a7 b4 n0039 a6 n0038 a5 n0037 a4 n0036 a3 n0035,
+filas_8_producto_atasco_01,n0043,4,a3 b5 n0042 a1,
+filas_8_producto_atasco_01,n0043,8,a3 b5 n0042 a1 n0041 a0 n0040 a7,
+filas_8_producto_atasco_01,n0043,16,a3 b5 n0042 a1 n0041 a0 n0040 a7 b4 n0039 a6 n0038 a5 n0037 a4 n0036,
+filas_8_producto_atasco_02,n0033,4,a1 b4 a0 n0032,
+filas_8_producto_atasco_02,n0033,8,a1 b4 a0 n0032 a7 b3 n0031 a6,
+filas_8_producto_atasco_02,n0033,16,a1 b4 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2,
+filas_8_producto_atasco_02,n0034,4,a2 b4 a1 n0033,
+filas_8_producto_atasco_02,n0034,8,a2 b4 a1 n0033 a0 n0032 a7 b3,
+filas_8_producto_atasco_02,n0034,16,a2 b4 a1 n0033 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028 a3,
+filas_8_producto_atasco_02,n0035,4,a2 b4 n0034 a1,
+filas_8_producto_atasco_02,n0035,8,a2 b4 n0034 a1 n0033 a0 n0032 a7,
+filas_8_producto_atasco_02,n0035,16,a2 b4 n0034 a1 n0033 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028,
+filas_8_producto_atasco_03,n0044,4,a4 b5 a3 n0043,
+filas_8_producto_atasco_03,n0044,8,a4 b5 a3 n0043 a2 n0042 a1 n0041,
+filas_8_producto_atasco_03,n0044,16,a4 b5 a3 n0043 a2 n0042 a1 n0041 a0 n0040 a7 b4 n0039 a6 n0038 a5,
+filas_8_producto_atasco_03,n0045,4,a4 b5 n0044 a3,
+filas_8_producto_atasco_03,n0045,8,a4 b5 n0044 a3 n0043 a2 n0042 a1,
+filas_8_producto_atasco_03,n0045,16,a4 b5 n0044 a3 n0043 a2 n0042 a1 n0041 a0 n0040 a7 b4 n0039 a6 n0038,
+filas_8_producto_atasco_03,n0046,4,a6 b5 n0045 a4,
+filas_8_producto_atasco_03,n0046,8,a6 b5 n0045 a4 n0044 a3 n0043 a2,
+filas_8_producto_atasco_03,n0046,16,a6 b5 n0045 a4 n0044 a3 n0043 a2 n0042 a1 n0041 a0 n0040 a7 b4 n0039,
+filas_8_producto_atasco_04,n0000,4,a0 b0 a1 a2,
+filas_8_producto_atasco_04,n0000,8,a0 b0 a1 a2 a3 a4 a5 a6,
+filas_8_producto_atasco_04,n0000,16,a0 b0 a1 a2 a3 a4 a5 a6 a7 b1 b2 b3 b4 b5 b6 b7,
+filas_8_producto_atasco_04,n0001,4,a1 b0 a0 n0000,
+filas_8_producto_atasco_04,n0001,8,a1 b0 a0 n0000 a2 a3 a4 a5,
+filas_8_producto_atasco_04,n0001,16,a1 b0 a0 n0000 a2 a3 a4 a5 a6 a7 b1 b2 b3 b4 b5 b6,
+filas_8_producto_atasco_04,n0002,4,a1 b0 n0001 a0,
+filas_8_producto_atasco_04,n0002,8,a1 b0 n0001 a0 n0000 a2 a3 a4,524288
+filas_8_producto_atasco_04,n0002,16,a1 b0 n0001 a0 n0000 a2 a3 a4 a5 a6 a7 b1 b2 b3 b4 b5,34359738368
+filas_8_producto_atasco_05,n0027,4,a3 b3 a2 n0026,
+filas_8_producto_atasco_05,n0027,8,a3 b3 a2 n0026 a1 n0025 a0 n0024,
+filas_8_producto_atasco_05,n0027,16,a3 b3 a2 n0026 a1 n0025 a0 n0024 a7 b2 n0023 a6 n0022 a5 n0021 a4,
+filas_8_producto_atasco_05,n0028,4,a4 b3 a3 n0027,
+filas_8_producto_atasco_05,n0028,8,a4 b3 a3 n0027 a2 n0026 a1 n0025,
+filas_8_producto_atasco_05,n0028,16,a4 b3 a3 n0027 a2 n0026 a1 n0025 a0 n0024 a7 b2 n0023 a6 n0022 a5,
+filas_8_producto_atasco_05,n0029,4,a4 b3 n0028 a3,
+filas_8_producto_atasco_05,n0029,8,a4 b3 n0028 a3 n0027 a2 n0026 a1,
+filas_8_producto_atasco_05,n0029,16,a4 b3 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024 a7 b2 n0023 a6 n0022,
+filas_8_producto_inversion_01,n0029,4,a5 b3 a4 n0028,
+filas_8_producto_inversion_01,n0029,8,a5 b3 a4 n0028 a3 n0027 a2 n0026,
+filas_8_producto_inversion_01,n0029,16,a5 b3 a4 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024 a7 b2 n0023 a6,
+filas_8_producto_inversion_01,n0030,4,a6 b3 a5 n0029,
+filas_8_producto_inversion_01,n0030,8,a6 b3 a5 n0029 a4 n0028 a3 n0027,
+filas_8_producto_inversion_01,n0030,16,a6 b3 a5 n0029 a4 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024 a7 b2,
+filas_8_producto_inversion_01,n0031,4,a7 b3 a6 n0030,32
+filas_8_producto_inversion_01,n0031,8,a7 b3 a6 n0030 a5 n0029 a4 n0028,512
+filas_8_producto_inversion_01,n0031,16,a7 b3 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024,131072
+filas_8_producto_inversion_02,n0031,4,a7 b3 a6 n0030,
+filas_8_producto_inversion_02,n0031,8,a7 b3 a6 n0030 a5 n0029 a4 n0028,
+filas_8_producto_inversion_02,n0031,16,a7 b3 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024,
+filas_8_producto_inversion_02,n0032,4,a0 b4 a7 b3,32
+filas_8_producto_inversion_02,n0032,8,a0 b4 a7 b3 n0031 a6 n0030 a5,512
+filas_8_producto_inversion_02,n0032,16,a0 b4 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2 n0026 a1,131072
+filas_8_producto_inversion_02,n0033,4,a1 b4 a0 n0032,
+filas_8_producto_inversion_02,n0033,8,a1 b4 a0 n0032 a7 b3 n0031 a6,
+filas_8_producto_inversion_02,n0033,16,a1 b4 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2,
+filas_8_producto_inversion_03,n0049,4,a1 b6 a0 n0048,
+filas_8_producto_inversion_03,n0049,8,a1 b6 a0 n0048 a7 b5 n0047 a6,
+filas_8_producto_inversion_03,n0049,16,a1 b6 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045 a4 n0044 a3 n0043 a2,
+filas_8_producto_inversion_03,n0050,4,a2 b6 a1 n0049,
+filas_8_producto_inversion_03,n0050,8,a2 b6 a1 n0049 a0 n0048 a7 b5,
+filas_8_producto_inversion_03,n0050,16,a2 b6 a1 n0049 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045 a4 n0044 a3,
+filas_8_producto_inversion_03,n0051,4,a3 b6 a2 n0050,32
+filas_8_producto_inversion_03,n0051,8,a3 b6 a2 n0050 a1 n0049 a0 n0048,512
+filas_8_producto_inversion_03,n0051,16,a3 b6 a2 n0050 a1 n0049 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045 a4,131072
+filas_8_producto_inversion_04,n0001,4,a1 b0 a0 n0000,32
+filas_8_producto_inversion_04,n0001,8,a1 b0 a0 n0000 a2 a3 a4 a5,512
+filas_8_producto_inversion_04,n0001,16,a1 b0 a0 n0000 a2 a3 a4 a5 a6 a7 b1 b2 b3 b4 b5 b6,131072
+filas_8_producto_inversion_04,n0002,4,a2 b0 a1 n0001,
+filas_8_producto_inversion_04,n0002,8,a2 b0 a1 n0001 a0 n0000 a3 a4,
+filas_8_producto_inversion_04,n0002,16,a2 b0 a1 n0001 a0 n0000 a3 a4 a5 a6 a7 b1 b2 b3 b4 b5,
+filas_8_producto_inversion_04,n0003,4,a3 b0 a2 n0002,
+filas_8_producto_inversion_04,n0003,8,a3 b0 a2 n0002 a1 n0001 a0 n0000,
+filas_8_producto_inversion_04,n0003,16,a3 b0 a2 n0002 a1 n0001 a0 n0000 a4 a5 a6 a7 b1 b2 b3 b4,
+filas_8_producto_inversion_05,n0028,4,a4 b3 a3 n0027,
+filas_8_producto_inversion_05,n0028,8,a4 b3 a3 n0027 a2 n0026 a1 n0025,
+filas_8_producto_inversion_05,n0028,16,a4 b3 a3 n0027 a2 n0026 a1 n0025 a0 n0024 a7 b2 n0023 a6 n0022 a5,
+filas_8_producto_inversion_05,n0029,4,a5 b3 a4 n0028,
+filas_8_producto_inversion_05,n0029,8,a5 b3 a4 n0028 a3 n0027 a2 n0026,
+filas_8_producto_inversion_05,n0029,16,a5 b3 a4 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024 a7 b2 n0023 a6,
+filas_8_producto_inversion_05,n0030,4,a6 b3 a5 n0029,32
+filas_8_producto_inversion_05,n0030,8,a6 b3 a5 n0029 a4 n0028 a3 n0027,512
+filas_8_producto_inversion_05,n0030,16,a6 b3 a5 n0029 a4 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024 a7 b2,131072
+filas_8_producto_reconexion_01,n0024,4,a0 b3 a7 b2,
+filas_8_producto_reconexion_01,n0024,8,a0 b3 a7 b2 n0023 a6 n0022 a5,
+filas_8_producto_reconexion_01,n0024,16,a0 b3 a7 b2 n0023 a6 n0022 a5 n0021 a4 n0020 a3 n0019 a2 n0018 a1,
+filas_8_producto_reconexion_01,n0025,4,a1 b3 a0 n0024,
+filas_8_producto_reconexion_01,n0025,8,a1 b3 a0 n0024 a7 b2 n0023 a6,
+filas_8_producto_reconexion_01,n0025,16,a1 b3 a0 n0024 a7 b2 n0023 a6 n0022 a5 n0021 a4 n0020 a3 n0019 a2,
+filas_8_producto_reconexion_01,n0026,4,a2 n0019 a1 b3,128
+filas_8_producto_reconexion_01,n0026,8,a2 n0019 a1 b3 n0025 a0 n0024 a7,2048
+filas_8_producto_reconexion_01,n0026,16,a2 n0019 a1 b3 n0025 a0 n0024 a7 b2 n0023 a6 n0022 a5 n0021 a4 n0020,524288
+filas_8_producto_reconexion_02,n0018,4,a2 b2 a1 n0017,
+filas_8_producto_reconexion_02,n0018,8,a2 b2 a1 n0017 a0 n0016 a7 b1,
+filas_8_producto_reconexion_02,n0018,16,a2 b2 a1 n0017 a0 n0016 a7 b1 n0015 a6 n0014 a5 n0013 a4 n0012 a3,
+filas_8_producto_reconexion_02,n0019,4,a3 b2 a2 n0018,
+filas_8_producto_reconexion_02,n0019,8,a3 b2 a2 n0018 a1 n0017 a0 n0016,
+filas_8_producto_reconexion_02,n0019,16,a3 b2 a2 n0018 a1 n0017 a0 n0016 a7 b1 n0015 a6 n0014 a5 n0013 a4,
+filas_8_producto_reconexion_02,n0020,4,a4 n0014 a3 b2,128
+filas_8_producto_reconexion_02,n0020,8,a4 n0014 a3 b2 n0019 a2 n0018 a1,2048
+filas_8_producto_reconexion_02,n0020,16,a4 n0014 a3 b2 n0019 a2 n0018 a1 n0017 a0 n0016 a7 b1 n0015 a6 a5,524288
+filas_8_producto_reconexion_03,n0054,4,a6 b6 a5 n0053,
+filas_8_producto_reconexion_03,n0054,8,a6 b6 a5 n0053 a4 n0052 a3 n0051,
+filas_8_producto_reconexion_03,n0054,16,a6 b6 a5 n0053 a4 n0052 a3 n0051 a2 n0050 a1 n0049 a0 n0048 a7 b5,
+filas_8_producto_reconexion_03,n0055,4,a7 n0049 a6 b6,128
+filas_8_producto_reconexion_03,n0055,8,a7 n0049 a6 b6 n0054 a5 n0053 a4,2048
+filas_8_producto_reconexion_03,n0055,16,a7 n0049 a6 b6 n0054 a5 n0053 a4 n0052 a3 n0051 a2 n0050 a1 a0 n0048,524288
+filas_8_producto_reconexion_03,n0056,4,a0 b7 a7 n0049,
+filas_8_producto_reconexion_03,n0056,8,a0 b7 a7 n0049 n0055 a6 b6 n0054,
+filas_8_producto_reconexion_03,n0056,16,a0 b7 a7 n0049 n0055 a6 b6 n0054 a5 n0053 a4 n0052 a3 n0051 a2 n0050,
+filas_8_producto_reconexion_04,n0033,4,a1 b4 a0 n0032,
+filas_8_producto_reconexion_04,n0033,8,a1 b4 a0 n0032 a7 b3 n0031 a6,
+filas_8_producto_reconexion_04,n0033,16,a1 b4 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2,
+filas_8_producto_reconexion_04,n0034,4,b2 b4 a1 n0033,
+filas_8_producto_reconexion_04,n0034,8,b2 b4 a1 n0033 a0 n0032 a7 b3,
+filas_8_producto_reconexion_04,n0034,16,b2 b4 a1 n0033 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028 a3,
+filas_8_producto_reconexion_04,n0035,4,a3 b4 b2 n0034,
+filas_8_producto_reconexion_04,n0035,8,a3 b4 b2 n0034 a1 n0033 a0 n0032,
+filas_8_producto_reconexion_04,n0035,16,a3 b4 b2 n0034 a1 n0033 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029 a4,
+filas_8_producto_reconexion_05,n0032,4,a0 b4 a7 b3,
+filas_8_producto_reconexion_05,n0032,8,a0 b4 a7 b3 n0031 a6 n0030 a5,
+filas_8_producto_reconexion_05,n0032,16,a0 b4 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2 n0026 a1,
+filas_8_producto_reconexion_05,n0033,4,b4 n0029 a0 n0032,
+filas_8_producto_reconexion_05,n0033,8,b4 n0029 a0 n0032 a7 b3 n0031 a6,
+filas_8_producto_reconexion_05,n0033,16,b4 n0029 a0 n0032 a7 b3 n0031 a6 n0030 a5 a4 n0028 a3 n0027 a2 n0026,
+filas_8_producto_reconexion_05,n0034,4,a2 b4 n0029 n0033,
+filas_8_producto_reconexion_05,n0034,8,a2 b4 n0029 n0033 a0 n0032 a7 b3,
+filas_8_producto_reconexion_05,n0034,16,a2 b4 n0029 n0033 a0 n0032 a7 b3 n0031 a6 n0030 a5 a4 n0028 a3 n0027,
+filas_8_reduccion_sustitucion_01,n0529,4,n0055 n0450 n0526 n0527,
+filas_8_reduccion_sustitucion_01,n0529,8,n0055 n0450 n0526 n0527 n0528 n0523 n0524 n0054,
+filas_8_reduccion_sustitucion_01,n0529,16,n0055 n0450 n0526 n0527 n0528 n0523 n0524 n0054 n0445 n0525 n0521 n0522 n0518 n0519 n0053 n0440,
+filas_8_reduccion_sustitucion_01,n0530,4,n0528 n0529 n0055 n0450,6
+filas_8_reduccion_sustitucion_01,n0530,8,n0528 n0529 n0055 n0450 n0526 n0527 n0523 n0524,6
+filas_8_reduccion_sustitucion_01,n0530,16,n0528 n0529 n0055 n0450 n0526 n0527 n0523 n0524 n0054 n0445 n0525 n0521 n0522 n0518 n0519 n0053,6
+filas_8_reduccion_sustitucion_01,n0531,4,n0055 n0450 n0528 n0529,
+filas_8_reduccion_sustitucion_01,n0531,8,n0055 n0450 n0528 n0529 n0530 n0526 n0527 n0523,
+filas_8_reduccion_sustitucion_01,n0531,16,n0055 n0450 n0528 n0529 n0530 n0526 n0527 n0523 n0524 n0054 n0445 n0525 n0521 n0522 n0518 n0519,
+filas_8_reduccion_sustitucion_03,n0076,4,n0002 n0009 n0073 n0074,32
+filas_8_reduccion_sustitucion_03,n0076,8,n0002 n0009 n0073 n0074 n0075 n0071 n0072 n0068,512
+filas_8_reduccion_sustitucion_03,n0076,16,n0002 n0009 n0073 n0074 n0075 n0071 n0072 n0068 n0069 n0001 n0008 n0070 n0066 n0067 n0064 n0000,131072
+filas_8_reduccion_sustitucion_03,n0077,4,n0073 n0074 n0002 n0009,
+filas_8_reduccion_sustitucion_03,n0077,8,n0073 n0074 n0002 n0009 n0076 n0075 n0071 n0072,
+filas_8_reduccion_sustitucion_03,n0077,16,n0073 n0074 n0002 n0009 n0076 n0075 n0071 n0072 n0068 n0069 n0001 n0008 n0070 n0066 n0067 n0064,
+filas_8_reduccion_sustitucion_03,n0078,4,n0076 n0077 n0073 n0074,22
+filas_8_reduccion_sustitucion_03,n0078,8,n0076 n0077 n0073 n0074 n0002 n0009 n0075 n0071,22
+filas_8_reduccion_sustitucion_03,n0078,16,n0076 n0077 n0073 n0074 n0002 n0009 n0075 n0071 n0072 n0068 n0069 n0001 n0008 n0070 n0066 n0067,22
+filas_8_reduccion_sustitucion_04,n0349,4,n0037 n0270 n0346 n0347,
+filas_8_reduccion_sustitucion_04,n0349,8,n0037 n0270 n0346 n0347 n0348 n0343 n0344 n0036,
+filas_8_reduccion_sustitucion_04,n0349,16,n0037 n0270 n0346 n0347 n0348 n0343 n0344 n0036 n0265 n0345 n0341 n0342 n0338 n0339 n0035 n0260,
+filas_8_reduccion_sustitucion_04,n0350,4,n0348 n0349 n0037 n0270,
+filas_8_reduccion_sustitucion_04,n0350,8,n0348 n0349 n0037 n0270 n0346 n0347 n0343 n0344,
+filas_8_reduccion_sustitucion_04,n0350,16,n0348 n0349 n0037 n0270 n0346 n0347 n0343 n0344 n0036 n0265 n0345 n0341 n0342 n0338 n0339 n0035,
+filas_8_reduccion_sustitucion_04,n0351,4,n0037 n0270 n0348 n0349,32
+filas_8_reduccion_sustitucion_04,n0351,8,n0037 n0270 n0348 n0349 n0350 n0346 n0347 n0343,512
+filas_8_reduccion_sustitucion_04,n0351,16,n0037 n0270 n0348 n0349 n0350 n0346 n0347 n0343 n0344 n0036 n0265 n0345 n0341 n0342 n0338 n0339,131072
+filas_8_reduccion_sustitucion_05,n0185,4,n0183 n0184 n0022 n0105,
+filas_8_reduccion_sustitucion_05,n0185,8,n0183 n0184 n0022 n0105 n0181 n0182 n0178 n0179,
+filas_8_reduccion_sustitucion_05,n0185,16,n0183 n0184 n0022 n0105 n0181 n0182 n0178 n0179 n0021 n0100 n0180 n0176 n0177 n0173 n0174 n0020,
+filas_8_reduccion_sustitucion_05,n0186,4,n0022 n0105 n0183 n0184,
+filas_8_reduccion_sustitucion_05,n0186,8,n0022 n0105 n0183 n0184 n0185 n0181 n0182 n0178,
+filas_8_reduccion_sustitucion_05,n0186,16,n0022 n0105 n0183 n0184 n0185 n0181 n0182 n0178 n0179 n0021 n0100 n0180 n0176 n0177 n0173 n0174,
+filas_8_reduccion_sustitucion_05,n0187,4,n0183 n0184 n0022 n0105,32
+filas_8_reduccion_sustitucion_05,n0187,8,n0183 n0184 n0022 n0105 n0186 n0185 n0181 n0182,512
+filas_8_reduccion_sustitucion_05,n0187,16,n0183 n0184 n0022 n0105 n0186 n0185 n0181 n0182 n0178 n0179 n0021 n0100 n0180 n0176 n0177 n0173,131072
+filas_8_reduccion_sustitucion_07,n0492,4,n0488 n0489 n0410 n0491,0
+filas_8_reduccion_sustitucion_07,n0492,8,n0488 n0489 n0410 n0491 n0490 n0486 n0487 n0483,0
+filas_8_reduccion_sustitucion_07,n0492,16,n0488 n0489 n0410 n0491 n0490 n0486 n0487 n0483 n0484 n0405 n0485 n0481 n0482 n0478 n0479 n0400,0
+filas_8_reduccion_sustitucion_07,n0493,4,n0491 n0492 n0488 n0489,0
+filas_8_reduccion_sustitucion_07,n0493,8,n0491 n0492 n0488 n0489 n0410 n0490 n0486 n0487,0
+filas_8_reduccion_sustitucion_07,n0493,16,n0491 n0492 n0488 n0489 n0410 n0490 n0486 n0487 n0483 n0484 n0405 n0485 n0481 n0482 n0478 n0479,0
+filas_8_reduccion_sustitucion_07,n0494,4,n0048 n0415 n0491 n0492,
+filas_8_reduccion_sustitucion_07,n0494,8,n0048 n0415 n0491 n0492 n0493 n0488 n0489 n0410,
+filas_8_reduccion_sustitucion_07,n0494,16,n0048 n0415 n0491 n0492 n0493 n0488 n0489 n0410 n0490 n0486 n0487 n0483 n0484 n0405 n0485 n0481,
+filas_8_reduccion_atasco_01,n0190,4,n0188 n0189 n0023 n0110,
+filas_8_reduccion_atasco_01,n0190,8,n0188 n0189 n0023 n0110 n0186 n0187 n0183 n0184,
+filas_8_reduccion_atasco_01,n0190,16,n0188 n0189 n0023 n0110 n0186 n0187 n0183 n0184 n0022 n0105 n0185 n0181 n0182 n0178 n0179 n0021,
+filas_8_reduccion_atasco_01,n0191,4,n0023 n0110 n0188 n0189,352
+filas_8_reduccion_atasco_01,n0191,8,n0023 n0110 n0188 n0189 n0190 n0186 n0187 n0183,67072
+filas_8_reduccion_atasco_01,n0191,16,n0023 n0110 n0188 n0189 n0190 n0186 n0187 n0183 n0184 n0022 n0105 n0185 n0181 n0182 n0178 n0179,4295360512
+filas_8_reduccion_atasco_01,n0192,4,n0023 n0110 n0191 n0188,128
+filas_8_reduccion_atasco_01,n0192,8,n0023 n0110 n0191 n0188 n0189 n0190 n0186 n0187,2048
+filas_8_reduccion_atasco_01,n0192,16,n0023 n0110 n0191 n0188 n0189 n0190 n0186 n0187 n0183 n0184 n0022 n0105 n0185 n0181 n0182 n0178,524288
+filas_8_reduccion_atasco_02,n0240,4,n0238 n0239 n0024 n0160,
+filas_8_reduccion_atasco_02,n0240,8,n0238 n0239 n0024 n0160 n0236 n0237 n0233 n0234,
+filas_8_reduccion_atasco_02,n0240,16,n0238 n0239 n0024 n0160 n0236 n0237 n0233 n0234 n0155 n0235 n0231 n0232 n0228 n0229 n0150 n0230,
+filas_8_reduccion_atasco_02,n0241,4,n0238 n0239 n0240 n0024,528
+filas_8_reduccion_atasco_02,n0241,8,n0238 n0239 n0240 n0024 n0160 n0236 n0237 n0233,131088
+filas_8_reduccion_atasco_02,n0241,16,n0238 n0239 n0240 n0024 n0160 n0236 n0237 n0233 n0234 n0155 n0235 n0231 n0232 n0228 n0229 n0150,8589934608
+filas_8_reduccion_atasco_02,n0242,4,n0238 n0239 n0241 n0240,
+filas_8_reduccion_atasco_02,n0242,8,n0238 n0239 n0241 n0240 n0024 n0160 n0236 n0237,262176
+filas_8_reduccion_atasco_02,n0242,16,n0238 n0239 n0241 n0240 n0024 n0160 n0236 n0237 n0233 n0234 n0155 n0235 n0231 n0232 n0228 n0229,17179869216
+filas_8_reduccion_atasco_03,n0330,4,n0328 n0329 n0033 n0250,
+filas_8_reduccion_atasco_03,n0330,8,n0328 n0329 n0033 n0250 n0326 n0327 n0323 n0324,
+filas_8_reduccion_atasco_03,n0330,16,n0328 n0329 n0033 n0250 n0326 n0327 n0323 n0324 n0032 n0245 n0325 n0321 n0322 n0318 n0319 n0240,
+filas_8_reduccion_atasco_03,n0331,4,n0033 n0250 n0328 n0329,
+filas_8_reduccion_atasco_03,n0331,8,n0033 n0250 n0328 n0329 n0330 n0326 n0327 n0323,
+filas_8_reduccion_atasco_03,n0331,16,n0033 n0250 n0328 n0329 n0330 n0326 n0327 n0323 n0324 n0032 n0245 n0325 n0321 n0322 n0318 n0319,
+filas_8_reduccion_atasco_03,n0332,4,n0033 n0250 n0331 n0328,640
+filas_8_reduccion_atasco_03,n0332,8,n0033 n0250 n0331 n0328 n0329 n0330 n0326 n0327,133120
+filas_8_reduccion_atasco_03,n0332,16,n0033 n0250 n0331 n0328 n0329 n0330 n0326 n0327 n0323 n0324 n0032 n0245 n0325 n0321 n0322 n0318,8590458880
+filas_8_reduccion_atasco_05,n0492,4,n0488 n0489 n0410 n0491,
+filas_8_reduccion_atasco_05,n0492,8,n0488 n0489 n0410 n0491 n0490 n0486 n0487 n0483,
+filas_8_reduccion_atasco_05,n0492,16,n0488 n0489 n0410 n0491 n0490 n0486 n0487 n0483 n0484 n0405 n0485 n0481 n0482 n0478 n0479 n0400,
+filas_8_reduccion_atasco_05,n0493,4,n0491 n0492 n0488 n0489,
+filas_8_reduccion_atasco_05,n0493,8,n0491 n0492 n0488 n0489 n0410 n0490 n0486 n0487,
+filas_8_reduccion_atasco_05,n0493,16,n0491 n0492 n0488 n0489 n0410 n0490 n0486 n0487 n0483 n0484 n0405 n0485 n0481 n0482 n0478 n0479,
+filas_8_reduccion_atasco_05,n0494,4,n0491 n0492 n0493 n0488,
+filas_8_reduccion_atasco_05,n0494,8,n0491 n0492 n0493 n0488 n0489 n0410 n0490 n0486,
+filas_8_reduccion_atasco_05,n0494,16,n0491 n0492 n0493 n0488 n0489 n0410 n0490 n0486 n0487 n0483 n0484 n0405 n0485 n0481 n0482 n0478,
+filas_8_reduccion_atasco_06,n0169,4,n0166 n0167 n0168 n0163,
+filas_8_reduccion_atasco_06,n0169,8,n0166 n0167 n0168 n0163 n0164 n0018 n0085 n0165,
+filas_8_reduccion_atasco_06,n0169,16,n0166 n0167 n0168 n0163 n0164 n0018 n0085 n0165 n0161 n0162 n0158 n0159 n0017 n0080 n0160 n0156,
+filas_8_reduccion_atasco_06,n0170,4,n0168 n0169 n0166 n0167,
+filas_8_reduccion_atasco_06,n0170,8,n0168 n0169 n0166 n0167 n0163 n0164 n0018 n0085,
+filas_8_reduccion_atasco_06,n0170,16,n0168 n0169 n0166 n0167 n0163 n0164 n0018 n0085 n0165 n0161 n0162 n0158 n0159 n0017 n0080 n0160,
+filas_8_reduccion_atasco_06,n0171,4,n0019 n0090 n0168 n0169,
+filas_8_reduccion_atasco_06,n0171,8,n0019 n0090 n0168 n0169 n0170 n0166 n0167 n0163,
+filas_8_reduccion_atasco_06,n0171,16,n0019 n0090 n0168 n0169 n0170 n0166 n0167 n0163 n0164 n0018 n0085 n0165 n0161 n0162 n0158 n0159,
+filas_8_reduccion_inversion_01,n0511,4,n0051 n0430 n0508 n0509,
+filas_8_reduccion_inversion_01,n0511,8,n0051 n0430 n0508 n0509 n0510 n0506 n0507 n0503,
+filas_8_reduccion_inversion_01,n0511,16,n0051 n0430 n0508 n0509 n0510 n0506 n0507 n0503 n0504 n0050 n0425 n0505 n0501 n0502 n0498 n0499,
+filas_8_reduccion_inversion_01,n0512,4,n0508 n0509 n0051 n0430,32
+filas_8_reduccion_inversion_01,n0512,8,n0508 n0509 n0051 n0430 n0511 n0510 n0506 n0507,512
+filas_8_reduccion_inversion_01,n0512,16,n0508 n0509 n0051 n0430 n0511 n0510 n0506 n0507 n0503 n0504 n0050 n0425 n0505 n0501 n0502 n0498,131072
+filas_8_reduccion_inversion_01,n0513,4,n0511 n0512 n0508 n0509,7
+filas_8_reduccion_inversion_01,n0513,8,n0511 n0512 n0508 n0509 n0051 n0430 n0510 n0506,7
+filas_8_reduccion_inversion_01,n0513,16,n0511 n0512 n0508 n0509 n0051 n0430 n0510 n0506 n0507 n0503 n0504 n0050 n0425 n0505 n0501 n0502,7
+filas_8_reduccion_inversion_02,n0407,4,n0403 n0404 n0325 n0406,1
+filas_8_reduccion_inversion_02,n0407,8,n0403 n0404 n0325 n0406 n0405 n0401 n0402 n0398,1
+filas_8_reduccion_inversion_02,n0407,16,n0403 n0404 n0325 n0406 n0405 n0401 n0402 n0398 n0399 n0320 n0400 n0396 n0397 n0393 n0394 n0315,1
+filas_8_reduccion_inversion_02,n0408,4,n0406 n0407 n0403 n0404,0
+filas_8_reduccion_inversion_02,n0408,8,n0406 n0407 n0403 n0404 n0325 n0405 n0401 n0402,0
+filas_8_reduccion_inversion_02,n0408,16,n0406 n0407 n0403 n0404 n0325 n0405 n0401 n0402 n0398 n0399 n0320 n0400 n0396 n0397 n0393 n0394,0
+filas_8_reduccion_inversion_02,n0409,4,n0040 n0330 n0406 n0407,
+filas_8_reduccion_inversion_02,n0409,8,n0040 n0330 n0406 n0407 n0408 n0403 n0404 n0325,
+filas_8_reduccion_inversion_02,n0409,16,n0040 n0330 n0406 n0407 n0408 n0403 n0404 n0325 n0405 n0401 n0402 n0398 n0399 n0320 n0400 n0396,
+filas_8_reduccion_inversion_03,n0273,4,n0271 n0272 n0268 n0269,6
+filas_8_reduccion_inversion_03,n0273,8,n0271 n0272 n0268 n0269 n0030 n0190 n0270 n0266,6
+filas_8_reduccion_inversion_03,n0273,16,n0271 n0272 n0268 n0269 n0030 n0190 n0270 n0266 n0267 n0263 n0264 n0029 n0185 n0265 n0261 n0262,6
+filas_8_reduccion_inversion_03,n0274,4,n0031 n0195 n0271 n0272,
+filas_8_reduccion_inversion_03,n0274,8,n0031 n0195 n0271 n0272 n0273 n0268 n0269 n0030,
+filas_8_reduccion_inversion_03,n0274,16,n0031 n0195 n0271 n0272 n0273 n0268 n0269 n0030 n0190 n0270 n0266 n0267 n0263 n0264 n0029 n0185,
+filas_8_reduccion_inversion_03,n0275,4,n0273 n0274 n0031 n0195,
+filas_8_reduccion_inversion_03,n0275,8,n0273 n0274 n0031 n0195 n0271 n0272 n0268 n0269,
+filas_8_reduccion_inversion_03,n0275,16,n0273 n0274 n0031 n0195 n0271 n0272 n0268 n0269 n0030 n0190 n0270 n0266 n0267 n0263 n0264 n0029,
+filas_8_reduccion_inversion_04,n0253,4,n0251 n0252 n0248 n0249,
+filas_8_reduccion_inversion_04,n0253,8,n0251 n0252 n0248 n0249 n0026 n0170 n0250 n0246,
+filas_8_reduccion_inversion_04,n0253,16,n0251 n0252 n0248 n0249 n0026 n0170 n0250 n0246 n0247 n0243 n0244 n0025 n0165 n0245 n0241 n0242,
+filas_8_reduccion_inversion_04,n0254,4,n0027 n0175 n0251 n0252,
+filas_8_reduccion_inversion_04,n0254,8,n0027 n0175 n0251 n0252 n0253 n0248 n0249 n0026,
+filas_8_reduccion_inversion_04,n0254,16,n0027 n0175 n0251 n0252 n0253 n0248 n0249 n0026 n0170 n0250 n0246 n0247 n0243 n0244 n0025 n0165,
+filas_8_reduccion_inversion_04,n0255,4,n0253 n0254 n0027 n0175,6
+filas_8_reduccion_inversion_04,n0255,8,n0253 n0254 n0027 n0175 n0251 n0252 n0248 n0249,6
+filas_8_reduccion_inversion_04,n0255,16,n0253 n0254 n0027 n0175 n0251 n0252 n0248 n0249 n0026 n0170 n0250 n0246 n0247 n0243 n0244 n0025,6
+filas_8_reduccion_inversion_05,n0150,4,n0148 n0149 n0070 n0146,4
+filas_8_reduccion_inversion_05,n0150,8,n0148 n0149 n0070 n0146 n0147 n0144 n0065 n0145,4
+filas_8_reduccion_inversion_05,n0150,16,n0148 n0149 n0070 n0146 n0147 n0144 n0065 n0145 n0141 n0142 n0143 n0138 n0139 n0140 n0136 n0137,4
+filas_8_reduccion_inversion_05,n0151,4,n0070 n0148 n0149 n0150,
+filas_8_reduccion_inversion_05,n0151,8,n0070 n0148 n0149 n0150 n0146 n0147 n0144 n0065,
+filas_8_reduccion_inversion_05,n0151,16,n0070 n0148 n0149 n0150 n0146 n0147 n0144 n0065 n0145 n0141 n0142 n0143 n0138 n0139 n0140 n0136,
+filas_8_reduccion_inversion_05,n0152,4,n0148 n0149 n0070 n0151,
+filas_8_reduccion_inversion_05,n0152,8,n0148 n0149 n0070 n0151 n0150 n0146 n0147 n0144,
+filas_8_reduccion_inversion_05,n0152,16,n0148 n0149 n0070 n0151 n0150 n0146 n0147 n0144 n0065 n0145 n0141 n0142 n0143 n0138 n0139 n0140,
+filas_8_reduccion_reconexion_01,n0408,4,n0406 n0407 n0403 n0404,
+filas_8_reduccion_reconexion_01,n0408,8,n0406 n0407 n0403 n0404 n0325 n0405 n0401 n0402,
+filas_8_reduccion_reconexion_01,n0408,16,n0406 n0407 n0403 n0404 n0325 n0405 n0401 n0402 n0398 n0399 n0320 n0400 n0396 n0397 n0393 n0394,
+filas_8_reduccion_reconexion_01,n0409,4,n0040 n0407 n0406 n0408,
+filas_8_reduccion_reconexion_01,n0409,8,n0040 n0407 n0406 n0408 n0403 n0404 n0325 n0405,
+filas_8_reduccion_reconexion_01,n0409,16,n0040 n0407 n0406 n0408 n0403 n0404 n0325 n0405 n0401 n0402 n0398 n0399 n0320 n0400 n0396 n0397,
+filas_8_reduccion_reconexion_01,n0410,4,n0408 n0409 n0040 n0407,
+filas_8_reduccion_reconexion_01,n0410,8,n0408 n0409 n0040 n0407 n0406 n0403 n0404 n0325,
+filas_8_reduccion_reconexion_01,n0410,16,n0408 n0409 n0040 n0407 n0406 n0403 n0404 n0325 n0405 n0401 n0402 n0398 n0399 n0320 n0400 n0396,
+filas_8_reduccion_reconexion_02,n0165,4,b5 n0164 n0018 n0085,
+filas_8_reduccion_reconexion_02,n0165,8,b5 n0164 n0018 n0085 n0161 n0162 n0163 n0158,100
+filas_8_reduccion_reconexion_02,n0165,16,b5 n0164 n0018 n0085 n0161 n0162 n0163 n0158 n0159 n0017 n0080 n0160 n0156 n0157 n0153 n0154,100
+filas_8_reduccion_reconexion_02,n0166,4,n0018 n0085 b5 n0164,
+filas_8_reduccion_reconexion_02,n0166,8,n0018 n0085 b5 n0164 n0165 n0161 n0162 n0163,
+filas_8_reduccion_reconexion_02,n0166,16,n0018 n0085 b5 n0164 n0165 n0161 n0162 n0163 n0158 n0159 n0017 n0080 n0160 n0156 n0157 n0153,
+filas_8_reduccion_reconexion_02,n0167,4,n0163 n0164 n0018 n0085,
+filas_8_reduccion_reconexion_02,n0167,8,n0163 n0164 n0018 n0085 n0166 b5 n0165 n0161,
+filas_8_reduccion_reconexion_02,n0167,16,n0163 n0164 n0018 n0085 n0166 b5 n0165 n0161 n0162 n0158 n0159 n0017 n0080 n0160 n0156 n0157,
+filas_8_reduccion_reconexion_03,n0351,4,n0037 n0270 n0348 n0349,
+filas_8_reduccion_reconexion_03,n0351,8,n0037 n0270 n0348 n0349 n0350 n0346 n0347 n0343,
+filas_8_reduccion_reconexion_03,n0351,16,n0037 n0270 n0348 n0349 n0350 n0346 n0347 n0343 n0344 n0036 n0265 n0345 n0341 n0342 n0338 n0339,
+filas_8_reduccion_reconexion_03,n0352,4,b6 n0348 n0037 n0270,768
+filas_8_reduccion_reconexion_03,n0352,8,b6 n0348 n0037 n0270 n0351 n0349 n0350 n0346,196608
+filas_8_reduccion_reconexion_03,n0352,16,b6 n0348 n0037 n0270 n0351 n0349 n0350 n0346 n0347 n0343 n0344 n0036 n0265 n0345 n0341 n0342,12884901888
+filas_8_reduccion_reconexion_03,n0353,4,n0351 n0352 b6 n0348,
+filas_8_reduccion_reconexion_03,n0353,8,n0351 n0352 b6 n0348 n0037 n0270 n0349 n0350,402653186
+filas_8_reduccion_reconexion_03,n0353,16,n0351 n0352 b6 n0348 n0037 n0270 n0349 n0350 n0346 n0347 n0343 n0344 n0036 n0265 n0345 n0341,1729382256910270466
+filas_8_reduccion_reconexion_04,n0536,4,n0455 n0533 n0534 n0535,
+filas_8_reduccion_reconexion_04,n0536,8,n0455 n0533 n0534 n0535 n0531 n0532 n0528 n0529,
+filas_8_reduccion_reconexion_04,n0536,16,n0455 n0533 n0534 n0535 n0531 n0532 n0528 n0529 n0055 n0450 n0530 n0526 n0527 n0523 n0524 n0054,
+filas_8_reduccion_reconexion_04,n0537,4,a7 n0533 n0455 n0536,0
+filas_8_reduccion_reconexion_04,n0537,8,a7 n0533 n0455 n0536 n0534 n0535 n0531 n0532,0
+filas_8_reduccion_reconexion_04,n0537,16,a7 n0533 n0455 n0536 n0534 n0535 n0531 n0532 n0528 n0529 n0055 n0450 n0530 n0526 n0527 n0523,0
+filas_8_reduccion_reconexion_04,n0538,4,n0536 n0537 a7 n0533,0
+filas_8_reduccion_reconexion_04,n0538,8,n0536 n0537 a7 n0533 n0455 n0534 n0535 n0531,0
+filas_8_reduccion_reconexion_04,n0538,16,n0536 n0537 a7 n0533 n0455 n0534 n0535 n0531 n0532 n0528 n0529 n0055 n0450 n0530 n0526 n0527,0
+filas_8_reduccion_reconexion_05,n0470,4,b4 n0469 n0390 n0466,4
+filas_8_reduccion_reconexion_05,n0470,8,b4 n0469 n0390 n0466 n0467 n0468 n0464 n0385,4
+filas_8_reduccion_reconexion_05,n0470,16,b4 n0469 n0390 n0466 n0467 n0468 n0464 n0385 n0465 n0461 n0462 n0463 n0458 n0459 n0380 n0460,4
+filas_8_reduccion_reconexion_05,n0471,4,n0390 b4 n0469 n0470,
+filas_8_reduccion_reconexion_05,n0471,8,n0390 b4 n0469 n0470 n0466 n0467 n0468 n0464,
+filas_8_reduccion_reconexion_05,n0471,16,n0390 b4 n0469 n0470 n0466 n0467 n0468 n0464 n0385 n0465 n0461 n0462 n0463 n0458 n0459 n0380,
+filas_8_reduccion_reconexion_05,n0472,4,n0468 n0469 n0390 n0471,
+filas_8_reduccion_reconexion_05,n0472,8,n0468 n0469 n0390 n0471 b4 n0470 n0466 n0467,
+filas_8_reduccion_reconexion_05,n0472,16,n0468 n0469 n0390 n0471 b4 n0470 n0466 n0467 n0464 n0385 n0465 n0461 n0462 n0463 n0458 n0459,
+filas_8_final_sustitucion_01,n0588,4,n0586 n0587 n0583 n0584,
+filas_8_final_sustitucion_01,n0588,8,n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581,
+filas_8_final_sustitucion_01,n0588,16,n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578 n0579 n0056 n0500 n0580 n0576 n0577,
+filas_8_final_sustitucion_01,n0589,4,n0058 n0510 n0586 n0587,6
+filas_8_final_sustitucion_01,n0589,8,n0058 n0510 n0586 n0587 n0588 n0583 n0584 n0057,6
+filas_8_final_sustitucion_01,n0589,16,n0058 n0510 n0586 n0587 n0588 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578 n0579 n0056 n0500,6
+filas_8_final_sustitucion_01,n0590,4,n0588 n0589 n0058 n0510,
+filas_8_final_sustitucion_01,n0590,8,n0588 n0589 n0058 n0510 n0586 n0587 n0583 n0584,
+filas_8_final_sustitucion_01,n0590,16,n0588 n0589 n0058 n0510 n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578 n0579 n0056,
+filas_8_final_sustitucion_03,n0611,4,n0062 n0530 n0608 n0609,32
+filas_8_final_sustitucion_03,n0611,8,n0062 n0530 n0608 n0609 n0610 n0606 n0607 n0603,512
+filas_8_final_sustitucion_03,n0611,16,n0062 n0530 n0608 n0609 n0610 n0606 n0607 n0603 n0604 n0061 n0525 n0605 n0601 n0602 n0598 n0599,131072
+filas_8_final_sustitucion_03,n0612,4,n0608 n0609 n0062 n0530,
+filas_8_final_sustitucion_03,n0612,8,n0608 n0609 n0062 n0530 n0611 n0610 n0606 n0607,
+filas_8_final_sustitucion_03,n0612,16,n0608 n0609 n0062 n0530 n0611 n0610 n0606 n0607 n0603 n0604 n0061 n0525 n0605 n0601 n0602 n0598,
+filas_8_final_sustitucion_03,n0613,4,n0611 n0612 n0608 n0609,22
+filas_8_final_sustitucion_03,n0613,8,n0611 n0612 n0608 n0609 n0062 n0530 n0610 n0606,22
+filas_8_final_sustitucion_03,n0613,16,n0611 n0612 n0608 n0609 n0062 n0530 n0610 n0606 n0607 n0603 n0604 n0061 n0525 n0605 n0601 n0602,22
+filas_8_final_sustitucion_06,n0601,4,n0060 n0520 n0598 n0599,
+filas_8_final_sustitucion_06,n0601,8,n0060 n0520 n0598 n0599 n0600 n0596 n0597 n0593,
+filas_8_final_sustitucion_06,n0601,16,n0060 n0520 n0598 n0599 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592 n0588 n0589,
+filas_8_final_sustitucion_06,n0602,4,n0598 n0599 n0060 n0520,32
+filas_8_final_sustitucion_06,n0602,8,n0598 n0599 n0060 n0520 n0601 n0600 n0596 n0597,512
+filas_8_final_sustitucion_06,n0602,16,n0598 n0599 n0060 n0520 n0601 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592 n0588,131072
+filas_8_final_sustitucion_06,n0603,4,n0601 n0602 n0598 n0599,30
+filas_8_final_sustitucion_06,n0603,8,n0601 n0602 n0598 n0599 n0060 n0520 n0600 n0596,30
+filas_8_final_sustitucion_06,n0603,16,n0601 n0602 n0598 n0599 n0060 n0520 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592,30
+filas_8_final_sustitucion_07,n0582,4,n0578 n0579 n0056 n0500,
+filas_8_final_sustitucion_07,n0582,8,n0578 n0579 n0056 n0500 n0581 n0580 n0576 n0577,
+filas_8_final_sustitucion_07,n0582,16,n0578 n0579 n0056 n0500 n0581 n0580 n0576 n0577 n0573 n0574 n0495 n0575 n0571 n0572 n0568 n0569,
+filas_8_final_sustitucion_07,n0583,4,n0581 n0582 n0578 n0579,
+filas_8_final_sustitucion_07,n0583,8,n0581 n0582 n0578 n0579 n0056 n0500 n0580 n0576,
+filas_8_final_sustitucion_07,n0583,16,n0581 n0582 n0578 n0579 n0056 n0500 n0580 n0576 n0577 n0573 n0574 n0495 n0575 n0571 n0572 n0568,
+filas_8_final_sustitucion_07,n0584,4,n0057 n0505 n0581 n0582,6
+filas_8_final_sustitucion_07,n0584,8,n0057 n0505 n0581 n0582 n0583 n0578 n0579 n0056,6
+filas_8_final_sustitucion_07,n0584,16,n0057 n0505 n0581 n0582 n0583 n0578 n0579 n0056 n0500 n0580 n0576 n0577 n0573 n0574 n0495 n0575,6
+filas_8_final_sustitucion_08,n0555,4,n0553 n0554 n0475 n0551,4
+filas_8_final_sustitucion_08,n0555,8,n0553 n0554 n0475 n0551 n0552 n0548 n0549 n0470,4
+filas_8_final_sustitucion_08,n0555,16,n0553 n0554 n0475 n0551 n0552 n0548 n0549 n0470 n0550 n0546 n0547 n0544 n0465 n0545 n0541 n0542,4
+filas_8_final_sustitucion_08,n0556,4,n0475 n0553 n0554 n0555,
+filas_8_final_sustitucion_08,n0556,8,n0475 n0553 n0554 n0555 n0551 n0552 n0548 n0549,
+filas_8_final_sustitucion_08,n0556,16,n0475 n0553 n0554 n0555 n0551 n0552 n0548 n0549 n0470 n0550 n0546 n0547 n0544 n0465 n0545 n0541,
+filas_8_final_sustitucion_08,n0557,4,n0553 n0554 n0475 n0556,
+filas_8_final_sustitucion_08,n0557,8,n0553 n0554 n0475 n0556 n0555 n0551 n0552 n0548,
+filas_8_final_sustitucion_08,n0557,16,n0553 n0554 n0475 n0556 n0555 n0551 n0552 n0548 n0549 n0470 n0550 n0546 n0547 n0544 n0465 n0545,
+filas_8_final_atasco_01,n0602,4,n0598 n0599 n0060 n0520,
+filas_8_final_atasco_01,n0602,8,n0598 n0599 n0060 n0520 n0601 n0600 n0596 n0597,
+filas_8_final_atasco_01,n0602,16,n0598 n0599 n0060 n0520 n0601 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592 n0588,
+filas_8_final_atasco_01,n0603,4,n0601 n0602 n0598 n0599,
+filas_8_final_atasco_01,n0603,8,n0601 n0602 n0598 n0599 n0060 n0520 n0600 n0596,
+filas_8_final_atasco_01,n0603,16,n0601 n0602 n0598 n0599 n0060 n0520 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592,
+filas_8_final_atasco_01,n0604,4,n0601 n0602 n0603 n0598,
+filas_8_final_atasco_01,n0604,8,n0601 n0602 n0603 n0598 n0599 n0060 n0520 n0600,
+filas_8_final_atasco_01,n0604,16,n0601 n0602 n0603 n0598 n0599 n0060 n0520 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591,
+filas_8_final_atasco_02,n0602,4,n0598 n0599 n0060 n0520,
+filas_8_final_atasco_02,n0602,8,n0598 n0599 n0060 n0520 n0601 n0600 n0596 n0597,
+filas_8_final_atasco_02,n0602,16,n0598 n0599 n0060 n0520 n0601 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592 n0588,
+filas_8_final_atasco_02,n0603,4,n0598 n0599 n0602 n0060,536
+filas_8_final_atasco_02,n0603,8,n0598 n0599 n0602 n0060 n0520 n0601 n0600 n0596,72
+filas_8_final_atasco_02,n0603,16,n0598 n0599 n0602 n0060 n0520 n0601 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592,72
+filas_8_final_atasco_02,n0604,4,n0061 n0525 n0603 n0598,
+filas_8_final_atasco_02,n0604,8,n0061 n0525 n0603 n0598 n0599 n0602 n0060 n0520,
+filas_8_final_atasco_02,n0604,16,n0061 n0525 n0603 n0598 n0599 n0602 n0060 n0520 n0601 n0600 n0596 n0597 n0593 n0594 n0059 n0515,
+filas_8_final_atasco_03,n0548,4,n0544 n0547 n0465 n0546,0
+filas_8_final_atasco_03,n0548,8,n0544 n0547 n0465 n0546 n0545 n0541 n0542 n0543,0
+filas_8_final_atasco_03,n0548,16,n0544 n0547 n0465 n0546 n0545 n0541 n0542 n0543 n0538 n0539 n0460 n0540 n0536 n0537 n0533 n0534,0
+filas_8_final_atasco_03,n0549,4,n0470 n0548 n0544 n0547,
+filas_8_final_atasco_03,n0549,8,n0470 n0548 n0544 n0547 n0465 n0546 n0545 n0541,
+filas_8_final_atasco_03,n0549,16,n0470 n0548 n0544 n0547 n0465 n0546 n0545 n0541 n0542 n0543 n0538 n0539 n0460 n0540 n0536 n0537,
+filas_8_final_atasco_03,n0550,4,n0548 n0549 n0470 n0544,
+filas_8_final_atasco_03,n0550,8,n0548 n0549 n0470 n0544 n0547 n0465 n0546 n0545,
+filas_8_final_atasco_03,n0550,16,n0548 n0549 n0470 n0544 n0547 n0465 n0546 n0545 n0541 n0542 n0543 n0538 n0539 n0460 n0540 n0536,
+filas_8_final_atasco_05,n0614,4,n0611 n0612 n0613 n0608,
+filas_8_final_atasco_05,n0614,8,n0611 n0612 n0613 n0608 n0609 n0062 n0530 n0610,
+filas_8_final_atasco_05,n0614,16,n0611 n0612 n0613 n0608 n0609 n0062 n0530 n0610 n0606 n0607 n0603 n0604 n0061 n0525 n0605 n0601,
+filas_8_final_atasco_05,n0615,4,n0613 n0614 n0611 n0612,
+filas_8_final_atasco_05,n0615,8,n0613 n0614 n0611 n0612 n0608 n0609 n0062 n0530,
+filas_8_final_atasco_05,n0615,16,n0613 n0614 n0611 n0612 n0608 n0609 n0062 n0530 n0610 n0606 n0607 n0603 n0604 n0061 n0525 n0605,
+filas_8_final_atasco_05,n0616,4,n0063 n0535 n0613 n0614,
+filas_8_final_atasco_05,n0616,8,n0063 n0535 n0613 n0614 n0615 n0611 n0612 n0608,
+filas_8_final_atasco_05,n0616,16,n0063 n0535 n0613 n0614 n0615 n0611 n0612 n0608 n0609 n0062 n0530 n0610 n0606 n0607 n0603 n0604,
+filas_8_final_atasco_06,n0590,4,n0588 n0589 n0058 n0510,
+filas_8_final_atasco_06,n0590,8,n0588 n0589 n0058 n0510 n0586 n0587 n0583 n0584,
+filas_8_final_atasco_06,n0590,16,n0588 n0589 n0058 n0510 n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578 n0579 n0056,
+filas_8_final_atasco_06,n0591,4,n0058 n0510 n0588 n0589,
+filas_8_final_atasco_06,n0591,8,n0058 n0510 n0588 n0589 n0590 n0586 n0587 n0583,
+filas_8_final_atasco_06,n0591,16,n0058 n0510 n0588 n0589 n0590 n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578 n0579,
+filas_8_final_atasco_06,n0592,4,n0058 n0510 n0591 n0588,640
+filas_8_final_atasco_06,n0592,8,n0058 n0510 n0591 n0588 n0589 n0590 n0586 n0587,133120
+filas_8_final_atasco_06,n0592,16,n0058 n0510 n0591 n0588 n0589 n0590 n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578,8590458880
+filas_8_final_inversion_01,n0557,4,n0553 n0554 n0475 n0556,1
+filas_8_final_inversion_01,n0557,8,n0553 n0554 n0475 n0556 n0555 n0551 n0552 n0548,1
+filas_8_final_inversion_01,n0557,16,n0553 n0554 n0475 n0556 n0555 n0551 n0552 n0548 n0549 n0470 n0550 n0546 n0547 n0544 n0465 n0545,1
+filas_8_final_inversion_01,n0558,4,n0556 n0557 n0553 n0554,0
+filas_8_final_inversion_01,n0558,8,n0556 n0557 n0553 n0554 n0475 n0555 n0551 n0552,0
+filas_8_final_inversion_01,n0558,16,n0556 n0557 n0553 n0554 n0475 n0555 n0551 n0552 n0548 n0549 n0470 n0550 n0546 n0547 n0544 n0465,0
+filas_8_final_inversion_01,n0559,4,n0480 n0556 n0557 n0558,
+filas_8_final_inversion_01,n0559,8,n0480 n0556 n0557 n0558 n0553 n0554 n0475 n0555,
+filas_8_final_inversion_01,n0559,16,n0480 n0556 n0557 n0558 n0553 n0554 n0475 n0555 n0551 n0552 n0548 n0549 n0470 n0550 n0546 n0547,
+filas_8_final_inversion_02,n0585,4,n0583 n0584 n0057 n0505,
+filas_8_final_inversion_02,n0585,8,n0583 n0584 n0057 n0505 n0581 n0582 n0578 n0579,
+filas_8_final_inversion_02,n0585,16,n0583 n0584 n0057 n0505 n0581 n0582 n0578 n0579 n0056 n0500 n0580 n0576 n0577 n0573 n0574 n0495,
+filas_8_final_inversion_02,n0586,4,n0057 n0505 n0583 n0584,32
+filas_8_final_inversion_02,n0586,8,n0057 n0505 n0583 n0584 n0585 n0581 n0582 n0578,512
+filas_8_final_inversion_02,n0586,16,n0057 n0505 n0583 n0584 n0585 n0581 n0582 n0578 n0579 n0056 n0500 n0580 n0576 n0577 n0573 n0574,131072
+filas_8_final_inversion_02,n0587,4,n0583 n0584 n0057 n0505,
+filas_8_final_inversion_02,n0587,8,n0583 n0584 n0057 n0505 n0586 n0585 n0581 n0582,
+filas_8_final_inversion_02,n0587,16,n0583 n0584 n0057 n0505 n0586 n0585 n0581 n0582 n0578 n0579 n0056 n0500 n0580 n0576 n0577 n0573,
+filas_8_final_inversion_03,n0559,4,n0480 n0556 n0557 n0558,3
+filas_8_final_inversion_03,n0559,8,n0480 n0556 n0557 n0558 n0553 n0554 n0475 n0555,3
+filas_8_final_inversion_03,n0559,16,n0480 n0556 n0557 n0558 n0553 n0554 n0475 n0555 n0551 n0552 n0548 n0549 n0470 n0550 n0546 n0547,3
+filas_8_final_inversion_03,n0560,4,n0558 n0559 n0480 n0556,4
+filas_8_final_inversion_03,n0560,8,n0558 n0559 n0480 n0556 n0557 n0553 n0554 n0475,4
+filas_8_final_inversion_03,n0560,16,n0558 n0559 n0480 n0556 n0557 n0553 n0554 n0475 n0555 n0551 n0552 n0548 n0549 n0470 n0550 n0546,4
+filas_8_final_inversion_03,n0561,4,n0480 n0558 n0559 n0560,
+filas_8_final_inversion_03,n0561,8,n0480 n0558 n0559 n0560 n0556 n0557 n0553 n0554,
+filas_8_final_inversion_03,n0561,16,n0480 n0558 n0559 n0560 n0556 n0557 n0553 n0554 n0475 n0555 n0551 n0552 n0548 n0549 n0470 n0550,
+filas_8_final_inversion_04,n0602,4,n0598 n0599 n0060 n0520,32
+filas_8_final_inversion_04,n0602,8,n0598 n0599 n0060 n0520 n0601 n0600 n0596 n0597,512
+filas_8_final_inversion_04,n0602,16,n0598 n0599 n0060 n0520 n0601 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592 n0588,131072
+filas_8_final_inversion_04,n0603,4,n0601 n0602 n0598 n0599,7
+filas_8_final_inversion_04,n0603,8,n0601 n0602 n0598 n0599 n0060 n0520 n0600 n0596,7
+filas_8_final_inversion_04,n0603,16,n0601 n0602 n0598 n0599 n0060 n0520 n0600 n0596 n0597 n0593 n0594 n0059 n0515 n0595 n0591 n0592,7
+filas_8_final_inversion_04,n0604,4,n0061 n0525 n0601 n0602,
+filas_8_final_inversion_04,n0604,8,n0061 n0525 n0601 n0602 n0603 n0598 n0599 n0060,
+filas_8_final_inversion_04,n0604,16,n0061 n0525 n0601 n0602 n0603 n0598 n0599 n0060 n0520 n0600 n0596 n0597 n0593 n0594 n0059 n0515,
+filas_8_final_inversion_05,n0567,4,n0563 n0564 n0485 n0566,1
+filas_8_final_inversion_05,n0567,8,n0563 n0564 n0485 n0566 n0565 n0561 n0562 n0558,1
+filas_8_final_inversion_05,n0567,16,n0563 n0564 n0485 n0566 n0565 n0561 n0562 n0558 n0559 n0480 n0560 n0556 n0557 n0553 n0554 n0475,1
+filas_8_final_inversion_05,n0568,4,n0566 n0567 n0563 n0564,0
+filas_8_final_inversion_05,n0568,8,n0566 n0567 n0563 n0564 n0485 n0565 n0561 n0562,0
+filas_8_final_inversion_05,n0568,16,n0566 n0567 n0563 n0564 n0485 n0565 n0561 n0562 n0558 n0559 n0480 n0560 n0556 n0557 n0553 n0554,0
+filas_8_final_inversion_05,n0569,4,n0490 n0566 n0567 n0568,
+filas_8_final_inversion_05,n0569,8,n0490 n0566 n0567 n0568 n0563 n0564 n0485 n0565,
+filas_8_final_inversion_05,n0569,16,n0490 n0566 n0567 n0568 n0563 n0564 n0485 n0565 n0561 n0562 n0558 n0559 n0480 n0560 n0556 n0557,
+filas_8_final_reconexion_02,n0590,4,n0588 n0589 n0058 n0510,
+filas_8_final_reconexion_02,n0590,8,n0588 n0589 n0058 n0510 n0586 n0587 n0583 n0584,
+filas_8_final_reconexion_02,n0590,16,n0588 n0589 n0058 n0510 n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578 n0579 n0056,
+filas_8_final_reconexion_02,n0591,4,n0510 n0588 n0589 n0590,66
+filas_8_final_reconexion_02,n0591,8,n0510 n0588 n0589 n0590 n0058 n0586 n0587 n0583,1026
+filas_8_final_reconexion_02,n0591,16,n0510 n0588 n0589 n0590 n0058 n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578 n0579,262146
+filas_8_final_reconexion_02,n0592,4,n0588 n0589 n0510 n0591,296
+filas_8_final_reconexion_02,n0592,8,n0588 n0589 n0510 n0591 n0590 n0058 n0586 n0587,66056
+filas_8_final_reconexion_02,n0592,16,n0588 n0589 n0510 n0591 n0590 n0058 n0586 n0587 n0583 n0584 n0057 n0505 n0585 n0581 n0582 n0578,4295098376
+filas_8_final_reconexion_03,n0582,4,n0578 n0579 n0056 n0500,
+filas_8_final_reconexion_03,n0582,8,n0578 n0579 n0056 n0500 n0581 n0580 n0576 n0577,
+filas_8_final_reconexion_03,n0582,16,n0578 n0579 n0056 n0500 n0581 n0580 n0576 n0577 n0573 n0574 n0495 n0575 n0571 n0572 n0568 n0569,
+filas_8_final_reconexion_03,n0583,4,n0581 n0582 n0578 n0579,
+filas_8_final_reconexion_03,n0583,8,n0581 n0582 n0578 n0579 n0056 n0500 n0580 n0576,
+filas_8_final_reconexion_03,n0583,16,n0581 n0582 n0578 n0579 n0056 n0500 n0580 n0576 n0577 n0573 n0574 n0495 n0575 n0571 n0572 n0568,
+filas_8_final_reconexion_03,n0584,4,n0505 n0579 n0581 n0582,
+filas_8_final_reconexion_03,n0584,8,n0505 n0579 n0581 n0582 n0583 n0578 n0056 n0500,
+filas_8_final_reconexion_03,n0584,16,n0505 n0579 n0581 n0582 n0583 n0578 n0056 n0500 n0580 n0576 n0577 n0573 n0574 n0495 n0575 n0571,
+filas_8_final_reconexion_04,n0597,4,a5 n0594 n0059 n0515,
+filas_8_final_reconexion_04,n0597,8,a5 n0594 n0059 n0515 n0596 n0593 n0595 n0591,524288
+filas_8_final_reconexion_04,n0597,16,a5 n0594 n0059 n0515 n0596 n0593 n0595 n0591 n0592 n0588 n0589 n0058 n0510 n0590 n0586 n0587,34359738368
+filas_8_final_reconexion_04,n0598,4,n0596 n0597 a5 n0594,
+filas_8_final_reconexion_04,n0598,8,n0596 n0597 a5 n0594 n0059 n0515 n0593 n0595,536870914
+filas_8_final_reconexion_04,n0598,16,n0596 n0597 a5 n0594 n0059 n0515 n0593 n0595 n0591 n0592 n0588 n0589 n0058 n0510 n0590 n0586,2305843009213693954
+filas_8_final_reconexion_04,n0599,4,n0060 n0520 n0596 n0597,
+filas_8_final_reconexion_04,n0599,8,n0060 n0520 n0596 n0597 n0598 a5 n0594 n0059,
+filas_8_final_reconexion_04,n0599,16,n0060 n0520 n0596 n0597 n0598 a5 n0594 n0059 n0515 n0593 n0595 n0591 n0592 n0588 n0589 n0058,
+filas_8_final_reconexion_05,n0607,4,n0603 n0604 n0061 n0525,
+filas_8_final_reconexion_05,n0607,8,n0603 n0604 n0061 n0525 n0606 n0605 n0601 n0602,
+filas_8_final_reconexion_05,n0607,16,n0603 n0604 n0061 n0525 n0606 n0605 n0601 n0602 n0598 n0599 n0060 n0520 n0600 n0596 n0597 n0593,
+filas_8_final_reconexion_05,n0608,4,n0606 n0607 n0603 n0604,
+filas_8_final_reconexion_05,n0608,8,n0606 n0607 n0603 n0604 n0061 n0525 n0605 n0601,
+filas_8_final_reconexion_05,n0608,16,n0606 n0607 n0603 n0604 n0061 n0525 n0605 n0601 n0602 n0598 n0599 n0060 n0520 n0600 n0596 n0597,
+filas_8_final_reconexion_05,n0609,4,b5 n0530 n0606 n0607,
+filas_8_final_reconexion_05,n0609,8,b5 n0530 n0606 n0607 n0608 n0603 n0604 n0061,
+filas_8_final_reconexion_05,n0609,16,b5 n0530 n0606 n0607 n0608 n0603 n0604 n0061 n0525 n0605 n0601 n0602 n0598 n0599 n0060 n0520,
+filas_8_final_reconexion_06,n0615,4,n0613 n0614 n0063 n0535,
+filas_8_final_reconexion_06,n0615,8,n0613 n0614 n0063 n0535 n0611 n0612 n0608 n0609,
+filas_8_final_reconexion_06,n0615,16,n0613 n0614 n0063 n0535 n0611 n0612 n0608 n0609 n0062 n0530 n0610 n0606 n0607 n0603 n0604 n0061,
+filas_8_final_reconexion_06,n0616,4,n0063 n0535 n0613 n0614,
+filas_8_final_reconexion_06,n0616,8,n0063 n0535 n0613 n0614 n0615 n0611 n0612 n0608,
+filas_8_final_reconexion_06,n0616,16,n0063 n0535 n0613 n0614 n0615 n0611 n0612 n0608 n0609 n0062 n0530 n0610 n0606 n0607 n0603 n0604,
+filas_8_final_reconexion_06,n0617,4,n0611 n0613 n0063 n0535,256
+filas_8_final_reconexion_06,n0617,8,n0611 n0613 n0063 n0535 n0616 n0614 n0615 n0612,65536
+filas_8_final_reconexion_06,n0617,16,n0611 n0613 n0063 n0535 n0616 n0614 n0615 n0612 n0608 n0609 n0062 n0530 n0610 n0606 n0607 n0603,4294967296
+wallace_8_producto_sustitucion_01,n0057,4,a1 b7 a0 n0056,
+wallace_8_producto_sustitucion_01,n0057,8,a1 b7 a0 n0056 a7 b6 n0055 a6,
+wallace_8_producto_sustitucion_01,n0057,16,a1 b7 a0 n0056 a7 b6 n0055 a6 n0054 a5 n0053 a4 n0052 a3 n0051 a2,
+wallace_8_producto_sustitucion_01,n0058,4,a2 b7 a1 n0057,32
+wallace_8_producto_sustitucion_01,n0058,8,a2 b7 a1 n0057 a0 n0056 a7 b6,512
+wallace_8_producto_sustitucion_01,n0058,16,a2 b7 a1 n0057 a0 n0056 a7 b6 n0055 a6 n0054 a5 n0053 a4 n0052 a3,131072
+wallace_8_producto_sustitucion_01,n0059,4,a3 b7 a2 n0058,
+wallace_8_producto_sustitucion_01,n0059,8,a3 b7 a2 n0058 a1 n0057 a0 n0056,
+wallace_8_producto_sustitucion_01,n0059,16,a3 b7 a2 n0058 a1 n0057 a0 n0056 a7 b6 n0055 a6 n0054 a5 n0053 a4,
+wallace_8_producto_sustitucion_02,n0057,4,a1 b7 a0 n0056,
+wallace_8_producto_sustitucion_02,n0057,8,a1 b7 a0 n0056 a7 b6 n0055 a6,
+wallace_8_producto_sustitucion_02,n0057,16,a1 b7 a0 n0056 a7 b6 n0055 a6 n0054 a5 n0053 a4 n0052 a3 n0051 a2,
+wallace_8_producto_sustitucion_02,n0058,4,a2 b7 a1 n0057,
+wallace_8_producto_sustitucion_02,n0058,8,a2 b7 a1 n0057 a0 n0056 a7 b6,
+wallace_8_producto_sustitucion_02,n0058,16,a2 b7 a1 n0057 a0 n0056 a7 b6 n0055 a6 n0054 a5 n0053 a4 n0052 a3,
+wallace_8_producto_sustitucion_02,n0059,4,a3 b7 a2 n0058,32
+wallace_8_producto_sustitucion_02,n0059,8,a3 b7 a2 n0058 a1 n0057 a0 n0056,512
+wallace_8_producto_sustitucion_02,n0059,16,a3 b7 a2 n0058 a1 n0057 a0 n0056 a7 b6 n0055 a6 n0054 a5 n0053 a4,131072
+wallace_8_producto_sustitucion_03,n0023,4,a7 b2 a6 n0022,
+wallace_8_producto_sustitucion_03,n0023,8,a7 b2 a6 n0022 a5 n0021 a4 n0020,
+wallace_8_producto_sustitucion_03,n0023,16,a7 b2 a6 n0022 a5 n0021 a4 n0020 a3 n0019 a2 n0018 a1 n0017 a0 n0016,
+wallace_8_producto_sustitucion_03,n0024,4,a0 b3 a7 b2,32
+wallace_8_producto_sustitucion_03,n0024,8,a0 b3 a7 b2 n0023 a6 n0022 a5,512
+wallace_8_producto_sustitucion_03,n0024,16,a0 b3 a7 b2 n0023 a6 n0022 a5 n0021 a4 n0020 a3 n0019 a2 n0018 a1,131072
+wallace_8_producto_sustitucion_03,n0025,4,a1 b3 a0 n0024,
+wallace_8_producto_sustitucion_03,n0025,8,a1 b3 a0 n0024 a7 b2 n0023 a6,
+wallace_8_producto_sustitucion_03,n0025,16,a1 b3 a0 n0024 a7 b2 n0023 a6 n0022 a5 n0021 a4 n0020 a3 n0019 a2,
+wallace_8_producto_sustitucion_04,n0007,4,a7 b0 a6 n0006,
+wallace_8_producto_sustitucion_04,n0007,8,a7 b0 a6 n0006 a5 n0005 a4 n0004,
+wallace_8_producto_sustitucion_04,n0007,16,a7 b0 a6 n0006 a5 n0005 a4 n0004 a3 n0003 a2 n0002 a1 n0001 a0 n0000,
+wallace_8_producto_sustitucion_04,n0008,4,a0 b1 a7 b0,
+wallace_8_producto_sustitucion_04,n0008,8,a0 b1 a7 b0 n0007 a6 n0006 a5,
+wallace_8_producto_sustitucion_04,n0008,16,a0 b1 a7 b0 n0007 a6 n0006 a5 n0005 a4 n0004 a3 n0003 a2 n0002 a1,
+wallace_8_producto_sustitucion_04,n0009,4,a1 b1 a0 n0008,32
+wallace_8_producto_sustitucion_04,n0009,8,a1 b1 a0 n0008 a7 b0 n0007 a6,512
+wallace_8_producto_sustitucion_04,n0009,16,a1 b1 a0 n0008 a7 b0 n0007 a6 n0006 a5 n0005 a4 n0004 a3 n0003 a2,131072
+wallace_8_producto_sustitucion_05,n0021,4,a5 b2 a4 n0020,
+wallace_8_producto_sustitucion_05,n0021,8,a5 b2 a4 n0020 a3 n0019 a2 n0018,
+wallace_8_producto_sustitucion_05,n0021,16,a5 b2 a4 n0020 a3 n0019 a2 n0018 a1 n0017 a0 n0016 a7 b1 n0015 a6,
+wallace_8_producto_sustitucion_05,n0022,4,a6 b2 a5 n0021,32
+wallace_8_producto_sustitucion_05,n0022,8,a6 b2 a5 n0021 a4 n0020 a3 n0019,512
+wallace_8_producto_sustitucion_05,n0022,16,a6 b2 a5 n0021 a4 n0020 a3 n0019 a2 n0018 a1 n0017 a0 n0016 a7 b1,131072
+wallace_8_producto_sustitucion_05,n0023,4,a7 b2 a6 n0022,
+wallace_8_producto_sustitucion_05,n0023,8,a7 b2 a6 n0022 a5 n0021 a4 n0020,
+wallace_8_producto_sustitucion_05,n0023,16,a7 b2 a6 n0022 a5 n0021 a4 n0020 a3 n0019 a2 n0018 a1 n0017 a0 n0016,
+wallace_8_producto_atasco_01,n0060,4,a4 b7 a3 n0059,
+wallace_8_producto_atasco_01,n0060,8,a4 b7 a3 n0059 a2 n0058 a1 n0057,
+wallace_8_producto_atasco_01,n0060,16,a4 b7 a3 n0059 a2 n0058 a1 n0057 a0 n0056 a7 b6 n0055 a6 n0054 a5,
+wallace_8_producto_atasco_01,n0061,4,a4 b7 n0060 a3,
+wallace_8_producto_atasco_01,n0061,8,a4 b7 n0060 a3 n0059 a2 n0058 a1,
+wallace_8_producto_atasco_01,n0061,16,a4 b7 n0060 a3 n0059 a2 n0058 a1 n0057 a0 n0056 a7 b6 n0055 a6 n0054,
+wallace_8_producto_atasco_01,n0062,4,a6 b7 n0061 a4,
+wallace_8_producto_atasco_01,n0062,8,a6 b7 n0061 a4 n0060 a3 n0059 a2,
+wallace_8_producto_atasco_01,n0062,16,a6 b7 n0061 a4 n0060 a3 n0059 a2 n0058 a1 n0057 a0 n0056 a7 b6 n0055,
+wallace_8_producto_atasco_02,n0035,4,a3 b4 a2 n0034,
+wallace_8_producto_atasco_02,n0035,8,a3 b4 a2 n0034 a1 n0033 a0 n0032,
+wallace_8_producto_atasco_02,n0035,16,a3 b4 a2 n0034 a1 n0033 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029 a4,
+wallace_8_producto_atasco_02,n0036,4,a3 b4 n0035 a2,
+wallace_8_producto_atasco_02,n0036,8,a3 b4 n0035 a2 n0034 a1 n0033 a0,
+wallace_8_producto_atasco_02,n0036,16,a3 b4 n0035 a2 n0034 a1 n0033 a0 n0032 a7 b3 n0031 a6 n0030 a5 n0029,
+wallace_8_producto_atasco_02,n0037,4,a5 b4 n0036 a3,
+wallace_8_producto_atasco_02,n0037,8,a5 b4 n0036 a3 n0035 a2 n0034 a1,
+wallace_8_producto_atasco_02,n0037,16,a5 b4 n0036 a3 n0035 a2 n0034 a1 n0033 a0 n0032 a7 b3 n0031 a6 n0030,
+wallace_8_producto_atasco_03,n0015,4,a6 b1 n0014 a5,
+wallace_8_producto_atasco_03,n0015,8,a6 b1 n0014 a5 n0013 a4 n0012 a3,
+wallace_8_producto_atasco_03,n0015,16,a6 b1 n0014 a5 n0013 a4 n0012 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7,35184372088832
+wallace_8_producto_atasco_03,n0016,4,a0 b2 n0015 a6,
+wallace_8_producto_atasco_03,n0016,8,a0 b2 n0015 a6 b1 n0014 a5 n0013,
+wallace_8_producto_atasco_03,n0016,16,a0 b2 n0015 a6 b1 n0014 a5 n0013 a4 n0012 a3 n0011 a2 n0010 a1 n0009,
+wallace_8_producto_atasco_03,n0017,4,a1 b2 a0 n0016,
+wallace_8_producto_atasco_03,n0017,8,a1 b2 a0 n0016 n0015 a6 b1 n0014,
+wallace_8_producto_atasco_03,n0017,16,a1 b2 a0 n0016 n0015 a6 b1 n0014 a5 n0013 a4 n0012 a3 n0011 a2 n0010,
+wallace_8_producto_atasco_04,n0054,4,a6 b6 a5 n0053,
+wallace_8_producto_atasco_04,n0054,8,a6 b6 a5 n0053 a4 n0052 a3 n0051,
+wallace_8_producto_atasco_04,n0054,16,a6 b6 a5 n0053 a4 n0052 a3 n0051 a2 n0050 a1 n0049 a0 n0048 a7 b5,
+wallace_8_producto_atasco_04,n0055,4,a6 b6 n0054 a5,
+wallace_8_producto_atasco_04,n0055,8,a6 b6 n0054 a5 n0053 a4 n0052 a3,
+wallace_8_producto_atasco_04,n0055,16,a6 b6 n0054 a5 n0053 a4 n0052 a3 n0051 a2 n0050 a1 n0049 a0 n0048 a7,35184372088832
+wallace_8_producto_atasco_04,n0056,4,a0 b7 n0055 a6,
+wallace_8_producto_atasco_04,n0056,8,a0 b7 n0055 a6 b6 n0054 a5 n0053,
+wallace_8_producto_atasco_04,n0056,16,a0 b7 n0055 a6 b6 n0054 a5 n0053 a4 n0052 a3 n0051 a2 n0050 a1 n0049,
+wallace_8_producto_atasco_05,n0050,4,a1 b6 n0049 a0,
+wallace_8_producto_atasco_05,n0050,8,a1 b6 n0049 a0 n0048 a7 b5 n0047,
+wallace_8_producto_atasco_05,n0050,16,a1 b6 n0049 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045 a4 n0044 a3 n0043,
+wallace_8_producto_atasco_05,n0051,4,a3 b6 n0050 a1,
+wallace_8_producto_atasco_05,n0051,8,a3 b6 n0050 a1 n0049 a0 n0048 a7,
+wallace_8_producto_atasco_05,n0051,16,a3 b6 n0050 a1 n0049 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045 a4 n0044,
+wallace_8_producto_atasco_05,n0052,4,a4 b6 a3 n0051,
+wallace_8_producto_atasco_05,n0052,8,a4 b6 a3 n0051 n0050 a1 n0049 a0,
+wallace_8_producto_atasco_05,n0052,16,a4 b6 a3 n0051 n0050 a1 n0049 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045,
+wallace_8_producto_inversion_01,n0001,4,a1 b0 a0 n0000,
+wallace_8_producto_inversion_01,n0001,8,a1 b0 a0 n0000 a2 a3 a4 a5,
+wallace_8_producto_inversion_01,n0001,16,a1 b0 a0 n0000 a2 a3 a4 a5 a6 a7 b1 b2 b3 b4 b5 b6,
+wallace_8_producto_inversion_01,n0002,4,a2 b0 a1 n0001,
+wallace_8_producto_inversion_01,n0002,8,a2 b0 a1 n0001 a0 n0000 a3 a4,
+wallace_8_producto_inversion_01,n0002,16,a2 b0 a1 n0001 a0 n0000 a3 a4 a5 a6 a7 b1 b2 b3 b4 b5,
+wallace_8_producto_inversion_01,n0003,4,a3 b0 a2 n0002,32
+wallace_8_producto_inversion_01,n0003,8,a3 b0 a2 n0002 a1 n0001 a0 n0000,512
+wallace_8_producto_inversion_01,n0003,16,a3 b0 a2 n0002 a1 n0001 a0 n0000 a4 a5 a6 a7 b1 b2 b3 b4,131072
+wallace_8_producto_inversion_02,n0002,4,a2 b0 a1 n0001,32
+wallace_8_producto_inversion_02,n0002,8,a2 b0 a1 n0001 a0 n0000 a3 a4,512
+wallace_8_producto_inversion_02,n0002,16,a2 b0 a1 n0001 a0 n0000 a3 a4 a5 a6 a7 b1 b2 b3 b4 b5,131072
+wallace_8_producto_inversion_02,n0003,4,a3 b0 a2 n0002,
+wallace_8_producto_inversion_02,n0003,8,a3 b0 a2 n0002 a1 n0001 a0 n0000,
+wallace_8_producto_inversion_02,n0003,16,a3 b0 a2 n0002 a1 n0001 a0 n0000 a4 a5 a6 a7 b1 b2 b3 b4,
+wallace_8_producto_inversion_02,n0004,4,a4 b0 a3 n0003,
+wallace_8_producto_inversion_02,n0004,8,a4 b0 a3 n0003 a2 n0002 a1 n0001,
+wallace_8_producto_inversion_02,n0004,16,a4 b0 a3 n0003 a2 n0002 a1 n0001 a0 n0000 a5 a6 a7 b1 b2 b3,
+wallace_8_producto_inversion_03,n0060,4,a4 b7 a3 n0059,32
+wallace_8_producto_inversion_03,n0060,8,a4 b7 a3 n0059 a2 n0058 a1 n0057,512
+wallace_8_producto_inversion_03,n0060,16,a4 b7 a3 n0059 a2 n0058 a1 n0057 a0 n0056 a7 b6 n0055 a6 n0054 a5,131072
+wallace_8_producto_inversion_03,n0061,4,a5 b7 a4 n0060,
+wallace_8_producto_inversion_03,n0061,8,a5 b7 a4 n0060 a3 n0059 a2 n0058,
+wallace_8_producto_inversion_03,n0061,16,a5 b7 a4 n0060 a3 n0059 a2 n0058 a1 n0057 a0 n0056 a7 b6 n0055 a6,
+wallace_8_producto_inversion_03,n0062,4,a6 b7 a5 n0061,
+wallace_8_producto_inversion_03,n0062,8,a6 b7 a5 n0061 a4 n0060 a3 n0059,
+wallace_8_producto_inversion_03,n0062,16,a6 b7 a5 n0061 a4 n0060 a3 n0059 a2 n0058 a1 n0057 a0 n0056 a7 b6,
+wallace_8_producto_inversion_04,n0012,4,a4 b1 a3 n0011,
+wallace_8_producto_inversion_04,n0012,8,a4 b1 a3 n0011 a2 n0010 a1 n0009,
+wallace_8_producto_inversion_04,n0012,16,a4 b1 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7 b0 n0007 a6 n0006 a5,
+wallace_8_producto_inversion_04,n0013,4,a5 b1 a4 n0012,
+wallace_8_producto_inversion_04,n0013,8,a5 b1 a4 n0012 a3 n0011 a2 n0010,
+wallace_8_producto_inversion_04,n0013,16,a5 b1 a4 n0012 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7 b0 n0007 a6,
+wallace_8_producto_inversion_04,n0014,4,a6 b1 a5 n0013,32
+wallace_8_producto_inversion_04,n0014,8,a6 b1 a5 n0013 a4 n0012 a3 n0011,512
+wallace_8_producto_inversion_04,n0014,16,a6 b1 a5 n0013 a4 n0012 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7 b0,131072
+wallace_8_producto_inversion_05,n0045,4,a5 b5 a4 n0044,32
+wallace_8_producto_inversion_05,n0045,8,a5 b5 a4 n0044 a3 n0043 a2 n0042,512
+wallace_8_producto_inversion_05,n0045,16,a5 b5 a4 n0044 a3 n0043 a2 n0042 a1 n0041 a0 n0040 a7 b4 n0039 a6,131072
+wallace_8_producto_inversion_05,n0046,4,a6 b5 a5 n0045,
+wallace_8_producto_inversion_05,n0046,8,a6 b5 a5 n0045 a4 n0044 a3 n0043,
+wallace_8_producto_inversion_05,n0046,16,a6 b5 a5 n0045 a4 n0044 a3 n0043 a2 n0042 a1 n0041 a0 n0040 a7 b4,
+wallace_8_producto_inversion_05,n0047,4,a7 b5 a6 n0046,
+wallace_8_producto_inversion_05,n0047,8,a7 b5 a6 n0046 a5 n0045 a4 n0044,
+wallace_8_producto_inversion_05,n0047,16,a7 b5 a6 n0046 a5 n0045 a4 n0044 a3 n0043 a2 n0042 a1 n0041 a0 n0040,
+wallace_8_producto_reconexion_01,n0030,4,a6 a7 a5 b3,128
+wallace_8_producto_reconexion_01,n0030,8,a6 a7 a5 b3 n0029 a4 n0028 a3,2048
+wallace_8_producto_reconexion_01,n0030,16,a6 a7 a5 b3 n0029 a4 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024 b2,524288
+wallace_8_producto_reconexion_01,n0031,4,a7 b3 a6 n0030,
+wallace_8_producto_reconexion_01,n0031,8,a7 b3 a6 n0030 a5 n0029 a4 n0028,
+wallace_8_producto_reconexion_01,n0031,16,a7 b3 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2 n0026 a1 n0025 a0 n0024,
+wallace_8_producto_reconexion_01,n0032,4,a0 b4 a7 b3,
+wallace_8_producto_reconexion_01,n0032,8,a0 b4 a7 b3 n0031 a6 n0030 a5,
+wallace_8_producto_reconexion_01,n0032,16,a0 b4 a7 b3 n0031 a6 n0030 a5 n0029 a4 n0028 a3 n0027 a2 n0026 a1,
+wallace_8_producto_reconexion_02,n0048,4,a0 b6 a7 b5,
+wallace_8_producto_reconexion_02,n0048,8,a0 b6 a7 b5 n0047 a6 n0046 a5,
+wallace_8_producto_reconexion_02,n0048,16,a0 b6 a7 b5 n0047 a6 n0046 a5 n0045 a4 n0044 a3 n0043 a2 n0042 a1,
+wallace_8_producto_reconexion_02,n0049,4,a1 b6 a0 n0048,
+wallace_8_producto_reconexion_02,n0049,8,a1 b6 a0 n0048 a7 b5 n0047 a6,
+wallace_8_producto_reconexion_02,n0049,16,a1 b6 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045 a4 n0044 a3 n0043 a2,
+wallace_8_producto_reconexion_02,n0050,4,a4 b6 a1 n0049,
+wallace_8_producto_reconexion_02,n0050,8,a4 b6 a1 n0049 a0 n0048 a7 b5,
+wallace_8_producto_reconexion_02,n0050,16,a4 b6 a1 n0049 a0 n0048 a7 b5 n0047 a6 n0046 a5 n0045 n0044 a3 n0043,
+wallace_8_producto_reconexion_03,n0056,4,a0 b7 a7 b6,
+wallace_8_producto_reconexion_03,n0056,8,a0 b7 a7 b6 n0055 a6 n0054 a5,
+wallace_8_producto_reconexion_03,n0056,16,a0 b7 a7 b6 n0055 a6 n0054 a5 n0053 a4 n0052 a3 n0051 a2 n0050 a1,
+wallace_8_producto_reconexion_03,n0057,4,a6 b7 a0 n0056,
+wallace_8_producto_reconexion_03,n0057,8,a6 b7 a0 n0056 a7 b6 n0055 n0054,
+wallace_8_producto_reconexion_03,n0057,16,a6 b7 a0 n0056 a7 b6 n0055 n0054 a5 n0053 a4 n0052 a3 n0051 a2 n0050,
+wallace_8_producto_reconexion_03,n0058,4,a2 b7 a6 n0057,
+wallace_8_producto_reconexion_03,n0058,8,a2 b7 a6 n0057 a0 n0056 a7 b6,
+wallace_8_producto_reconexion_03,n0058,16,a2 b7 a6 n0057 a0 n0056 a7 b6 n0055 n0054 a5 n0053 a4 n0052 a3 n0051,
+wallace_8_producto_reconexion_04,n0013,4,a5 b1 a4 n0012,
+wallace_8_producto_reconexion_04,n0013,8,a5 b1 a4 n0012 a3 n0011 a2 n0010,
+wallace_8_producto_reconexion_04,n0013,16,a5 b1 a4 n0012 a3 n0011 a2 n0010 a1 n0009 a0 n0008 a7 b0 n0007 a6,
+wallace_8_producto_reconexion_04,n0014,4,a0 b1 a5 n0013,
+wallace_8_producto_reconexion_04,n0014,8,a0 b1 a5 n0013 a4 n0012 a3 n0011,
+wallace_8_producto_reconexion_04,n0014,16,a0 b1 a5 n0013 a4 n0012 a3 n0011 a2 n0010 a1 n0009 n0008 a7 b0 n0007,
+wallace_8_producto_reconexion_04,n0015,4,a7 b1 a0 n0014,
+wallace_8_producto_reconexion_04,n0015,8,a7 b1 a0 n0014 a5 n0013 a4 n0012,
+wallace_8_producto_reconexion_04,n0015,16,a7 b1 a0 n0014 a5 n0013 a4 n0012 a3 n0011 a2 n0010 a1 n0009 n0008 b0,
+wallace_8_producto_reconexion_05,n0062,4,a6 n0058 a5 b7,128
+wallace_8_producto_reconexion_05,n0062,8,a6 n0058 a5 b7 n0061 a4 n0060 a3,2048
+wallace_8_producto_reconexion_05,n0062,16,a6 n0058 a5 b7 n0061 a4 n0060 a3 n0059 a2 a1 n0057 a0 n0056 a7 b6,524288
+wallace_8_producto_reconexion_05,n0063,4,a7 b7 a6 n0058,
+wallace_8_producto_reconexion_05,n0063,8,a7 b7 a6 n0058 n0062 a5 n0061 a4,
+wallace_8_producto_reconexion_05,n0063,16,a7 b7 a6 n0058 n0062 a5 n0061 a4 n0060 a3 n0059 a2 a1 n0057 a0 n0056,
+wallace_8_producto_reconexion_05,n0064,4,n0009 n0016 a7 b7,
+wallace_8_producto_reconexion_05,n0064,8,n0009 n0016 a7 b7 n0063 a6 n0058 n0062,
+wallace_8_producto_reconexion_05,n0064,16,n0009 n0016 a7 b7 n0063 a6 n0058 n0062 a5 n0061 a4 n0060 a3 n0059 a2 a1,
+wallace_8_reduccion_sustitucion_01,n0266,4,n0208 n0210 n0258 n0264,32
+wallace_8_reduccion_sustitucion_01,n0266,8,n0208 n0210 n0258 n0264 n0265 n0261 n0262 n0263,512
+wallace_8_reduccion_sustitucion_01,n0266,16,n0208 n0210 n0258 n0264 n0265 n0261 n0262 n0263 n0243 n0259 n0218 n0220 n0260 n0256 n0257 n0238,131072
+wallace_8_reduccion_sustitucion_01,n0267,4,n0258 n0264 n0208 n0210,
+wallace_8_reduccion_sustitucion_01,n0267,8,n0258 n0264 n0208 n0210 n0266 n0265 n0261 n0262,
+wallace_8_reduccion_sustitucion_01,n0267,16,n0258 n0264 n0208 n0210 n0266 n0265 n0261 n0262 n0263 n0243 n0259 n0218 n0220 n0260 n0256 n0257,
+wallace_8_reduccion_sustitucion_01,n0268,4,n0266 n0267 n0258 n0264,22
+wallace_8_reduccion_sustitucion_01,n0268,8,n0266 n0267 n0258 n0264 n0208 n0210 n0265 n0261,22
+wallace_8_reduccion_sustitucion_01,n0268,16,n0266 n0267 n0258 n0264 n0208 n0210 n0265 n0261 n0262 n0263 n0243 n0259 n0218 n0220 n0260 n0256,22
+wallace_8_reduccion_sustitucion_03,n0261,4,n0218 n0220 n0243 n0259,
+wallace_8_reduccion_sustitucion_03,n0261,8,n0218 n0220 n0243 n0259 n0260 n0256 n0257 n0258,
+wallace_8_reduccion_sustitucion_03,n0261,16,n0218 n0220 n0243 n0259 n0260 n0256 n0257 n0258 n0238 n0254 n0158 n0205 n0255 n0251 n0252 n0253,
+wallace_8_reduccion_sustitucion_03,n0262,4,n0243 n0259 n0218 n0220,32
+wallace_8_reduccion_sustitucion_03,n0262,8,n0243 n0259 n0218 n0220 n0261 n0260 n0256 n0257,512
+wallace_8_reduccion_sustitucion_03,n0262,16,n0243 n0259 n0218 n0220 n0261 n0260 n0256 n0257 n0258 n0238 n0254 n0158 n0205 n0255 n0251 n0252,131072
+wallace_8_reduccion_sustitucion_03,n0263,4,n0261 n0262 n0243 n0259,30
+wallace_8_reduccion_sustitucion_03,n0263,8,n0261 n0262 n0243 n0259 n0218 n0220 n0260 n0256,30
+wallace_8_reduccion_sustitucion_03,n0263,16,n0261 n0262 n0243 n0259 n0218 n0220 n0260 n0256 n0257 n0258 n0238 n0254 n0158 n0205 n0255 n0251,30
+wallace_8_reduccion_sustitucion_04,n0174,4,n0015 n0115 n0171 n0172,
+wallace_8_reduccion_sustitucion_04,n0174,8,n0015 n0115 n0171 n0172 n0173 n0093 n0169 n0098,
+wallace_8_reduccion_sustitucion_04,n0174,16,n0015 n0115 n0171 n0172 n0173 n0093 n0169 n0098 n0100 n0170 n0166 n0167 n0168 n0105 n0164 n0007,
+wallace_8_reduccion_sustitucion_04,n0175,4,n0110 n0174 n0015 n0115,6
+wallace_8_reduccion_sustitucion_04,n0175,8,n0110 n0174 n0015 n0115 n0171 n0172 n0173 n0093,6
+wallace_8_reduccion_sustitucion_04,n0175,16,n0110 n0174 n0015 n0115 n0171 n0172 n0173 n0093 n0169 n0098 n0100 n0170 n0166 n0167 n0168 n0105,6
+wallace_8_reduccion_sustitucion_04,n0176,4,n0015 n0115 n0110 n0174,
+wallace_8_reduccion_sustitucion_04,n0176,8,n0015 n0115 n0110 n0174 n0175 n0171 n0172 n0173,
+wallace_8_reduccion_sustitucion_04,n0176,16,n0015 n0115 n0110 n0174 n0175 n0171 n0172 n0173 n0093 n0169 n0098 n0100 n0170 n0166 n0167 n0168,
+wallace_8_reduccion_sustitucion_05,n0077,4,n0018 n0074 n0025 n0032,32
+wallace_8_reduccion_sustitucion_05,n0077,8,n0018 n0074 n0025 n0032 n0076 n0075 n0071 n0072,512
+wallace_8_reduccion_sustitucion_05,n0077,16,n0018 n0074 n0025 n0032 n0076 n0075 n0071 n0072 n0073 n0010 n0069 n0017 n0024 n0070 n0066 n0067,131072
+wallace_8_reduccion_sustitucion_05,n0078,4,n0076 n0077 n0018 n0074,30
+wallace_8_reduccion_sustitucion_05,n0078,8,n0076 n0077 n0018 n0074 n0025 n0032 n0075 n0071,30
+wallace_8_reduccion_sustitucion_05,n0078,16,n0076 n0077 n0018 n0074 n0025 n0032 n0075 n0071 n0072 n0073 n0010 n0069 n0017 n0024 n0070 n0066,30
+wallace_8_reduccion_sustitucion_05,n0079,4,n0033 n0040 n0076 n0077,
+wallace_8_reduccion_sustitucion_05,n0079,8,n0033 n0040 n0076 n0077 n0078 n0018 n0074 n0025,
+wallace_8_reduccion_sustitucion_05,n0079,16,n0033 n0040 n0076 n0077 n0078 n0018 n0074 n0025 n0032 n0075 n0071 n0072 n0073 n0010 n0069 n0017,
+wallace_8_reduccion_sustitucion_06,n0104,4,n0028 n0035 n0101 n0102,
+wallace_8_reduccion_sustitucion_06,n0104,8,n0028 n0035 n0101 n0102 n0103 n0042 n0099 n0049,
+wallace_8_reduccion_sustitucion_06,n0104,16,n0028 n0035 n0101 n0102 n0103 n0042 n0099 n0049 n0056 n0100 n0096 n0097 n0098 n0013 n0094 n0020,
+wallace_8_reduccion_sustitucion_06,n0105,4,n0021 n0104 n0028 n0035,
+wallace_8_reduccion_sustitucion_06,n0105,8,n0021 n0104 n0028 n0035 n0101 n0102 n0103 n0042,
+wallace_8_reduccion_sustitucion_06,n0105,16,n0021 n0104 n0028 n0035 n0101 n0102 n0103 n0042 n0099 n0049 n0056 n0100 n0096 n0097 n0098 n0013,
+wallace_8_reduccion_sustitucion_06,n0106,4,n0028 n0035 n0021 n0104,32
+wallace_8_reduccion_sustitucion_06,n0106,8,n0028 n0035 n0021 n0104 n0105 n0101 n0102 n0103,512
+wallace_8_reduccion_sustitucion_06,n0106,16,n0028 n0035 n0021 n0104 n0105 n0101 n0102 n0103 n0042 n0099 n0049 n0056 n0100 n0096 n0097 n0098,131072
+wallace_8_reduccion_atasco_01,n0243,4,n0215 n0239 n0242 n0168,536
+wallace_8_reduccion_atasco_01,n0243,8,n0215 n0239 n0242 n0168 n0173 n0241 n0240 n0236,72
+wallace_8_reduccion_atasco_01,n0243,16,n0215 n0239 n0242 n0168 n0173 n0241 n0240 n0236 n0237 n0238 n0203 n0234 n0153 n0155 n0235 n0231,72
+wallace_8_reduccion_atasco_01,n0244,4,n0183 n0225 n0243 n0215,
+wallace_8_reduccion_atasco_01,n0244,8,n0183 n0225 n0243 n0215 n0239 n0242 n0168 n0173,
+wallace_8_reduccion_atasco_01,n0244,16,n0183 n0225 n0243 n0215 n0239 n0242 n0168 n0173 n0241 n0240 n0236 n0237 n0238 n0203 n0234 n0153,
+wallace_8_reduccion_atasco_01,n0245,4,n0223 n0244 n0183 n0225,
+wallace_8_reduccion_atasco_01,n0245,8,n0223 n0244 n0183 n0225 n0243 n0215 n0239 n0242,
+wallace_8_reduccion_atasco_01,n0245,16,n0223 n0244 n0183 n0225 n0243 n0215 n0239 n0242 n0168 n0173 n0241 n0240 n0236 n0237 n0238 n0203,
+wallace_8_reduccion_atasco_02,n0147,4,n0068 n0144 n0003 n0070,
+wallace_8_reduccion_atasco_02,n0147,8,n0068 n0144 n0003 n0070 n0146 n0145 n0141 n0142,
+wallace_8_reduccion_atasco_02,n0147,16,n0068 n0144 n0003 n0070 n0146 n0145 n0141 n0142 n0143 n0047 n0139 n0054 n0061 n0140 n0136 n0137,
+wallace_8_reduccion_atasco_02,n0148,4,n0068 n0144 n0147 n0003,536
+wallace_8_reduccion_atasco_02,n0148,8,n0068 n0144 n0147 n0003 n0070 n0146 n0145 n0141,72
+wallace_8_reduccion_atasco_02,n0148,16,n0068 n0144 n0147 n0003 n0070 n0146 n0145 n0141 n0142 n0143 n0047 n0139 n0054 n0061 n0140 n0136,72
+wallace_8_reduccion_atasco_02,n0149,4,n0004 n0011 n0148 n0068,
+wallace_8_reduccion_atasco_02,n0149,8,n0004 n0011 n0148 n0068 n0144 n0147 n0003 n0070,
+wallace_8_reduccion_atasco_02,n0149,16,n0004 n0011 n0148 n0068 n0144 n0147 n0003 n0070 n0146 n0145 n0141 n0142 n0143 n0047 n0139 n0054,
+wallace_8_reduccion_atasco_03,n0066,4,n0009 n0016 n0002 n0064,
+wallace_8_reduccion_atasco_03,n0066,8,n0009 n0016 n0002 n0064 n0065 a7 b7 n0063,
+wallace_8_reduccion_atasco_03,n0066,16,n0009 n0016 n0002 n0064 n0065 a7 b7 n0063 a6 n0062 a5 n0061 a4 n0060 a3 n0059,
+wallace_8_reduccion_atasco_03,n0067,4,n0009 n0016 n0066 n0002,640
+wallace_8_reduccion_atasco_03,n0067,8,n0009 n0016 n0066 n0002 n0064 n0065 a7 b7,133120
+wallace_8_reduccion_atasco_03,n0067,16,n0009 n0016 n0066 n0002 n0064 n0065 a7 b7 n0063 a6 n0062 a5 n0061 a4 n0060 a3,8590458880
+wallace_8_reduccion_atasco_03,n0068,4,n0066 n0067 n0009 n0016,
+wallace_8_reduccion_atasco_03,n0068,8,n0066 n0067 n0009 n0016 n0002 n0064 n0065 a7,142606338
+wallace_8_reduccion_atasco_03,n0068,16,n0066 n0067 n0009 n0016 n0002 n0064 n0065 a7 b7 n0063 a6 n0062 a5 n0061 a4 n0060,576601489791778818
+wallace_8_reduccion_atasco_04,n0121,4,n0051 n0058 n0044 n0119,
+wallace_8_reduccion_atasco_04,n0121,8,n0051 n0058 n0044 n0119 n0120 n0116 n0117 n0118,
+wallace_8_reduccion_atasco_04,n0121,16,n0051 n0058 n0044 n0119 n0120 n0116 n0117 n0118 n0022 n0114 n0029 n0036 n0115 n0111 n0112 n0113,
+wallace_8_reduccion_atasco_04,n0122,4,n0044 n0119 n0051 n0058,
+wallace_8_reduccion_atasco_04,n0122,8,n0044 n0119 n0051 n0058 n0121 n0120 n0116 n0117,
+wallace_8_reduccion_atasco_04,n0122,16,n0044 n0119 n0051 n0058 n0121 n0120 n0116 n0117 n0118 n0022 n0114 n0029 n0036 n0115 n0111 n0112,
+wallace_8_reduccion_atasco_04,n0123,4,n0044 n0119 n0122 n0051,536
+wallace_8_reduccion_atasco_04,n0123,8,n0044 n0119 n0122 n0051 n0058 n0121 n0120 n0116,72
+wallace_8_reduccion_atasco_04,n0123,16,n0044 n0119 n0122 n0051 n0058 n0121 n0120 n0116 n0117 n0118 n0022 n0114 n0029 n0036 n0115 n0111,72
+wallace_8_reduccion_atasco_05,n0258,4,n0256 n0257 n0238 n0254,
+wallace_8_reduccion_atasco_05,n0258,8,n0256 n0257 n0238 n0254 n0158 n0205 n0255 n0251,
+wallace_8_reduccion_atasco_05,n0258,16,n0256 n0257 n0238 n0254 n0158 n0205 n0255 n0251 n0252 n0253 n0228 n0249 n0188 n0190 n0250 n0246,
+wallace_8_reduccion_atasco_05,n0259,4,n0256 n0257 n0258 n0238,
+wallace_8_reduccion_atasco_05,n0259,8,n0256 n0257 n0258 n0238 n0254 n0158 n0205 n0255,
+wallace_8_reduccion_atasco_05,n0259,16,n0256 n0257 n0258 n0238 n0254 n0158 n0205 n0255 n0251 n0252 n0253 n0228 n0249 n0188 n0190 n0250,
+wallace_8_reduccion_atasco_05,n0260,4,n0243 n0259 n0256 n0257,
+wallace_8_reduccion_atasco_05,n0260,8,n0243 n0259 n0256 n0257 n0258 n0238 n0254 n0158,
+wallace_8_reduccion_atasco_05,n0260,16,n0243 n0259 n0256 n0257 n0258 n0238 n0254 n0158 n0205 n0255 n0251 n0252 n0253 n0228 n0249 n0188,
+wallace_8_reduccion_inversion_01,n0081,4,n0033 n0040 n0026 n0079,
+wallace_8_reduccion_inversion_01,n0081,8,n0033 n0040 n0026 n0079 n0080 n0076 n0077 n0078,
+wallace_8_reduccion_inversion_01,n0081,16,n0033 n0040 n0026 n0079 n0080 n0076 n0077 n0078 n0018 n0074 n0025 n0032 n0075 n0071 n0072 n0073,
+wallace_8_reduccion_inversion_01,n0082,4,n0026 n0079 n0033 n0040,
+wallace_8_reduccion_inversion_01,n0082,8,n0026 n0079 n0033 n0040 n0081 n0080 n0076 n0077,
+wallace_8_reduccion_inversion_01,n0082,16,n0026 n0079 n0033 n0040 n0081 n0080 n0076 n0077 n0078 n0018 n0074 n0025 n0032 n0075 n0071 n0072,
+wallace_8_reduccion_inversion_01,n0083,4,n0081 n0082 n0026 n0079,6
+wallace_8_reduccion_inversion_01,n0083,8,n0081 n0082 n0026 n0079 n0033 n0040 n0080 n0076,6
+wallace_8_reduccion_inversion_01,n0083,16,n0081 n0082 n0026 n0079 n0033 n0040 n0080 n0076 n0077 n0078 n0018 n0074 n0025 n0032 n0075 n0071,6
+wallace_8_reduccion_inversion_02,n0244,4,n0183 n0225 n0241 n0242,
+wallace_8_reduccion_inversion_02,n0244,8,n0183 n0225 n0241 n0242 n0243 n0215 n0239 n0168,
+wallace_8_reduccion_inversion_02,n0244,16,n0183 n0225 n0241 n0242 n0243 n0215 n0239 n0168 n0173 n0240 n0236 n0237 n0238 n0203 n0234 n0153,
+wallace_8_reduccion_inversion_02,n0245,4,n0223 n0244 n0183 n0225,6
+wallace_8_reduccion_inversion_02,n0245,8,n0223 n0244 n0183 n0225 n0241 n0242 n0243 n0215,6
+wallace_8_reduccion_inversion_02,n0245,16,n0223 n0244 n0183 n0225 n0241 n0242 n0243 n0215 n0239 n0168 n0173 n0240 n0236 n0237 n0238 n0203,6
+wallace_8_reduccion_inversion_02,n0246,4,n0183 n0225 n0223 n0244,
+wallace_8_reduccion_inversion_02,n0246,8,n0183 n0225 n0223 n0244 n0245 n0241 n0242 n0243,
+wallace_8_reduccion_inversion_02,n0246,16,n0183 n0225 n0223 n0244 n0245 n0241 n0242 n0243 n0215 n0239 n0168 n0173 n0240 n0236 n0237 n0238,
+wallace_8_reduccion_inversion_03,n0148,4,n0146 n0147 n0068 n0144,
+wallace_8_reduccion_inversion_03,n0148,8,n0146 n0147 n0068 n0144 n0003 n0070 n0145 n0141,
+wallace_8_reduccion_inversion_03,n0148,16,n0146 n0147 n0068 n0144 n0003 n0070 n0145 n0141 n0142 n0143 n0047 n0139 n0054 n0061 n0140 n0136,
+wallace_8_reduccion_inversion_03,n0149,4,n0004 n0011 n0146 n0147,6
+wallace_8_reduccion_inversion_03,n0149,8,n0004 n0011 n0146 n0147 n0148 n0068 n0144 n0003,6
+wallace_8_reduccion_inversion_03,n0149,16,n0004 n0011 n0146 n0147 n0148 n0068 n0144 n0003 n0070 n0145 n0141 n0142 n0143 n0047 n0139 n0054,6
+wallace_8_reduccion_inversion_03,n0150,4,n0075 n0149 n0004 n0011,
+wallace_8_reduccion_inversion_03,n0150,8,n0075 n0149 n0004 n0011 n0146 n0147 n0148 n0068,
+wallace_8_reduccion_inversion_03,n0150,16,n0075 n0149 n0004 n0011 n0146 n0147 n0148 n0068 n0144 n0003 n0070 n0145 n0141 n0142 n0143 n0047,
+wallace_8_reduccion_inversion_04,n0258,4,n0256 n0257 n0238 n0254,
+wallace_8_reduccion_inversion_04,n0258,8,n0256 n0257 n0238 n0254 n0158 n0205 n0255 n0251,
+wallace_8_reduccion_inversion_04,n0258,16,n0256 n0257 n0238 n0254 n0158 n0205 n0255 n0251 n0252 n0253 n0228 n0249 n0188 n0190 n0250 n0246,
+wallace_8_reduccion_inversion_04,n0259,4,n0218 n0220 n0256 n0257,
+wallace_8_reduccion_inversion_04,n0259,8,n0218 n0220 n0256 n0257 n0258 n0238 n0254 n0158,
+wallace_8_reduccion_inversion_04,n0259,16,n0218 n0220 n0256 n0257 n0258 n0238 n0254 n0158 n0205 n0255 n0251 n0252 n0253 n0228 n0249 n0188,
+wallace_8_reduccion_inversion_04,n0260,4,n0243 n0259 n0218 n0220,6
+wallace_8_reduccion_inversion_04,n0260,8,n0243 n0259 n0218 n0220 n0256 n0257 n0258 n0238,6
+wallace_8_reduccion_inversion_04,n0260,16,n0243 n0259 n0218 n0220 n0256 n0257 n0258 n0238 n0254 n0158 n0205 n0255 n0251 n0252 n0253 n0228,6
+wallace_8_reduccion_inversion_05,n0157,4,n0078 n0154 n0080 n0085,
+wallace_8_reduccion_inversion_05,n0157,8,n0078 n0154 n0080 n0085 n0156 n0155 n0151 n0152,
+wallace_8_reduccion_inversion_05,n0157,16,n0078 n0154 n0080 n0085 n0156 n0155 n0151 n0152 n0153 n0075 n0149 n0004 n0011 n0150 n0146 n0147,
+wallace_8_reduccion_inversion_05,n0158,4,n0156 n0157 n0078 n0154,
+wallace_8_reduccion_inversion_05,n0158,8,n0156 n0157 n0078 n0154 n0080 n0085 n0155 n0151,
+wallace_8_reduccion_inversion_05,n0158,16,n0156 n0157 n0078 n0154 n0080 n0085 n0155 n0151 n0152 n0153 n0075 n0149 n0004 n0011 n0150 n0146,
+wallace_8_reduccion_inversion_05,n0159,4,n0006 n0095 n0156 n0157,6
+wallace_8_reduccion_inversion_05,n0159,8,n0006 n0095 n0156 n0157 n0158 n0078 n0154 n0080,6
+wallace_8_reduccion_inversion_05,n0159,16,n0006 n0095 n0156 n0157 n0158 n0078 n0154 n0080 n0085 n0155 n0151 n0152 n0153 n0075 n0149 n0004,6
+wallace_8_reduccion_reconexion_01,n0158,4,a0 n0156 n0078 n0154,1028
+wallace_8_reduccion_reconexion_01,n0158,8,a0 n0156 n0078 n0154 n0157 n0080 n0085 n0155,36
+wallace_8_reduccion_reconexion_01,n0158,16,a0 n0156 n0078 n0154 n0157 n0080 n0085 n0155 n0151 n0152 n0153 n0075 n0149 n0004 n0011 n0150,36
+wallace_8_reduccion_reconexion_01,n0159,4,n0006 n0095 a0 n0156,
+wallace_8_reduccion_reconexion_01,n0159,8,n0006 n0095 a0 n0156 n0158 n0078 n0154 n0157,
+wallace_8_reduccion_reconexion_01,n0159,16,n0006 n0095 a0 n0156 n0158 n0078 n0154 n0157 n0080 n0085 n0155 n0151 n0152 n0153 n0075 n0149,
+wallace_8_reduccion_reconexion_01,n0160,4,n0090 n0159 n0006 n0095,
+wallace_8_reduccion_reconexion_01,n0160,8,n0090 n0159 n0006 n0095 a0 n0156 n0158 n0078,
+wallace_8_reduccion_reconexion_01,n0160,16,n0090 n0159 n0006 n0095 a0 n0156 n0158 n0078 n0154 n0157 n0080 n0085 n0155 n0151 n0152 n0153,
+wallace_8_reduccion_reconexion_02,n0248,4,a5 n0247 n0223 n0244,
+wallace_8_reduccion_reconexion_02,n0248,8,a5 n0247 n0223 n0244 n0183 n0225 n0246 n0245,132
+wallace_8_reduccion_reconexion_02,n0248,16,a5 n0247 n0223 n0244 n0183 n0225 n0246 n0245 n0241 n0242 n0243 n0215 n0239 n0168 n0173 n0240,132
+wallace_8_reduccion_reconexion_02,n0249,4,n0188 n0190 a5 n0247,
+wallace_8_reduccion_reconexion_02,n0249,8,n0188 n0190 a5 n0247 n0248 n0223 n0244 n0183,
+wallace_8_reduccion_reconexion_02,n0249,16,n0188 n0190 a5 n0247 n0248 n0223 n0244 n0183 n0225 n0246 n0245 n0241 n0242 n0243 n0215 n0239,
+wallace_8_reduccion_reconexion_02,n0250,4,n0228 n0249 n0188 n0190,
+wallace_8_reduccion_reconexion_02,n0250,8,n0228 n0249 n0188 n0190 a5 n0247 n0248 n0223,
+wallace_8_reduccion_reconexion_02,n0250,16,n0228 n0249 n0188 n0190 a5 n0247 n0248 n0223 n0244 n0183 n0225 n0246 n0245 n0241 n0242 n0243,
+wallace_8_reduccion_reconexion_03,n0165,4,n0105 n0160 n0007 n0014,26
+wallace_8_reduccion_reconexion_03,n0165,8,n0105 n0160 n0007 n0014 n0164 n0161 n0162 n0163,26
+wallace_8_reduccion_reconexion_03,n0165,16,n0105 n0160 n0007 n0014 n0164 n0161 n0162 n0163 n0090 n0159 n0006 n0095 n0156 n0157 n0158 n0078,26
+wallace_8_reduccion_reconexion_03,n0166,4,n0007 n0014 n0105 n0160,
+wallace_8_reduccion_reconexion_03,n0166,8,n0007 n0014 n0105 n0160 n0165 n0164 n0161 n0162,
+wallace_8_reduccion_reconexion_03,n0166,16,n0007 n0014 n0105 n0160 n0165 n0164 n0161 n0162 n0163 n0090 n0159 n0006 n0095 n0156 n0157 n0158,
+wallace_8_reduccion_reconexion_03,n0167,4,n0105 n0164 n0007 n0014,
+wallace_8_reduccion_reconexion_03,n0167,8,n0105 n0164 n0007 n0014 n0166 n0160 n0165 n0161,
+wallace_8_reduccion_reconexion_03,n0167,16,n0105 n0164 n0007 n0014 n0166 n0160 n0165 n0161 n0162 n0163 n0090 n0159 n0006 n0095 n0156 n0157,
+wallace_8_reduccion_reconexion_04,n0204,4,n0083 n0088 n0201 n0202,
+wallace_8_reduccion_reconexion_04,n0204,8,n0083 n0088 n0201 n0202 n0203 n0148 n0199 n0073,
+wallace_8_reduccion_reconexion_04,n0204,16,n0083 n0088 n0201 n0202 n0203 n0148 n0199 n0073 n0150 n0200 n0196 n0197 n0198 n0143 n0194 n0055,
+wallace_8_reduccion_reconexion_04,n0205,4,a2 n0160 n0083 n0088,28
+wallace_8_reduccion_reconexion_04,n0205,8,a2 n0160 n0083 n0088 n0204 n0201 n0202 n0203,28
+wallace_8_reduccion_reconexion_04,n0205,16,a2 n0160 n0083 n0088 n0204 n0201 n0202 n0203 n0148 n0199 n0073 n0150 n0200 n0196 n0197 n0198,28
+wallace_8_reduccion_reconexion_04,n0206,4,n0083 n0088 a2 n0160,
+wallace_8_reduccion_reconexion_04,n0206,8,n0083 n0088 a2 n0160 n0205 n0204 n0201 n0202,
+wallace_8_reduccion_reconexion_04,n0206,16,n0083 n0088 a2 n0160 n0205 n0204 n0201 n0202 n0203 n0148 n0199 n0073 n0150 n0200 n0196 n0197,
+wallace_8_reduccion_reconexion_05,n0270,4,n0268 n0269 n0213 n0240,
+wallace_8_reduccion_reconexion_05,n0270,8,n0268 n0269 n0213 n0240 n0266 n0267 n0258 n0264,
+wallace_8_reduccion_reconexion_05,n0270,16,n0268 n0269 n0213 n0240 n0266 n0267 n0258 n0264 n0208 n0210 n0265 n0261 n0262 n0263 n0243 n0259,
+wallace_8_reduccion_reconexion_05,n0271,4,a5 n0240 n0268 n0269,516
+wallace_8_reduccion_reconexion_05,n0271,8,a5 n0240 n0268 n0269 n0270 n0213 n0266 n0267,131076
+wallace_8_reduccion_reconexion_05,n0271,16,a5 n0240 n0268 n0269 n0270 n0213 n0266 n0267 n0258 n0264 n0208 n0210 n0265 n0261 n0262 n0263,8589934596
+wallace_8_reduccion_reconexion_05,n0272,4,n0268 n0269 a5 n0240,
+wallace_8_reduccion_reconexion_05,n0272,8,n0268 n0269 a5 n0240 n0271 n0270 n0213 n0266,
+wallace_8_reduccion_reconexion_05,n0272,16,n0268 n0269 a5 n0240 n0271 n0270 n0213 n0266 n0267 n0258 n0264 n0208 n0210 n0265 n0261 n0262,
+wallace_8_final_sustitucion_01,n0344,4,n0063 n0198 n0341 n0342,
+wallace_8_final_sustitucion_01,n0344,8,n0063 n0198 n0341 n0342 n0343 n0338 n0339 n0195,
+wallace_8_final_sustitucion_01,n0344,16,n0063 n0198 n0341 n0342 n0343 n0338 n0339 n0195 n0233 n0340 n0336 n0337 n0333 n0334 n0230 n0253,
+wallace_8_final_sustitucion_01,n0345,4,n0343 n0344 n0063 n0198,
+wallace_8_final_sustitucion_01,n0345,8,n0343 n0344 n0063 n0198 n0341 n0342 n0338 n0339,
+wallace_8_final_sustitucion_01,n0345,16,n0343 n0344 n0063 n0198 n0341 n0342 n0338 n0339 n0195 n0233 n0340 n0336 n0337 n0333 n0334 n0230,
+wallace_8_final_sustitucion_01,n0346,4,n0063 n0198 n0343 n0344,32
+wallace_8_final_sustitucion_01,n0346,8,n0063 n0198 n0343 n0344 n0345 n0341 n0342 n0338,512
+wallace_8_final_sustitucion_01,n0346,16,n0063 n0198 n0343 n0344 n0345 n0341 n0342 n0338 n0339 n0195 n0233 n0340 n0336 n0337 n0333 n0334,131072
+wallace_8_final_sustitucion_02,n0295,4,n0293 n0294 n0200 n0291,6
+wallace_8_final_sustitucion_02,n0295,8,n0293 n0294 n0200 n0291 n0292 n0288 n0289 n0145,6
+wallace_8_final_sustitucion_02,n0295,16,n0293 n0294 n0200 n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281,6
+wallace_8_final_sustitucion_02,n0296,4,n0200 n0293 n0294 n0295,
+wallace_8_final_sustitucion_02,n0296,8,n0200 n0293 n0294 n0295 n0291 n0292 n0288 n0289,
+wallace_8_final_sustitucion_02,n0296,16,n0200 n0293 n0294 n0295 n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287 n0283 n0284 n0065 n0285,
+wallace_8_final_sustitucion_02,n0297,4,n0293 n0294 n0200 n0296,
+wallace_8_final_sustitucion_02,n0297,8,n0293 n0294 n0200 n0296 n0295 n0291 n0292 n0288,
+wallace_8_final_sustitucion_02,n0297,16,n0293 n0294 n0200 n0296 n0295 n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287 n0283 n0284 n0065,
+wallace_8_final_sustitucion_03,n0299,4,n0235 n0296 n0297 n0298,
+wallace_8_final_sustitucion_03,n0299,8,n0235 n0296 n0297 n0298 n0293 n0294 n0200 n0295,
+wallace_8_final_sustitucion_03,n0299,16,n0235 n0296 n0297 n0298 n0293 n0294 n0200 n0295 n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287,
+wallace_8_final_sustitucion_03,n0300,4,n0298 n0299 n0235 n0296,6
+wallace_8_final_sustitucion_03,n0300,8,n0298 n0299 n0235 n0296 n0297 n0293 n0294 n0200,6
+wallace_8_final_sustitucion_03,n0300,16,n0298 n0299 n0235 n0296 n0297 n0293 n0294 n0200 n0295 n0291 n0292 n0288 n0289 n0145 n0290 n0286,6
+wallace_8_final_sustitucion_03,n0301,4,n0235 n0298 n0299 n0300,
+wallace_8_final_sustitucion_03,n0301,8,n0235 n0298 n0299 n0300 n0296 n0297 n0293 n0294,
+wallace_8_final_sustitucion_03,n0301,16,n0235 n0298 n0299 n0300 n0296 n0297 n0293 n0294 n0200 n0295 n0291 n0292 n0288 n0289 n0145 n0290,
+wallace_8_final_sustitucion_04,n0281,4,n0001 n0008 n0278 n0279,
+wallace_8_final_sustitucion_04,n0281,8,n0001 n0008 n0278 n0279 n0280 n0276 n0277 n0274,
+wallace_8_final_sustitucion_04,n0281,16,n0001 n0008 n0278 n0279 n0280 n0276 n0277 n0274 n0000 n0275 n0271 n0272 n0273 n0268 n0269 n0213,
+wallace_8_final_sustitucion_04,n0282,4,n0278 n0279 n0001 n0008,0
+wallace_8_final_sustitucion_04,n0282,8,n0278 n0279 n0001 n0008 n0281 n0280 n0276 n0277,0
+wallace_8_final_sustitucion_04,n0282,16,n0278 n0279 n0001 n0008 n0281 n0280 n0276 n0277 n0274 n0000 n0275 n0271 n0272 n0273 n0268 n0269,0
+wallace_8_final_sustitucion_04,n0283,4,n0281 n0282 n0278 n0279,2
+wallace_8_final_sustitucion_04,n0283,8,n0281 n0282 n0278 n0279 n0001 n0008 n0280 n0276,2
+wallace_8_final_sustitucion_04,n0283,16,n0281 n0282 n0278 n0279 n0001 n0008 n0280 n0276 n0277 n0274 n0000 n0275 n0271 n0272 n0273 n0268,2
+wallace_8_final_sustitucion_06,n0291,4,n0145 n0288 n0289 n0290,
+wallace_8_final_sustitucion_06,n0291,8,n0145 n0288 n0289 n0290 n0286 n0287 n0283 n0284,
+wallace_8_final_sustitucion_06,n0291,16,n0145 n0288 n0289 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281 n0282 n0278 n0279 n0001 n0008,
+wallace_8_final_sustitucion_06,n0292,4,n0288 n0289 n0145 n0291,32
+wallace_8_final_sustitucion_06,n0292,8,n0288 n0289 n0145 n0291 n0290 n0286 n0287 n0283,512
+wallace_8_final_sustitucion_06,n0292,16,n0288 n0289 n0145 n0291 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281 n0282 n0278 n0279 n0001,131072
+wallace_8_final_sustitucion_06,n0293,4,n0291 n0292 n0288 n0289,28
+wallace_8_final_sustitucion_06,n0293,8,n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287,28
+wallace_8_final_sustitucion_06,n0293,16,n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281 n0282 n0278 n0279,28
+wallace_8_final_atasco_01,n0293,4,n0288 n0289 n0292 n0145,8
+wallace_8_final_atasco_01,n0293,8,n0288 n0289 n0292 n0145 n0291 n0290 n0286 n0287,8
+wallace_8_final_atasco_01,n0293,16,n0288 n0289 n0292 n0145 n0291 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281 n0282 n0278 n0279,8
+wallace_8_final_atasco_01,n0294,4,n0200 n0293 n0288 n0289,
+wallace_8_final_atasco_01,n0294,8,n0200 n0293 n0288 n0289 n0292 n0145 n0291 n0290,
+wallace_8_final_atasco_01,n0294,16,n0200 n0293 n0288 n0289 n0292 n0145 n0291 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281 n0282,
+wallace_8_final_atasco_01,n0295,4,n0293 n0294 n0200 n0288,
+wallace_8_final_atasco_01,n0295,8,n0293 n0294 n0200 n0288 n0289 n0292 n0145 n0291,
+wallace_8_final_atasco_01,n0295,16,n0293 n0294 n0200 n0288 n0289 n0292 n0145 n0291 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281,
+wallace_8_final_atasco_02,n0342,4,n0195 n0233 n0341 n0338,640
+wallace_8_final_atasco_02,n0342,8,n0195 n0233 n0341 n0338 n0339 n0340 n0336 n0337,133120
+wallace_8_final_atasco_02,n0342,16,n0195 n0233 n0341 n0338 n0339 n0340 n0336 n0337 n0333 n0334 n0230 n0253 n0335 n0331 n0332 n0328,8590458880
+wallace_8_final_atasco_02,n0343,4,n0341 n0342 n0195 n0233,
+wallace_8_final_atasco_02,n0343,8,n0341 n0342 n0195 n0233 n0338 n0339 n0340 n0336,142606338
+wallace_8_final_atasco_02,n0343,16,n0341 n0342 n0195 n0233 n0338 n0339 n0340 n0336 n0337 n0333 n0334 n0230 n0253 n0335 n0331 n0332,576601489791778818
+wallace_8_final_atasco_02,n0344,4,n0063 n0198 n0341 n0342,
+wallace_8_final_atasco_02,n0344,8,n0063 n0198 n0341 n0342 n0343 n0195 n0233 n0338,
+wallace_8_final_atasco_02,n0344,16,n0063 n0198 n0341 n0342 n0343 n0195 n0233 n0338 n0339 n0340 n0336 n0337 n0333 n0334 n0230 n0253,
+wallace_8_final_atasco_03,n0331,4,n0328 n0329 n0330 n0248,528
+wallace_8_final_atasco_03,n0331,8,n0328 n0329 n0330 n0248 n0250 n0326 n0327 n0323,131088
+wallace_8_final_atasco_03,n0331,16,n0328 n0329 n0330 n0248 n0250 n0326 n0327 n0323 n0324 n0245 n0263 n0325 n0321 n0322 n0318 n0319,8589934608
+wallace_8_final_atasco_03,n0332,4,n0328 n0329 n0331 n0330,
+wallace_8_final_atasco_03,n0332,8,n0328 n0329 n0331 n0330 n0248 n0250 n0326 n0327,
+wallace_8_final_atasco_03,n0332,16,n0328 n0329 n0331 n0330 n0248 n0250 n0326 n0327 n0323 n0324 n0245 n0263 n0325 n0321 n0322 n0318,
+wallace_8_final_atasco_03,n0333,4,n0331 n0332 n0328 n0329,
+wallace_8_final_atasco_03,n0333,8,n0331 n0332 n0328 n0329 n0330 n0248 n0250 n0326,268435524
+wallace_8_final_atasco_03,n0333,16,n0331 n0332 n0328 n0329 n0330 n0248 n0250 n0326 n0327 n0323 n0324 n0245 n0263 n0325 n0321 n0322,1152921504606847044
+wallace_8_final_atasco_04,n0286,4,n0065 n0283 n0284 n0285,
+wallace_8_final_atasco_04,n0286,8,n0065 n0283 n0284 n0285 n0281 n0282 n0278 n0279,
+wallace_8_final_atasco_04,n0286,16,n0065 n0283 n0284 n0285 n0281 n0282 n0278 n0279 n0001 n0008 n0280 n0276 n0277 n0274 n0000 n0275,
+wallace_8_final_atasco_04,n0287,4,n0283 n0284 n0065 n0286,
+wallace_8_final_atasco_04,n0287,8,n0283 n0284 n0065 n0286 n0285 n0281 n0282 n0278,
+wallace_8_final_atasco_04,n0287,16,n0283 n0284 n0065 n0286 n0285 n0281 n0282 n0278 n0279 n0001 n0008 n0280 n0276 n0277 n0274 n0000,
+wallace_8_final_atasco_04,n0288,4,n0283 n0284 n0287 n0065,8
+wallace_8_final_atasco_04,n0288,8,n0283 n0284 n0287 n0065 n0286 n0285 n0281 n0282,8
+wallace_8_final_atasco_04,n0288,16,n0283 n0284 n0287 n0065 n0286 n0285 n0281 n0282 n0278 n0279 n0001 n0008 n0280 n0276 n0277 n0274,8
+wallace_8_final_atasco_05,n0334,4,n0230 n0253 n0331 n0332,
+wallace_8_final_atasco_05,n0334,8,n0230 n0253 n0331 n0332 n0333 n0328 n0329 n0248,
+wallace_8_final_atasco_05,n0334,16,n0230 n0253 n0331 n0332 n0333 n0328 n0329 n0248 n0250 n0330 n0326 n0327 n0323 n0324 n0245 n0263,
+wallace_8_final_atasco_05,n0335,4,n0230 n0253 n0334 n0331,
+wallace_8_final_atasco_05,n0335,8,n0230 n0253 n0334 n0331 n0332 n0333 n0328 n0329,54
+wallace_8_final_atasco_05,n0335,16,n0230 n0253 n0334 n0331 n0332 n0333 n0328 n0329 n0248 n0250 n0330 n0326 n0327 n0323 n0324 n0245,54
+wallace_8_final_atasco_05,n0336,4,n0230 n0253 n0335 n0334,
+wallace_8_final_atasco_05,n0336,8,n0230 n0253 n0335 n0334 n0331 n0332 n0333 n0328,
+wallace_8_final_atasco_05,n0336,16,n0230 n0253 n0335 n0334 n0331 n0332 n0333 n0328 n0329 n0248 n0250 n0330 n0326 n0327 n0323 n0324,
+wallace_8_final_inversion_01,n0336,4,n0230 n0253 n0333 n0334,
+wallace_8_final_inversion_01,n0336,8,n0230 n0253 n0333 n0334 n0335 n0331 n0332 n0328,
+wallace_8_final_inversion_01,n0336,16,n0230 n0253 n0333 n0334 n0335 n0331 n0332 n0328 n0329 n0248 n0250 n0330 n0326 n0327 n0323 n0324,
+wallace_8_final_inversion_01,n0337,4,n0333 n0334 n0230 n0253,
+wallace_8_final_inversion_01,n0337,8,n0333 n0334 n0230 n0253 n0336 n0335 n0331 n0332,
+wallace_8_final_inversion_01,n0337,16,n0333 n0334 n0230 n0253 n0336 n0335 n0331 n0332 n0328 n0329 n0248 n0250 n0330 n0326 n0327 n0323,
+wallace_8_final_inversion_01,n0338,4,n0336 n0337 n0333 n0334,6
+wallace_8_final_inversion_01,n0338,8,n0336 n0337 n0333 n0334 n0230 n0253 n0335 n0331,6
+wallace_8_final_inversion_01,n0338,16,n0336 n0337 n0333 n0334 n0230 n0253 n0335 n0331 n0332 n0328 n0329 n0248 n0250 n0330 n0326 n0327,6
+wallace_8_final_inversion_02,n0342,4,n0338 n0339 n0195 n0233,
+wallace_8_final_inversion_02,n0342,8,n0338 n0339 n0195 n0233 n0341 n0340 n0336 n0337,
+wallace_8_final_inversion_02,n0342,16,n0338 n0339 n0195 n0233 n0341 n0340 n0336 n0337 n0333 n0334 n0230 n0253 n0335 n0331 n0332 n0328,
+wallace_8_final_inversion_02,n0343,4,n0341 n0342 n0338 n0339,6
+wallace_8_final_inversion_02,n0343,8,n0341 n0342 n0338 n0339 n0195 n0233 n0340 n0336,6
+wallace_8_final_inversion_02,n0343,16,n0341 n0342 n0338 n0339 n0195 n0233 n0340 n0336 n0337 n0333 n0334 n0230 n0253 n0335 n0331 n0332,6
+wallace_8_final_inversion_02,n0344,4,n0063 n0198 n0341 n0342,
+wallace_8_final_inversion_02,n0344,8,n0063 n0198 n0341 n0342 n0343 n0338 n0339 n0195,
+wallace_8_final_inversion_02,n0344,16,n0063 n0198 n0341 n0342 n0343 n0338 n0339 n0195 n0233 n0340 n0336 n0337 n0333 n0334 n0230 n0253,
+wallace_8_final_inversion_03,n0318,4,n0316 n0317 n0313 n0314,
+wallace_8_final_inversion_03,n0318,8,n0316 n0317 n0313 n0314 n0270 n0315 n0311 n0312,
+wallace_8_final_inversion_03,n0318,16,n0316 n0317 n0313 n0314 n0270 n0315 n0311 n0312 n0308 n0309 n0265 n0310 n0306 n0307 n0303 n0304,
+wallace_8_final_inversion_03,n0319,4,n0260 n0273 n0316 n0317,6
+wallace_8_final_inversion_03,n0319,8,n0260 n0273 n0316 n0317 n0318 n0313 n0314 n0270,6
+wallace_8_final_inversion_03,n0319,16,n0260 n0273 n0316 n0317 n0318 n0313 n0314 n0270 n0315 n0311 n0312 n0308 n0309 n0265 n0310 n0306,6
+wallace_8_final_inversion_03,n0320,4,n0318 n0319 n0260 n0273,
+wallace_8_final_inversion_03,n0320,8,n0318 n0319 n0260 n0273 n0316 n0317 n0313 n0314,
+wallace_8_final_inversion_03,n0320,16,n0318 n0319 n0260 n0273 n0316 n0317 n0313 n0314 n0270 n0315 n0311 n0312 n0308 n0309 n0265 n0310,
+wallace_8_final_inversion_04,n0327,4,n0323 n0324 n0245 n0263,
+wallace_8_final_inversion_04,n0327,8,n0323 n0324 n0245 n0263 n0326 n0325 n0321 n0322,
+wallace_8_final_inversion_04,n0327,16,n0323 n0324 n0245 n0263 n0326 n0325 n0321 n0322 n0318 n0319 n0260 n0273 n0320 n0316 n0317 n0313,
+wallace_8_final_inversion_04,n0328,4,n0326 n0327 n0323 n0324,
+wallace_8_final_inversion_04,n0328,8,n0326 n0327 n0323 n0324 n0245 n0263 n0325 n0321,
+wallace_8_final_inversion_04,n0328,16,n0326 n0327 n0323 n0324 n0245 n0263 n0325 n0321 n0322 n0318 n0319 n0260 n0273 n0320 n0316 n0317,
+wallace_8_final_inversion_04,n0329,4,n0248 n0250 n0326 n0327,6
+wallace_8_final_inversion_04,n0329,8,n0248 n0250 n0326 n0327 n0328 n0323 n0324 n0245,6
+wallace_8_final_inversion_04,n0329,16,n0248 n0250 n0326 n0327 n0328 n0323 n0324 n0245 n0263 n0325 n0321 n0322 n0318 n0319 n0260 n0273,6
+wallace_8_final_inversion_05,n0331,4,n0248 n0250 n0328 n0329,32
+wallace_8_final_inversion_05,n0331,8,n0248 n0250 n0328 n0329 n0330 n0326 n0327 n0323,512
+wallace_8_final_inversion_05,n0331,16,n0248 n0250 n0328 n0329 n0330 n0326 n0327 n0323 n0324 n0245 n0263 n0325 n0321 n0322 n0318 n0319,131072
+wallace_8_final_inversion_05,n0332,4,n0328 n0329 n0248 n0250,
+wallace_8_final_inversion_05,n0332,8,n0328 n0329 n0248 n0250 n0331 n0330 n0326 n0327,
+wallace_8_final_inversion_05,n0332,16,n0328 n0329 n0248 n0250 n0331 n0330 n0326 n0327 n0323 n0324 n0245 n0263 n0325 n0321 n0322 n0318,
+wallace_8_final_inversion_05,n0333,4,n0331 n0332 n0328 n0329,7
+wallace_8_final_inversion_05,n0333,8,n0331 n0332 n0328 n0329 n0248 n0250 n0330 n0326,7
+wallace_8_final_inversion_05,n0333,16,n0331 n0332 n0328 n0329 n0248 n0250 n0330 n0326 n0327 n0323 n0324 n0245 n0263 n0325 n0321 n0322,7
+wallace_8_final_reconexion_02,n0334,4,n0230 n0253 n0331 n0332,
+wallace_8_final_reconexion_02,n0334,8,n0230 n0253 n0331 n0332 n0333 n0328 n0329 n0248,
+wallace_8_final_reconexion_02,n0334,16,n0230 n0253 n0331 n0332 n0333 n0328 n0329 n0248 n0250 n0330 n0326 n0327 n0323 n0324 n0245 n0263,
+wallace_8_final_reconexion_02,n0335,4,n0327 n0334 n0230 n0253,
+wallace_8_final_reconexion_02,n0335,8,n0327 n0334 n0230 n0253 n0331 n0332 n0333 n0328,100
+wallace_8_final_reconexion_02,n0335,16,n0327 n0334 n0230 n0253 n0331 n0332 n0333 n0328 n0329 n0248 n0250 n0330 n0326 n0323 n0324 n0245,100
+wallace_8_final_reconexion_02,n0336,4,n0230 n0253 n0327 n0334,
+wallace_8_final_reconexion_02,n0336,8,n0230 n0253 n0327 n0334 n0335 n0331 n0332 n0333,
+wallace_8_final_reconexion_02,n0336,16,n0230 n0253 n0327 n0334 n0335 n0331 n0332 n0333 n0328 n0329 n0248 n0250 n0330 n0326 n0323 n0324,
+wallace_8_final_reconexion_03,n0291,4,n0145 n0288 n0289 n0290,
+wallace_8_final_reconexion_03,n0291,8,n0145 n0288 n0289 n0290 n0286 n0287 n0283 n0284,
+wallace_8_final_reconexion_03,n0291,16,n0145 n0288 n0289 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281 n0282 n0278 n0279 n0001 n0008,
+wallace_8_final_reconexion_03,n0292,4,n0288 n0289 n0145 n0291,
+wallace_8_final_reconexion_03,n0292,8,n0288 n0289 n0145 n0291 n0290 n0286 n0287 n0283,
+wallace_8_final_reconexion_03,n0292,16,n0288 n0289 n0145 n0291 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281 n0282 n0278 n0279 n0001,
+wallace_8_final_reconexion_03,n0293,4,a3 n0291 n0288 n0289,1024
+wallace_8_final_reconexion_03,n0293,8,a3 n0291 n0288 n0289 n0292 n0145 n0290 n0286,32
+wallace_8_final_reconexion_03,n0293,16,a3 n0291 n0288 n0289 n0292 n0145 n0290 n0286 n0287 n0283 n0284 n0065 n0285 n0281 n0282 n0278,32
+wallace_8_final_reconexion_04,n0296,4,n0200 n0293 n0294 n0295,
+wallace_8_final_reconexion_04,n0296,8,n0200 n0293 n0294 n0295 n0291 n0292 n0288 n0289,
+wallace_8_final_reconexion_04,n0296,16,n0200 n0293 n0294 n0295 n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287 n0283 n0284 n0065 n0285,
+wallace_8_final_reconexion_04,n0297,4,a4 n0294 n0200 n0296,
+wallace_8_final_reconexion_04,n0297,8,a4 n0294 n0200 n0296 n0293 n0295 n0291 n0292,262144
+wallace_8_final_reconexion_04,n0297,16,a4 n0294 n0200 n0296 n0293 n0295 n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287 n0283 n0284,17179869184
+wallace_8_final_reconexion_04,n0298,4,n0296 n0297 a4 n0294,
+wallace_8_final_reconexion_04,n0298,8,n0296 n0297 a4 n0294 n0200 n0293 n0295 n0291,268435456
+wallace_8_final_reconexion_04,n0298,16,n0296 n0297 a4 n0294 n0200 n0293 n0295 n0291 n0292 n0288 n0289 n0145 n0290 n0286 n0287 n0283,1152921504606846976
+wallace_8_final_reconexion_05,n0316,4,n0270 n0313 n0314 n0315,
+wallace_8_final_reconexion_05,n0316,8,n0270 n0313 n0314 n0315 n0311 n0312 n0308 n0309,
+wallace_8_final_reconexion_05,n0316,16,n0270 n0313 n0314 n0315 n0311 n0312 n0308 n0309 n0265 n0310 n0306 n0307 n0303 n0304 n0255 n0305,
+wallace_8_final_reconexion_05,n0317,4,n0313 n0314 n0270 n0316,
+wallace_8_final_reconexion_05,n0317,8,n0313 n0314 n0270 n0316 n0315 n0311 n0312 n0308,
+wallace_8_final_reconexion_05,n0317,16,n0313 n0314 n0270 n0316 n0315 n0311 n0312 n0308 n0309 n0265 n0310 n0306 n0307 n0303 n0304 n0255,
+wallace_8_final_reconexion_05,n0318,4,b6 n0316 n0313 n0314,1024
+wallace_8_final_reconexion_05,n0318,8,b6 n0316 n0313 n0314 n0317 n0270 n0315 n0311,32
+wallace_8_final_reconexion_05,n0318,16,b6 n0316 n0313 n0314 n0317 n0270 n0315 n0311 n0312 n0308 n0309 n0265 n0310 n0306 n0307 n0303,32
+wallace_8_final_reconexion_06,n0304,4,n0255 n0301 n0302 n0303,
+wallace_8_final_reconexion_06,n0304,8,n0255 n0301 n0302 n0303 n0298 n0299 n0235 n0300,
+wallace_8_final_reconexion_06,n0304,16,n0255 n0301 n0302 n0303 n0298 n0299 n0235 n0300 n0296 n0297 n0293 n0294 n0200 n0295 n0291 n0292,
+wallace_8_final_reconexion_06,n0305,4,b5 n0304 n0255 n0301,
+wallace_8_final_reconexion_06,n0305,8,b5 n0304 n0255 n0301 n0302 n0303 n0298 n0299,36
+wallace_8_final_reconexion_06,n0305,16,b5 n0304 n0255 n0301 n0302 n0303 n0298 n0299 n0235 n0300 n0296 n0297 n0293 n0294 n0200 n0295,36
+wallace_8_final_reconexion_06,n0306,4,n0255 b5 n0304 n0305,
+wallace_8_final_reconexion_06,n0306,8,n0255 b5 n0304 n0305 n0301 n0302 n0303 n0298,
+wallace_8_final_reconexion_06,n0306,16,n0255 b5 n0304 n0305 n0301 n0302 n0303 n0298 n0299 n0235 n0300 n0296 n0297 n0293 n0294 n0200,

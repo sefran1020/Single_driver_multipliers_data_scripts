@@ -1,0 +1,4 @@
+# Needed only to run the experiments again; the summaries use the standard library.
+psutil==7.2.2
+z3-solver==5.4.1.0
+matplotlib  # figure of por_diseno.py

@@ -1,0 +1,24 @@
+{
+ "caso": "wallace_16_final_inversion_03",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 53.815,
+ "intentos": [
+  {
+   "site": "n1388",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n1389",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     9.48 sec\nFound one feasible set of 32 divisors.  Time =    17.82 sec\nStarting cost = 32.\nIter    1:  Next cost =    15.  Updating best solution.\nIter    2:  Next cost =    14.  Updating best solution.\nIter    3:  Next cost =     2.  Updating best solution.\nMinimized support to 2 supp vars.  Time =    25.38 sec\nFinished enumerating 1 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.03 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.23 seconds.\nCompleted 50 iterations without improvement in 0.21 seconds.\nCompleted 50 iterations without improvement in 0.20 seconds.\nCompleted 50 iterations without improvement in 0.22 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 771  tfo = 62\nAdded   : gate =   2 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   1\n\nPatch has 2 inputs: 1334=n1302(w=1) 1419=n1387(w=1) \nTotal weight = 2  Total runtime =    53.63 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.02 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 771  tfo = 62\n// Added   : gate =   2 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   1\n\nmodule patch ( t_0, n1302, n1387 );\n\n  output t_0;\n  input n1302, n1387;\n  wire ww1;\n\n  not ( ww1, n1387 );\n  and ( t_0, ww1, n1302 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "dda9a7e992030fc4631acaf6e3702e1e160a9ec93e834033941692e081d227f5",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

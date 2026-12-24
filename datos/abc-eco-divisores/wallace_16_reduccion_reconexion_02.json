@@ -1,0 +1,19 @@
+{
+ "caso": "wallace_16_reduccion_reconexion_02",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 2.949,
+ "intentos": [
+  {
+   "site": "n0631",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.33 sec\nFound one feasible set of 8 divisors.  Time =     0.01 sec\nStarting cost = 8.\nIter    7:  Next cost =     2.  Updating best solution.\nMinimized support to 2 supp vars.  Time =     1.48 sec\nFinished enumerating 2 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.22 seconds.\nCompleted 50 iterations without improvement in 0.21 seconds.\nCompleted 50 iterations without improvement in 0.24 seconds.\nCompleted 50 iterations without improvement in 0.24 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 6  tfo = 189\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nPatch has 2 inputs: 35=n0003(w=1) 294=n0262(w=1) \nTotal weight = 2  Total runtime =     2.82 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 6  tfo = 189\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nmodule patch ( t_0, n0003, n0262 );\n\n  output t_0;\n  input n0003, n0262;\n  xor ( t_0, n0262, n0003 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "abbb4647e8d326fb45c0afb300340ea3d7cac600daabc67e79240269565a1350",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

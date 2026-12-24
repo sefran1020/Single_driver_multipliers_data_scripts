@@ -1,0 +1,23 @@
+{
+ "caso": "filas_8_reduccion_atasco_06",
+ "adapter": 6,
+ "estado": "agotada",
+ "segundos": 0.148,
+ "intentos": [
+  {
+   "site": "n0169",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n0170",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n0171",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  }
+ ]
+}

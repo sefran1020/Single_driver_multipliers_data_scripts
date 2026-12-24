@@ -1,0 +1,47 @@
+{
+ "caso": "wallace_16_reduccion_atasco_03",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 2.93,
+ "intentos": [
+  {
+   "site": "n0603",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\nWarning: The network does not have internal nodes.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.15 seconds.\nCompleted 50 iterations without improvement in 0.12 seconds.\nCompleted 50 iterations without improvement in 0.11 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1\nAdded   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nPatch has 0 inputs: \nTotal weight = 0  Total runtime =     0.53 sec\n\nFinished dumping resulting file \"out.v\".\n\nout.v (line 1520): Cannot find an actual net for the formal net  when instantiating network patch in box p0.\nReading network from file has failed.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1\n// Added   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nmodule patch ( t_0 );\n\n  output t_0;\n  input;\n  buf ( t_0,  1'b0 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "contraejemplo",
+    "motor": "replay",
+    "a": 65535,
+    "b": 65535,
+    "salida": 4261281793,
+    "producto": 4294836225
+   }
+  },
+  {
+   "site": "n0604",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\nWarning: The network does not have internal nodes.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.17 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.16 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1\nAdded   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nPatch has 0 inputs: \nTotal weight = 0  Total runtime =     0.61 sec\n\nFinished dumping resulting file \"out.v\".\n\nout.v (line 1520): Cannot find an actual net for the formal net  when instantiating network patch in box p0.\nReading network from file has failed.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1\n// Added   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nmodule patch ( t_0 );\n\n  output t_0;\n  input;\n  buf ( t_0,  1'b0 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "contraejemplo",
+    "motor": "replay",
+    "a": 65535,
+    "b": 65535,
+    "salida": 4261281793,
+    "producto": 4294836225
+   }
+  },
+  {
+   "site": "n0605",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.01 sec\nFound one feasible set of 6 divisors.  Time =     0.01 sec\nStarting cost = 6.\nIter    1:  Next cost =     5.  Updating best solution.\nIter    4:  Next cost =     4.  Updating best solution.\nIter    6:  Next cost =     3.  Updating best solution.\nIter   24:  Next cost =     2.  Updating best solution.\nMinimized support to 2 supp vars.  Time =     1.00 sec\nFinished enumerating 2 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.14 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.15 seconds.\nCompleted 50 iterations without improvement in 0.14 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 6  tfo = 53\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nPatch has 2 inputs: 635=n0603(w=1) 636=n0604(w=1) \nTotal weight = 2  Total runtime =     1.64 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 6  tfo = 53\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nmodule patch ( t_0, n0603, n0604 );\n\n  output t_0;\n  input n0603, n0604;\n  or ( t_0, n0604, n0603 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "99dc2e645fae41d37c62de96e8a2ccccfc9861e8e3db6ef31aef2ba3d6bc12db",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

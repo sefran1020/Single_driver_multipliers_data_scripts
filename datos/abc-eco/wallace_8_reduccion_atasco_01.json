@@ -1,0 +1,19 @@
+{
+ "caso": "wallace_8_reduccion_atasco_01",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 0.703,
+ "intentos": [
+  {
+   "site": "n0243",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 3 divisors.  Time =     0.00 sec\nStarting cost = 3.\nMinimized support to 3 supp vars.  Time =     0.09 sec\nFinished enumerating 2 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.01 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.12 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.14 seconds.\nCompleted 50 iterations without improvement in 0.11 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 3  out = 1 : pi_in = 0  po_out = 0 : tfi = 56  tfo = 36\nAdded   : gate =   4 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   3\n\nPatch has 3 inputs: 0=n0168(w=1) 1=n0215(w=1) 2=n0239(w=1) \nTotal weight = 3  Total runtime =     0.65 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 3  out = 1 : pi_in = 0  po_out = 0 : tfi = 56  tfo = 36\n// Added   : gate =   4 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   3\n\nmodule patch ( t_0, n0168, n0215, n0239 );\n\n  output t_0;\n  input n0168, n0215, n0239;\n  wire ww1, ww2, ww3;\n\n  not ( ww1, n0239 );\n  and ( ww2, ww1, n0168 );\n  and ( ww3, n0239, n0215 );\n  or ( t_0, ww3, ww2 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "55a83b7ba9b4a66c9eee435992c3a2db982f376b64d2c462cac2ada913a4e009",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

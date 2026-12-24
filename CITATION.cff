@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this archive and the article that describes it."
+title: "Single-driver repair of unsigned multipliers: data and scripts on node, signal and search limits"
+type: dataset
+version: "5"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25611952"
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - {family-names: Segura-Altamirano, given-names: Segundo F., affiliation: "Universidad Nacional Pedro Ruiz Gallo", orcid: "https://orcid.org/0000-0002-0103-7222"}
+  - {family-names: Castro-Cárdenas, given-names: Diana M., affiliation: "Universidad Nacional Pedro Ruiz Gallo", orcid: "https://orcid.org/0000-0001-8489-9671"}
+  - {family-names: Almidón-Elescano, given-names: Ángel, affiliation: "Universidad Nacional de Huancavelica", orcid: "https://orcid.org/0000-0001-9694-8370"}
+  - {family-names: Oblitas-Vera, given-names: Carlos L., affiliation: "Universidad Nacional Pedro Ruiz Gallo", orcid: "https://orcid.org/0000-0003-0272-9375"}
+  - {family-names: Yataco-Bernaola, given-names: Merly L., affiliation: "Universidad Nacional San Luis Gonzaga", orcid: "https://orcid.org/0000-0002-9874-4758"}
+  - {family-names: German-Reyes, given-names: Nilton C., affiliation: "Universidad Nacional Pedro Ruiz Gallo", orcid: "https://orcid.org/0000-0003-0232-2129"}
+keywords:
+  - circuit repair
+  - engineering change order
+  - rectification
+  - integer multipliers
+  - logic synthesis
+  - equivalence checking

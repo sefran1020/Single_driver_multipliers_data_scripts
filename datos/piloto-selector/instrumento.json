@@ -1,0 +1,8 @@
+{
+  "budget": 20,
+  "validation": "VALID\t1024",
+  "julia_sha256": "76ac54c47e53e54ce359f942a3637068787648129fc19ec9d479d23a9b1ead08",
+  "runner_sha256": "4e635b34be23b49a31231faca3ea82f756310ed26406863a6c5e37b2a1001e8f",
+  "proof_sha256": "cc0ba5e27c54c9406f2661ccb96bf58e3b7413a21a99ffecf57437003d48b026",
+  "z3": "5.4.1.0"
+}

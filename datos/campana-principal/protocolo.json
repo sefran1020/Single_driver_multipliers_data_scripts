@@ -1,0 +1,43 @@
+{
+  "semilla": 20261206,
+  "arquitecturas": [
+    "filas",
+    "wallace"
+  ],
+  "anchuras": [
+    8,
+    16
+  ],
+  "etapas": [
+    "producto",
+    "reduccion",
+    "final"
+  ],
+  "familias": [
+    "sustitucion",
+    "atasco",
+    "inversion",
+    "reconexion"
+  ],
+  "cuota_por_celda": 5,
+  "maximo_extracciones_por_celda": 8,
+  "politicas": [
+    "fija",
+    "guiada",
+    "pares",
+    "soporte_fijo"
+  ],
+  "principales": [
+    "guiada",
+    "fija"
+  ],
+  "segundos_pared": 60,
+  "rss_agregado_bytes": 2147483648,
+  "intervalo_muestreo_s": 0.05,
+  "hilos_julia": 1,
+  "semilla_z3": 0,
+  "consulta_z3_ms": 1500,
+  "memoria": "suma RSS de los procesos de la corrida en Linux, muestreo de 50 ms",
+  "regla": "Sin reemplazo dentro de celda. Excluir sitios piloto de cada red y mutantes de igual SHA-256. Cinco confirmados o hasta ocho extracciones. Sin sustituciones posteriores.",
+  "comparacion": "Pares sobre los mismos defectos. Orden alternado de las políticas principales dentro de cada bloque. Exploratorias después de las dos principales."
+}

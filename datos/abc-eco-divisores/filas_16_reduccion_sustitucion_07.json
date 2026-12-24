@@ -1,0 +1,19 @@
+{
+ "caso": "filas_16_reduccion_sustitucion_07",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 4.191,
+ "intentos": [
+  {
+   "site": "n1983",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.05 sec\nFound one feasible set of 28 divisors.  Time =     1.84 sec\nStarting cost = 28.\nIter    1:  Next cost =     2.  Updating best solution.\nMinimized support to 2 supp vars.  Time =     1.57 sec\nFinished enumerating 1 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.03 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.15 seconds.\nCompleted 50 iterations without improvement in 0.15 seconds.\nCompleted 50 iterations without improvement in 0.15 seconds.\nCompleted 50 iterations without improvement in 0.14 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 1424  tfo = 146\nAdded   : gate =   2 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   1\n\nPatch has 2 inputs: 222=n0190(w=1) 2013=n1981(w=1) \nTotal weight = 2  Total runtime =     4.15 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 1424  tfo = 146\n// Added   : gate =   2 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   1\n\nmodule patch ( t_0, n0190, n1981 );\n\n  output t_0;\n  input n0190, n1981;\n  wire ww1;\n\n  not ( ww1, n1981 );\n  and ( t_0, ww1, n0190 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "bb4a11dfda860119e2d75459faf76df8c7dc65be5a67bc4d07907898ce2c7c5a",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1124 @@
+[
+  {
+    "case": "filas_16_reduccion_reconexion_04",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0935",
+      "n0936",
+      "n0937"
+    ],
+    "initial": [
+      65535,
+      0
+    ],
+    "mutant": "5dae22b721b6eec8c845ef34bb2783b4d1b89148231828f5cd80f1ecba706c84",
+    "legal": "10c0a20f5035eb8dbb70897d167aa0aeac7b54848e997640eecd39c947d9b7e1",
+    "first": "selector"
+  },
+  {
+    "case": "filas_16_final_reconexion_06",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n2588",
+      "n2589",
+      "n2590"
+    ],
+    "initial": [
+      65535,
+      0
+    ],
+    "mutant": "452850ac13309aadd633cc5912e4d7629e25e4328d09cc332a89698fe7792f90",
+    "legal": "97855a49698012fe457d4dac2758783713b6e4de5d7c61d3cbcf8fd53f2c49e9",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_8_reduccion_atasco_05",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0258",
+      "n0259",
+      "n0260"
+    ],
+    "initial": [
+      3,
+      192
+    ],
+    "mutant": "772b7e6a1057330ba72a6f08b0cda5d64d4249526a21f9a838841bda0bec49a8",
+    "legal": "1abddcc289da0921f1bd15724bba0d28ca9aaf48c4f8a3857e6807a905da7936",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_16_producto_reconexion_02",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0082",
+      "n0083",
+      "n0084"
+    ],
+    "initial": [
+      16,
+      65535
+    ],
+    "mutant": "70ee0af79ee9775f15b670982e2323f8726090ed46c86ad2267b9c94c957df9d",
+    "legal": "f2141c226d1c7eef64f82310289ff4234d824c5a74e688b621f9aa565cc26f94",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_16_reduccion_atasco_01",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n1939",
+      "n1940",
+      "n1941"
+    ],
+    "initial": [
+      65535,
+      4
+    ],
+    "mutant": "56ebe6d80a851e066c1a3ca894a339d0698021c0256000d28d1ffa8d13cc3df8",
+    "legal": "5cd07b3b3973fd8e00b67f1dea9ff2abb0f852f7a51710a206a42c88559a6868",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_8_producto_atasco_03",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0015",
+      "n0016",
+      "n0017"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "38326598b92c31887192abee00736d1fdd689ad20611f2d5593859928e8b672c",
+    "legal": "cbebede499f67ae13a7afbf855eef66a11aaf22510c2f89905e2d8e3b3726af7",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_16_producto_atasco_05",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0173",
+      "n0174",
+      "n0175"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "cd77f809d5d6c9c598c72fde5075e47bf0abd50b2ab17627c3e4fa2a62ea5f7f",
+    "legal": "664bd14a331324e0c08a981949e356fb8019bc3cd75962d457bab42875c3308f",
+    "first": "selector"
+  },
+  {
+    "case": "filas_16_producto_atasco_04",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0025",
+      "n0026",
+      "n0027"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "9120630c542c349378cb5ae5b1fd44ae684009881a4990d010ca196e06f838ed",
+    "legal": "261cbda04274320da919bbb031d6822a34490f5f5cca26d3758f3741c25bbbe0",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_16_producto_reconexion_02",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0116",
+      "n0117",
+      "n0118"
+    ],
+    "initial": [
+      16,
+      65535
+    ],
+    "mutant": "a7f8ef4870fb5bba50b0ac11af403fc9b65df137607394c4a3d2b3909641faac",
+    "legal": "2b670249aef51ea267ee8033462c962e5b667a8579f15fcb7b6d412f992ebb1b",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_16_reduccion_reconexion_02",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0631",
+      "n0632",
+      "n0633"
+    ],
+    "initial": [
+      65535,
+      0
+    ],
+    "mutant": "5a708ffabbed99eceb5d31b8e16bcd96cd4ce858610917484fa71ae9246d0d70",
+    "legal": "b30f8a0e562c3859b0403f8a767ed357f47c92ab43a71e463744818313d245a2",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_8_producto_atasco_01",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0060",
+      "n0061",
+      "n0062"
+    ],
+    "initial": [
+      32,
+      128
+    ],
+    "mutant": "79d080914a1bc9560c50228160ca0da27fae64b8d9690270e18cdd774e3b1f0f",
+    "legal": "6a566940905fcfb7b6137770935ccede510cfdd3a16e4d95c1da8a175eaa0dcd",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_8_producto_reconexion_03",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0056",
+      "n0057",
+      "n0058"
+    ],
+    "initial": [
+      2,
+      128
+    ],
+    "mutant": "c7b33f43bc5d666745ed13c8bab2074373306ef92d729088660193e305283c10",
+    "legal": "cf4160b908fa18120fa56d6b4e8ccf2c7036e5c2a89526b8d447095caa67f706",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_reduccion_atasco_05",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0492",
+      "n0493",
+      "n0494"
+    ],
+    "initial": [
+      1,
+      64
+    ],
+    "mutant": "7232966e887eb04226cbe67355d071770607de2311001e8bf030536ccb0e630c",
+    "legal": "488aa0e7dba94d5b8737a089433f8b254cfd0d34b748f96528be94a830672f60",
+    "first": "selector"
+  },
+  {
+    "case": "acarreo_8_n0078",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0078",
+      "n0163",
+      "n0128"
+    ],
+    "initial": [
+      172,
+      51
+    ],
+    "mutant": "937e6fffc761bbb68a9a3ddfa132e4552377e174395fb7f06cd6b3556dae1785",
+    "legal": "922f10e037fab3d93f6f66db3d7d0382412b3bc0e6bdc764489bba8f260cd6ef",
+    "first": "enumeracion"
+  },
+  {
+    "case": "acarreo_8_n0103",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0118",
+      "n0548",
+      "n0103"
+    ],
+    "initial": [
+      184,
+      73
+    ],
+    "mutant": "c32ab87516cf08fabfe263f0df0fbe0a00ff5009599d3faef22046b47d4b83d5",
+    "legal": "a71c0f080a1d62edd9f96742b0a476129c05f07da90e020d687ac5a4a63aa849",
+    "first": "selector"
+  },
+  {
+    "case": "acarreo_8_n0093",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0093",
+      "n0428",
+      "n0143"
+    ],
+    "initial": [
+      52,
+      21
+    ],
+    "mutant": "f6c3865a591a7e4069de00e91fd4692b33761ecfe395343014aee5a3b88eb09a",
+    "legal": "0e3f11c1d106c8ff17e6ea27441212f1f3032c4b49d1ac7d3b02d391fe9f9c13",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_16_producto_atasco_01",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0228",
+      "n0229",
+      "n0230"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "38a67d9bea7ce437909e29b5f6e2b8403c0ad0125352ecb23bc9538c99b31ce0",
+    "legal": "38a923dc9f0f4826c5420113b138c2e4fbd1b774c5303edd5d06499475662e2a",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_16_producto_reconexion_05",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0115",
+      "n0116",
+      "n0117"
+    ],
+    "initial": [
+      65535,
+      128
+    ],
+    "mutant": "ed2e6fdf87ea4af964017209ffb305dbf9f9f7d1eb0a977929640e724b558a80",
+    "legal": "9c3cb95eb1ff47db3c12ec839143dee6d4c84cb6753b33d0c9f2e0e4f5752447",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_16_producto_atasco_05",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0013",
+      "n0014",
+      "n0015"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "f312dab44637856e6f4713fe0c59932974cc8ebd3867cdffa33a3ca365db7ab8",
+    "legal": "d0efc39fb7e114c0c6b78c49b5ab503f40658f7ecbdad37de18aa843d1e44187",
+    "first": "selector"
+  },
+  {
+    "case": "filas_16_producto_reconexion_04",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0018",
+      "n0019",
+      "n0020"
+    ],
+    "initial": [
+      4,
+      65535
+    ],
+    "mutant": "29f31ea8deafa7c73ed638cc50713217c65f0ee1265d8f5d105035fb55f9e540",
+    "legal": "fc35c6888cd8369ec72f1e3df8bfebbfd2dbc01d212dad5de698b1e6801dbcb9",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_producto_atasco_02",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0033",
+      "n0034",
+      "n0035"
+    ],
+    "initial": [
+      8,
+      16
+    ],
+    "mutant": "01320aa4f403abe5b3d2101d2bf011e55584e382b4c4af734afcf0a17dc9174d",
+    "legal": "fa1d0bb0ef9bca29e51f9f3e46f60d90abd40a2f7f83a686f29858e13c9d9b94",
+    "first": "selector"
+  },
+  {
+    "case": "filas_8_final_atasco_05",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0614",
+      "n0615",
+      "n0616"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "7309bdadbbb6e6eea6500c1b42507896f9c459cefeadf28b134767591468af9f",
+    "legal": "3e9215755e3d6376012e47aad2180ff5dd63ed6dd21c6e1068f9939b49b7e27f",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_16_reduccion_reconexion_05",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0776",
+      "n0777",
+      "n0778"
+    ],
+    "initial": [
+      0,
+      65535
+    ],
+    "mutant": "502d8edf64a7f34ca84cc9c189be1645bfebf897ae340a857ae7432504fe1124",
+    "legal": "414e672a19cadc83b285e20c0a822ebe8a6a18892350c01f05ecaa710992b24b",
+    "first": "selector"
+  },
+  {
+    "case": "filas_16_producto_reconexion_05",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0234",
+      "n0235",
+      "n0236"
+    ],
+    "initial": [
+      1024,
+      65535
+    ],
+    "mutant": "d3d6e425a6041bb5523b49c52328f2e71a17eb5beaaa001acf8932bd59704b67",
+    "legal": "456105ca23c795bcdaf53aa1cd6596a88b3b058bcef452b97133144dd652fa0f",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_8_final_reconexion_04",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0296",
+      "n0297",
+      "n0298"
+    ],
+    "initial": [
+      3,
+      11
+    ],
+    "mutant": "05163b786b1d0418d971549663711d3efafb9695ba9aa04d9f7f3ffad2157135",
+    "legal": "c485a9e12d78a5752c0c9051f0641a2cb8d03ffbdce9315e2aa8ac1f77a301e3",
+    "first": "selector"
+  },
+  {
+    "case": "filas_8_producto_atasco_04",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0000",
+      "n0001",
+      "n0002"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "19b64a1a22a86ce28fffdb07fea4c91609e0d3269b8f59f006949e39869019af",
+    "legal": "78ae02a2cc4a87182d89d40ea52d19137c6b77e9cb33dd2b0bdafc5656269de2",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_8_producto_reconexion_02",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0048",
+      "n0049",
+      "n0050"
+    ],
+    "initial": [
+      4,
+      64
+    ],
+    "mutant": "9b19b6e437fa90a04aa37a37c95fd8d00d48e3b88ce186ba9d578e86a466e740",
+    "legal": "7df22456def0422aa039caa317cc2255e3c95febac8581176a9ac6347feac700",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_16_reduccion_reconexion_01",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0527",
+      "n0528",
+      "n0529"
+    ],
+    "initial": [
+      128,
+      65535
+    ],
+    "mutant": "244f38708d893fc7a570852d5b56bbd8dd284eeee98d0a4246248149669275a1",
+    "legal": "f48d843d628dc6ce05219d06f15de93ca8f191060293b4f6869f3b6efa858ab1",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_final_reconexion_04",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0597",
+      "n0598",
+      "n0599"
+    ],
+    "initial": [
+      9,
+      228
+    ],
+    "mutant": "511c3de79fe5ea67b04ca1d2e47b86cedb0af3f07b518ef370fbcdf0fd66aea9",
+    "legal": "e1136652690c982fa4604b32697b8e89b6cc24e20bd1d8ec17ef3fb096dac788",
+    "first": "selector"
+  },
+  {
+    "case": "filas_8_reduccion_atasco_06",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0169",
+      "n0170",
+      "n0171"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "d206a897337e75eda767b729d99307d9ceaea74dca5ce00c75bdd677a90b5b76",
+    "legal": "be22fb827e5aeebd8e67ec6c20b34d19dae1c3751218599e58eecd2c5f554b1c",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_16_reduccion_atasco_03",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n1782",
+      "n1783",
+      "n1784"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "8f18c5b4a7be46c8fad123a26c7bd3ef02fa8e2627afea9081ed65afdc04539c",
+    "legal": "97f1cc321a1df3934d5f3b1a061a1dc133d8335966e404ca8b996a1ca850e1a2",
+    "first": "selector"
+  },
+  {
+    "case": "filas_8_producto_atasco_03",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0044",
+      "n0045",
+      "n0046"
+    ],
+    "initial": [
+      32,
+      32
+    ],
+    "mutant": "70585aa08d49d24b072c10d999d31a40e2fab19ac4d9cafb99fd42e4beebdf8a",
+    "legal": "8ee84b3a1126580164e8b301c82a4932d4a109afd65df024f9bfc6e28c0895f9",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_final_reconexion_05",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0607",
+      "n0608",
+      "n0609"
+    ],
+    "initial": [
+      0,
+      32
+    ],
+    "mutant": "7a9b7a03f409ed3cd475ba199fef8ce017cdd67ea8c9eac7bd330c75840094be",
+    "legal": "87fb2fa7e1e943b17a4e301d81d745003a831a19534ea6f0dc5251616f690edc",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_8_producto_atasco_05",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0050",
+      "n0051",
+      "n0052"
+    ],
+    "initial": [
+      4,
+      64
+    ],
+    "mutant": "152ac8e6110099815dac02b2a39d29ce2a5349de35fbd7a3179102627695435f",
+    "legal": "0be8d474e65d82b3844c52cd9227ffccc5ab223ccef91e10a9bb46af1dd55a5f",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_16_producto_reconexion_01",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0059",
+      "n0060",
+      "n0061"
+    ],
+    "initial": [
+      16,
+      65535
+    ],
+    "mutant": "f75cab672b4e753963c2d5e3aa667ccf3eabd85c427fee2d17c488560e044a8a",
+    "legal": "87da9d611992ec04d77dabd4a4e10aee4ba9d8e7b7d5cc8ca07565f5d0223caf",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_8_final_reconexion_06",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0304",
+      "n0305",
+      "n0306"
+    ],
+    "initial": [
+      0,
+      32
+    ],
+    "mutant": "b8ebd8ad625b8a128fd7c38c8f980904c034b0a71df5db7fd0653f986ba02f5e",
+    "legal": "8597c93c98f252002c728b1fd5416c0ff12215937fbd3a7694d3e34f7658fd02",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_producto_atasco_01",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0041",
+      "n0042",
+      "n0043"
+    ],
+    "initial": [
+      4,
+      32
+    ],
+    "mutant": "f6add14a1ecbf9329e6606cb17d126f6f4cc52313c1376ad1226ba7cbc6f7b96",
+    "legal": "d4be0234a1a2bfc133decd61acaba67d44ba98ace17d890d726ed2e0500be8c8",
+    "first": "selector"
+  },
+  {
+    "case": "acarreo_8_n0088",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0578",
+      "n0203",
+      "n0088"
+    ],
+    "initial": [
+      172,
+      51
+    ],
+    "mutant": "964f40320ccf372872d40a19b91f7ca026a0733c365c480e4c560c22f20f2364",
+    "legal": "b509c115504eda1ddfc8ba580f1e7f3cb52089e200b1253095e996f887129757",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_producto_atasco_05",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0027",
+      "n0028",
+      "n0029"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "f9db7d331cc77ed6dce8738b284c39ba791d200905059715a9becdab9cb62e95",
+    "legal": "cdb1ef0dc7e4e649075b356892119664b7d5fac72732120f9c63dbeda6d354cf",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_8_producto_atasco_04",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0054",
+      "n0055",
+      "n0056"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "a52234c5ece7aa683d76de397e51920709f610db92b91c4ed84b0cf0d2afb77f",
+    "legal": "b48f28d53863e8ea20dc05816dd7d7cfb497af0eb49ec18d92dd61435cceca46",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_16_final_reconexion_03",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n2601",
+      "n2602",
+      "n2603"
+    ],
+    "initial": [
+      0,
+      65535
+    ],
+    "mutant": "aa0413aae816496875c4f90db59e589d2ea386d36141de96869501e0c5bb4978",
+    "legal": "90cb421edef0fa781941747c40a89d4492a752c029758ee7a020499d3d371d99",
+    "first": "selector"
+  },
+  {
+    "case": "filas_16_producto_atasco_02",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0192",
+      "n0193",
+      "n0194"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "36fcb7ed8a6cc4ddf0237a1d268ff39623a0a9b05928a1b5bf1e3ebfa9af9f49",
+    "legal": "7b4c73d90a90f158fcea84d51a01f14b8bd20a19fc62c0ec5fbe4f4589641ffb",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_16_producto_reconexion_04",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0168",
+      "n0169",
+      "n0170"
+    ],
+    "initial": [
+      1024,
+      65535
+    ],
+    "mutant": "17497fc0a8acd6e8420c10eeb0a366ce71537e501f4815c4acf2ff27ef61d3f1",
+    "legal": "d2692ec2c4ecd50691bec6d4d2763103f0170b453e4e6b84f82e8639142d3d9e",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_16_producto_atasco_03",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0210",
+      "n0211",
+      "n0212"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "710099e38c53d6032a1b4639b605333d6bb33c10550659880923144fb3622b48",
+    "legal": "e01942586089dfc8286d5bd1c27128bcf1fb3afb5b37c1d0faa347366adcc418",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_reduccion_reconexion_02",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0165",
+      "n0166",
+      "n0167"
+    ],
+    "initial": [
+      0,
+      32
+    ],
+    "mutant": "dae991be7b422998cd772fe8ecfb7bda714269a3def3f5d2a2108ffc5ba1afc9",
+    "legal": "57dcfac30750bf56cd3a6727b7d5bd4f55ffff7f1e24e0fc324aa6ba19e6d27b",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_8_reduccion_reconexion_02",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0248",
+      "n0249",
+      "n0250"
+    ],
+    "initial": [
+      32,
+      0
+    ],
+    "mutant": "e14a7cdcb326738285652f04efd5e6aaa8ceaf117e657c66a1053c915ebe3391",
+    "legal": "d5e9144624ff8c82efeb752e5206b6f4ec05d5e176543e3840115e9e9bd029da",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_16_producto_atasco_02",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0158",
+      "n0159",
+      "n0160"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "386ea36087c6dd7da533cb2b9b65733d2a6339ec8d3d683267d72872980fdcbe",
+    "legal": "78943e97ec4a45d9a47c2195c7e2acf870d7ea7a2d78aaa42d4d53e124c0b3cd",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_16_producto_reconexion_03",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0208",
+      "n0209",
+      "n0210"
+    ],
+    "initial": [
+      0,
+      65535
+    ],
+    "mutant": "55f1ee9c092f800151df41a9b0d74b8451a9061184a44ab6093569e2609b743b",
+    "legal": "4b4072da76162260fd14cd2961518fc4060e13fbb627c04a962802b5774a9b7e",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_final_atasco_01",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0602",
+      "n0603",
+      "n0604"
+    ],
+    "initial": [
+      32,
+      128
+    ],
+    "mutant": "6835dce5b3d6427e49e2abe8b382e979deed436007a36750b0dabaa76c510dec",
+    "legal": "6e8afd85ce27c72f7a48abbbedff3a1ab22d4dd31c2bcc1a2ea209af66424db0",
+    "first": "selector"
+  },
+  {
+    "case": "filas_16_reduccion_atasco_05",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0662",
+      "n0663",
+      "n0664"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "bf1d29bc7b45f1c20a2166104e92fd15f31f27f185e0d2c5b6eb1ad04bfc6776",
+    "legal": "f4bc69c9da428faef9e7843ab326ff5d30415963e4725de342b88a5280de219c",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_8_producto_reconexion_04",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0013",
+      "n0014",
+      "n0015"
+    ],
+    "initial": [
+      1,
+      2
+    ],
+    "mutant": "6f2df2fa325f020c6b044cf5526f8b85c5c5dceea59e5d4fa5fc6f2871dbbd0c",
+    "legal": "3db3daadf9c4ecb4c10b8c6a3b5eb95e45e96856a3ce7d4d278a69536feea6d7",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_16_reduccion_atasco_02",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n1036",
+      "n1037",
+      "n1038"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "94317191a28c05a5054d88039b45a48ea8d87e5ee2e8c1b2fca52920b2900134",
+    "legal": "eb381f5a36b4c1de85b9c55e2dc7153b456c9b8a7cf9dbaefd50e735055deb5a",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_8_producto_reconexion_04",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0033",
+      "n0034",
+      "n0035"
+    ],
+    "initial": [
+      0,
+      20
+    ],
+    "mutant": "d9abdcaaaf640b0a4fe7664002b6555906637509b9ce8b99108275f3f552be8b",
+    "legal": "fa1d0bb0ef9bca29e51f9f3e46f60d90abd40a2f7f83a686f29858e13c9d9b94",
+    "first": "selector"
+  },
+  {
+    "case": "filas_8_final_reconexion_03",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0582",
+      "n0583",
+      "n0584"
+    ],
+    "initial": [
+      1,
+      128
+    ],
+    "mutant": "8a5534de95be679d6cd3e5c50788e5020de3b168454a408220e3e583a21b8148",
+    "legal": "3aa2f86bfd47643c821c1b551f52bef8ceedb3c86a7fe03591785990e4a4b530",
+    "first": "enumeracion"
+  },
+  {
+    "case": "filas_16_final_atasco_06",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n2592",
+      "n2593",
+      "n2594"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "d4950b61a0926887324c54b6e036f5c5b185cc830f3d000d2ffb28c343f8a084",
+    "legal": "9db248ce57717b042069b43b57615682aca2b9df6c48b840efbe030214743442",
+    "first": "selector"
+  },
+  {
+    "case": "filas_8_reduccion_reconexion_01",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0408",
+      "n0409",
+      "n0410"
+    ],
+    "initial": [
+      2,
+      16
+    ],
+    "mutant": "5eaffc47759c3b2f970900d81c9291ab6b367cfee55ddb3203fb1593ec45b318",
+    "legal": "adccf9dbe97dac2dfef64750c06ffc242291b0b5906c8097db06ef01b5afcc26",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_8_final_atasco_05",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0334",
+      "n0335",
+      "n0336"
+    ],
+    "initial": [
+      17,
+      241
+    ],
+    "mutant": "43443ad757664ef214b406fb544b3abde4bc23862f91fd8649e4d9da1e591484",
+    "legal": "afaee1639adf9661595c96117e595dabcb0f673ba611c3d6d5c8c225e5238c6c",
+    "first": "selector"
+  },
+  {
+    "case": "filas_16_final_reconexion_05",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n2635",
+      "n2636",
+      "n2637"
+    ],
+    "initial": [
+      65535,
+      0
+    ],
+    "mutant": "c0c45037360909d7a4ac7d976cd617cd2ff3ec2593e587248cc2eed101bd9539",
+    "legal": "4ee51654fc12de46415dfce3b19374294e981cbc39ad96d86ad75c0a8490942b",
+    "first": "enumeracion"
+  },
+  {
+    "case": "acarreo_8_n0083",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0423",
+      "n0083",
+      "n0538"
+    ],
+    "initial": [
+      184,
+      73
+    ],
+    "mutant": "43b4709834e650a424c4930953f2e1536f26524943cadf108ac3f0c39a48fcd2",
+    "legal": "08915c36613b7764577502a7ab42aa9501645b69a3f22d298839f3b775b87fc6",
+    "first": "selector"
+  },
+  {
+    "case": "filas_16_producto_atasco_03",
+    "design": "filas_16",
+    "width": 16,
+    "sites": [
+      "n0087",
+      "n0088",
+      "n0089"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "cc4f66139d0543ebf4dd36b7c05a72d848bfcb7e33fae0d680accd10adca9cc7",
+    "legal": "bc0aaa346f92e27ef07840a8b36f24d5a7e8de6faf1f3bfdf0c3c6e2444b404c",
+    "first": "enumeracion"
+  },
+  {
+    "case": "acarreo_8_n0098",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0248",
+      "n0098",
+      "n0618"
+    ],
+    "initial": [
+      172,
+      51
+    ],
+    "mutant": "452e916322a96d810a344bbf9291e41725b54d7d88dee1c7c11e8e4b04f574e7",
+    "legal": "0fbcb95f60358b7209855f424c7a5edb2de26ea632888ecde009a75f17f77faf",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_8_producto_atasco_02",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0035",
+      "n0036",
+      "n0037"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "6f9938345e0b63fc50b67299ea9ceebc8f146628318bc35a4d2ed463214572d1",
+    "legal": "3d0d027ebb7bb545fa7e154f97e640cb3b808d693da2254d522a50e09688ac14",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_16_producto_atasco_04",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0146",
+      "n0147",
+      "n0148"
+    ],
+    "initial": [
+      0,
+      0
+    ],
+    "mutant": "f38eb190e083d53cd282fc37e152910400fa18b3f67a92ab4c37fa9a0acea942",
+    "legal": "8c587905c618c8c561df3486f8bd75679800703d42dc0a890db3ae3a1d7cedc4",
+    "first": "selector"
+  },
+  {
+    "case": "filas_8_producto_reconexion_05",
+    "design": "filas_8",
+    "width": 8,
+    "sites": [
+      "n0032",
+      "n0033",
+      "n0034"
+    ],
+    "initial": [
+      2,
+      16
+    ],
+    "mutant": "9fd0bbad79dab24db65ed149154b5ecf51abe746a5435845fc35c9c9772a76a5",
+    "legal": "568f782d64b5c56a0f938f2cfb854dd89b2fd1d216a471a449b3c09b42c6af50",
+    "first": "enumeracion"
+  },
+  {
+    "case": "wallace_16_producto_atasco_01",
+    "design": "wallace_16",
+    "width": 16,
+    "sites": [
+      "n0097",
+      "n0098",
+      "n0099"
+    ],
+    "initial": [
+      65535,
+      65535
+    ],
+    "mutant": "3ede97975632bdcc1406eba29da50499348b926aeed317ae9808f153665d37f7",
+    "legal": "226e3e01adc4f90431e6672d24dd2a2872e00ef8a2c7753485925835fdff27cf",
+    "first": "selector"
+  },
+  {
+    "case": "wallace_8_final_reconexion_02",
+    "design": "wallace_8",
+    "width": 8,
+    "sites": [
+      "n0334",
+      "n0335",
+      "n0336"
+    ],
+    "initial": [
+      9,
+      228
+    ],
+    "mutant": "ab84a75588edb3bb78ac39fd88a785f9c88d88a04c268e86aef2df37e254b819",
+    "legal": "afaee1639adf9661595c96117e595dabcb0f673ba611c3d6d5c8c225e5238c6c",
+    "first": "enumeracion"
+  }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "variante": "N",
+  "n": 120,
+  "r": 120,
+  "w4": 67,
+  "w8": 74,
+  "w16": 79,
+  "o4": 90,
+  "o16": 100,
+  "e3": 120,
+  "brecha": 53,
+  "nr": 0,
+  "mixto": 11,
+  "tope": 2,
+  "sitio_salida": 0,
+  "brecha_interna": 53,
+  "nr_interna": 0,
+  "nr_por_familia": {},
+  "brecha_por_familia": {
+   "atasco": 28,
+   "reconexion": 25
+  },
+  "card": {
+   "0": 7,
+   "1": 9,
+   "2": 104
+  },
+  "grado": {
+   "0": 7,
+   "1": 51,
+   "2": 62
+  }
+ },
+ {
+  "variante": "S",
+  "n": 120,
+  "r": 81,
+  "w4": 56,
+  "w8": 60,
+  "w16": 62,
+  "o4": 54,
+  "o16": 56,
+  "e3": 80,
+  "brecha": 24,
+  "nr": 4,
+  "mixto": 5,
+  "tope": 1,
+  "sitio_salida": 8,
+  "brecha_interna": 20,
+  "nr_interna": 3,
+  "nr_por_familia": {
+   "atasco": 1,
+   "reconexion": 2,
+   "sustitucion": 1
+  },
+  "brecha_por_familia": {
+   "atasco": 3,
+   "reconexion": 20,
+   "sustitucion": 1
+  },
+  "card": {
+   "": 40,
+   "0": 1,
+   "1": 4,
+   "2": 73,
+   "3": 2
+  },
+  "grado": {
+   "": 40,
+   "0": 1,
+   "1": 51,
+   "2": 28
+  }
+ },
+ {
+  "variante": "D",
+  "n": 120,
+  "r": 68,
+  "w4": 39,
+  "w8": 48,
+  "w16": 51,
+  "o4": 38,
+  "o16": 41,
+  "e3": 66,
+  "brecha": 27,
+  "nr": 12,
+  "mixto": 3,
+  "tope": 2,
+  "sitio_salida": 7,
+  "brecha_interna": 24,
+  "nr_interna": 10,
+  "nr_por_familia": {
+   "atasco": 1,
+   "reconexion": 6,
+   "sustitucion": 5
+  },
+  "brecha_por_familia": {
+   "atasco": 1,
+   "reconexion": 21,
+   "sustitucion": 5
+  },
+  "card": {
+   "": 54,
+   "0": 1,
+   "1": 4,
+   "2": 57,
+   "3": 4
+  },
+  "grado": {
+   "": 54,
+   "0": 1,
+   "1": 38,
+   "2": 27
+  }
+ },
+ {
+  "variante": "R",
+  "n": 120,
+  "r": 67,
+  "w4": 36,
+  "w8": 48,
+  "w16": 50,
+  "o4": 37,
+  "o16": 41,
+  "e3": 64,
+  "brecha": 28,
+  "nr": 17,
+  "mixto": 1,
+  "tope": 3,
+  "sitio_salida": 8,
+  "brecha_interna": 22,
+  "nr_interna": 11,
+  "nr_por_familia": {
+   "atasco": 1,
+   "reconexion": 8,
+   "sustitucion": 8
+  },
+  "brecha_por_familia": {
+   "atasco": 1,
+   "reconexion": 19,
+   "sustitucion": 8
+  },
+  "card": {
+   "": 56,
+   "1": 7,
+   "2": 51,
+   "3": 6
+  },
+  "grado": {
+   "": 56,
+   "1": 38,
+   "2": 26
+  }
+ }
+]

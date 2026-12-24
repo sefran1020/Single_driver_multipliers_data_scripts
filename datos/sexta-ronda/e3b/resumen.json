@@ -1,0 +1,116 @@
+{
+ "n": 108,
+ "selector": 99,
+ "enumeracion": 41,
+ "solo_selector": 58,
+ "solo_enumeracion": 0,
+ "p_signos": 6.938893903907228e-18,
+ "disenos_selector": 18,
+ "disenos_enumeracion": 0,
+ "disenos_empate": 0,
+ "p_disenos": 7.62939453125e-06,
+ "estados": "{('verificado_por_referencia', 'tiempo_agotado'): 58, ('verificado_por_referencia', 'verificado_por_referencia'): 41, ('tiempo_agotado', 'tiempo_agotado'): 9}",
+ "familia": {
+  "stuck": [
+   47,
+   20
+  ],
+  "rewire": [
+   52,
+   21
+  ]
+ },
+ "primero": {
+  "selector": [
+   52,
+   20
+  ],
+  "enumeracion": [
+   47,
+   21
+  ]
+ },
+ "soporte": {
+  "2": 98,
+  "": 9,
+  "1": 1
+ },
+ "senales": [
+  1196,
+  4816
+ ],
+ "por_diseno": {
+  "16bit-BP-AR-BL": [
+   6,
+   4
+  ],
+  "16bit-BP-AR-CK": [
+   6,
+   5
+  ],
+  "16bit-BP-AR-RC": [
+   5,
+   0
+  ],
+  "16bit-BP-BD-KS": [
+   5,
+   4
+  ],
+  "16bit-BP-CT-BK": [
+   4,
+   3
+  ],
+  "16bit-BP-OS-CU": [
+   6,
+   1
+  ],
+  "16bit-BP-OS-RL": [
+   6,
+   2
+  ],
+  "16bit-BP-WT-CL": [
+   6,
+   2
+  ],
+  "16bit-BP-WT-CS": [
+   6,
+   3
+  ],
+  "16bit-SP-AR-BL": [
+   6,
+   5
+  ],
+  "16bit-SP-AR-CK": [
+   5,
+   3
+  ],
+  "16bit-SP-AR-RC": [
+   6,
+   3
+  ],
+  "16bit-SP-BD-KS": [
+   5,
+   2
+  ],
+  "16bit-SP-CT-BK": [
+   5,
+   2
+  ],
+  "16bit-SP-OS-CU": [
+   5,
+   0
+  ],
+  "16bit-SP-OS-RL": [
+   5,
+   2
+  ],
+  "16bit-SP-WT-CL": [
+   6,
+   0
+  ],
+  "16bit-SP-WT-CS": [
+   6,
+   0
+  ]
+ }
+}

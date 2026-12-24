@@ -1,0 +1,23 @@
+{
+ "defectos": 108,
+ "posicion_alterado": {
+  "2": 108
+ },
+ "nodos_en_orden_de_red": 108,
+ "selector": {
+  "verificados": 99,
+  "fallos": 9,
+  "fallos_sin_propuesta_en_alterado": 9
+ },
+ "enumeracion": {
+  "verificados": 41,
+  "fallos": 67,
+  "fallos_sin_propuesta_en_alterado": 23
+ },
+ "abc": {
+  "verificados": 74,
+  "fallos": 34,
+  "fallos_en_primer_nodo": 10,
+  "fallos_en_alterado": 24
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "D": {
+  "n": 27,
+  "lote": 27,
+  "senales": [
+   190,
+   440
+  ],
+  "selector": {
+   "v20": 25,
+   "v60": 27,
+   "v20_lote": 25,
+   "por_card": {
+    "1": [
+     1,
+     1,
+     1
+    ],
+    "2": [
+     22,
+     22,
+     22
+    ],
+    "3": [
+     2,
+     4,
+     4
+    ]
+   },
+   "mediana_s": 0.672,
+   "maximo_s": 3.937,
+   "soporte_mayor_que_minimo": 0,
+   "restauracion": 13,
+   "usa_posterior": 6
+  },
+  "poda": {
+   "v20": 23,
+   "v60": 24,
+   "v20_lote": 23,
+   "por_card": {
+    "1": [
+     1,
+     1,
+     1
+    ],
+    "2": [
+     22,
+     22,
+     22
+    ],
+    "3": [
+     0,
+     1,
+     4
+    ]
+   },
+   "mediana_s": 1.188,
+   "maximo_s": 3.109,
+   "soporte_mayor_que_minimo": 0,
+   "restauracion": 13,
+   "usa_posterior": 5
+  },
+  "enumeracion": {
+   "v20": 23,
+   "v60": 23,
+   "v20_lote": 23,
+   "por_card": {
+    "1": [
+     1,
+     1,
+     1
+    ],
+    "2": [
+     22,
+     22,
+     22
+    ],
+    "3": [
+     0,
+     0,
+     4
+    ]
+   },
+   "mediana_s": 1.25,
+   "maximo_s": 5.422,
+   "soporte_mayor_que_minimo": 0,
+   "restauracion": 13,
+   "usa_posterior": 4
+  },
+  "selector_vs_enumeracion_20": {
+   "solo_selector": 2,
+   "solo_otro": 0,
+   "p": 0.5
+  },
+  "selector_vs_enumeracion_60": {
+   "solo_selector": 4,
+   "solo_otro": 0,
+   "p": 0.125
+  },
+  "selector_vs_poda_20": {
+   "solo_selector": 2,
+   "solo_otro": 0,
+   "p": 0.5
+  },
+  "selector_vs_poda_60": {
+   "solo_selector": 3,
+   "solo_otro": 0,
+   "p": 0.25
+  },
+  "acceso": {
+   "con_reparacion_anterior": 25,
+   "mismo_minimo": 22,
+   "sin_reparacion": 2,
+   "indeterminado": 0
+  }
+ },
+ "R": {
+  "n": 30,
+  "lote": 28,
+  "senales": [
+   190,
+   440
+  ],
+  "selector": {
+   "v20": 26,
+   "v60": 29,
+   "v20_lote": 25,
+   "por_card": {
+    "1": [
+     3,
+     3,
+     3
+    ],
+    "2": [
+     19,
+     19,
+     19
+    ],
+    "3": [
+     4,
+     7,
+     8
+    ]
+   },
+   "mediana_s": 0.5785,
+   "maximo_s": 14.578,
+   "soporte_mayor_que_minimo": 0,
+   "restauracion": 10,
+   "usa_posterior": 3
+  },
+  "poda": {
+   "v20": 22,
+   "v60": 23,
+   "v20_lote": 22,
+   "por_card": {
+    "1": [
+     3,
+     3,
+     3
+    ],
+    "2": [
+     19,
+     19,
+     19
+    ],
+    "3": [
+     0,
+     1,
+     8
+    ]
+   },
+   "mediana_s": 0.9219999999999999,
+   "maximo_s": 4.671,
+   "soporte_mayor_que_minimo": 0,
+   "restauracion": 10,
+   "usa_posterior": 2
+  },
+  "enumeracion": {
+   "v20": 22,
+   "v60": 22,
+   "v20_lote": 22,
+   "por_card": {
+    "1": [
+     3,
+     3,
+     3
+    ],
+    "2": [
+     19,
+     19,
+     19
+    ],
+    "3": [
+     0,
+     0,
+     8
+    ]
+   },
+   "mediana_s": 1.1324999999999998,
+   "maximo_s": 8.812,
+   "soporte_mayor_que_minimo": 0,
+   "restauracion": 10,
+   "usa_posterior": 2
+  },
+  "selector_vs_enumeracion_20": {
+   "solo_selector": 4,
+   "solo_otro": 0,
+   "p": 0.125
+  },
+  "selector_vs_enumeracion_60": {
+   "solo_selector": 7,
+   "solo_otro": 0,
+   "p": 0.015625
+  },
+  "selector_vs_poda_20": {
+   "solo_selector": 4,
+   "solo_otro": 0,
+   "p": 0.125
+  },
+  "selector_vs_poda_60": {
+   "solo_selector": 6,
+   "solo_otro": 0,
+   "p": 0.03125
+  },
+  "acceso": {
+   "con_reparacion_anterior": 26,
+   "mismo_minimo": 24,
+   "sin_reparacion": 2,
+   "indeterminado": 2
+  }
+ },
+ "decision": {
+  "ventaja_afirmada": false,
+  "lectura": "sin calificativo"
+ }
+}

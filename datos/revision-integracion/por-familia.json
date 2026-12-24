@@ -1,0 +1,168 @@
+{
+ "lote": {
+  "D": {
+   "atasco": {
+    "n": 30,
+    "sin_nodo": 28,
+    "brecha": 1
+   },
+   "inversion": {
+    "n": 30,
+    "sin_nodo": 7,
+    "brecha": 0
+   },
+   "reconexion": {
+    "n": 30,
+    "sin_nodo": 5,
+    "brecha": 21
+   },
+   "sustitucion": {
+    "n": 30,
+    "sin_nodo": 12,
+    "brecha": 5
+   },
+   "total": {
+    "n": 120,
+    "sin_nodo": 52,
+    "brecha": 27
+   },
+   "sin_atasco": {
+    "n": 90,
+    "sin_nodo": 24,
+    "brecha": 26
+   }
+  },
+  "R": {
+   "atasco": {
+    "n": 30,
+    "sin_nodo": 28,
+    "brecha": 1
+   },
+   "inversion": {
+    "n": 30,
+    "sin_nodo": 8,
+    "brecha": 0
+   },
+   "reconexion": {
+    "n": 30,
+    "sin_nodo": 6,
+    "brecha": 19
+   },
+   "sustitucion": {
+    "n": 30,
+    "sin_nodo": 11,
+    "brecha": 8
+   },
+   "total": {
+    "n": 120,
+    "sin_nodo": 53,
+    "brecha": 28
+   },
+   "sin_atasco": {
+    "n": 90,
+    "sin_nodo": 25,
+    "brecha": 27
+   }
+  }
+ },
+ "con_posteriores": {
+  "D": {
+   "atasco": {
+    "n": 30,
+    "sin_nodo": 28,
+    "brecha": 1
+   },
+   "inversion": {
+    "n": 30,
+    "sin_nodo": 7,
+    "brecha": 0
+   },
+   "reconexion": {
+    "n": 30,
+    "sin_nodo": 5,
+    "brecha": 21
+   },
+   "sustitucion": {
+    "n": 30,
+    "sin_nodo": 12,
+    "brecha": 5
+   },
+   "total": {
+    "n": 120,
+    "sin_nodo": 52,
+    "brecha": 27
+   },
+   "sin_atasco": {
+    "n": 90,
+    "sin_nodo": 24,
+    "brecha": 26
+   }
+  },
+  "R": {
+   "atasco": {
+    "n": 30,
+    "sin_nodo": 28,
+    "brecha": 1
+   },
+   "inversion": {
+    "n": 30,
+    "sin_nodo": 8,
+    "brecha": 0
+   },
+   "reconexion": {
+    "n": 30,
+    "sin_nodo": 6,
+    "brecha": 20
+   },
+   "sustitucion": {
+    "n": 30,
+    "sin_nodo": 11,
+    "brecha": 9
+   },
+   "total": {
+    "n": 120,
+    "sin_nodo": 53,
+    "brecha": 30
+   },
+   "sin_atasco": {
+    "n": 90,
+    "sin_nodo": 25,
+    "brecha": 29
+   }
+  }
+ },
+ "publicos_16": {
+  "D": {
+   "stuck": {
+    "n": 60,
+    "nodo_AND": 37,
+    "solo_salida": 1,
+    "sin_nodo": 20,
+    "sin_clasificar": 2
+   },
+   "rewire": {
+    "n": 60,
+    "nodo_AND": 57,
+    "solo_salida": 0,
+    "sin_nodo": 0,
+    "sin_clasificar": 3
+   }
+  },
+  "R": {
+   "stuck": {
+    "n": 60,
+    "nodo_AND": 32,
+    "solo_salida": 1,
+    "sin_nodo": 25,
+    "sin_clasificar": 2
+   },
+   "rewire": {
+    "n": 60,
+    "nodo_AND": 54,
+    "solo_salida": 0,
+    "sin_nodo": 2,
+    "sin_clasificar": 4
+   }
+  }
+ }
+}

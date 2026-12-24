@@ -1,0 +1,29 @@
+{
+ "caso": "wallace_8_producto_inversion_04",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 0.636,
+ "intentos": [
+  {
+   "site": "n0012",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n0013",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n0014",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.01 sec\nFound one feasible set of 2 divisors.  Time =     0.00 sec\nStarting cost = 2.\nMinimized support to 2 supp vars.  Time =     0.05 sec\nFinished enumerating 1 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.11 seconds.\nCompleted 50 iterations without improvement in 0.09 seconds.\nCompleted 50 iterations without improvement in 0.10 seconds.\nCompleted 50 iterations without improvement in 0.10 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 2  po_out = 0 : tfi = 0  tfo = 73\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nPatch has 2 inputs: 1=a6(w=1) 2=b1(w=1) \nTotal weight = 2  Total runtime =     0.49 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 2  po_out = 0 : tfi = 0  tfo = 73\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nmodule patch ( t_0, a6, b1 );\n\n  output t_0;\n  input a6, b1;\n  and ( t_0, b1, a6 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "50263e56eb09e8662dff1d294ef0257d80c590237fa64e484df440a1cf865588",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

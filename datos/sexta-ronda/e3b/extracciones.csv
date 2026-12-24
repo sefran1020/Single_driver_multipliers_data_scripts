@@ -1,0 +1,111 @@
+diseno,familia,sitio,original,mutacion,detectado,caso
+16bit-BP-AR-BL,stuck,n934,n934 AND inv933 inv932,n934 BUF zero,1,16bit-BP-AR-BL-stuck-1
+16bit-BP-AR-BL,stuck,n975,n975 AND n973 inv32,n975 BUF zero,1,16bit-BP-AR-BL-stuck-2
+16bit-BP-AR-BL,stuck,n819,n819 AND inv818 inv817,n819 BUF zero,1,16bit-BP-AR-BL-stuck-3
+16bit-BP-AR-BL,rewire,n1075,n1075 AND n1074 inv1033,n1075 AND n1074 n721,1,16bit-BP-AR-BL-rewire-1
+16bit-BP-AR-BL,rewire,n1231,n1231 AND inv1230 inv1229,n1231 AND inv1230 n812,1,16bit-BP-AR-BL-rewire-2
+16bit-BP-AR-BL,rewire,n1551,n1551 AND inv1550 inv1549,n1551 AND inv1550 n1391,1,16bit-BP-AR-BL-rewire-3
+16bit-BP-AR-CK,stuck,n1696,n1696 AND inv1694 inv26,n1696 BUF zero,1,16bit-BP-AR-CK-stuck-1
+16bit-BP-AR-CK,stuck,n790,n790 AND n789 b5,n790 BUF zero,1,16bit-BP-AR-CK-stuck-2
+16bit-BP-AR-CK,stuck,n1036,n1036 AND inv924 inv918,n1036 BUF zero,1,16bit-BP-AR-CK-stuck-3
+16bit-BP-AR-CK,rewire,n1139,n1139 AND inv1138 inv1137,n1139 AND inv1138 n868,1,16bit-BP-AR-CK-rewire-1
+16bit-BP-AR-CK,rewire,n1804,n1804 AND inv1802 inv28,n1804 AND inv1802 n911,1,16bit-BP-AR-CK-rewire-2
+16bit-BP-AR-CK,rewire,n1101,n1101 AND inv1100 inv1099,n1101 AND inv1100 n765,1,16bit-BP-AR-CK-rewire-3
+16bit-BP-AR-RC,stuck,n1360,n1360 AND inv1358 n1285,n1360 BUF zero,1,16bit-BP-AR-RC-stuck-1
+16bit-BP-AR-RC,stuck,n1970,n1970 AND n1969 inv1940,n1970 BUF zero,1,16bit-BP-AR-RC-stuck-2
+16bit-BP-AR-RC,stuck,n1928,n1928 AND n627 a10,n1928 BUF zero,1,16bit-BP-AR-RC-stuck-3
+16bit-BP-AR-RC,rewire,n1743,n1743 AND inv1742 inv1741,n1743 AND inv1742 n1225,1,16bit-BP-AR-RC-rewire-1
+16bit-BP-AR-RC,rewire,n1983,n1983 AND inv1866 inv1778,n1983 AND inv1866 n784,1,16bit-BP-AR-RC-rewire-2
+16bit-BP-AR-RC,rewire,n971,n971 AND inv969 n964,n971 AND inv969 n697,0,
+16bit-BP-AR-RC,rewire,n1632,n1632 AND inv1499 n1388,n1632 AND inv1499 n1384,1,16bit-BP-AR-RC-rewire-3
+16bit-BP-BD-KS,stuck,n1689,n1689 AND inv1687 inv32,n1689 BUF zero,1,16bit-BP-BD-KS-stuck-1
+16bit-BP-BD-KS,stuck,n1306,n1306 AND inv538 a6,n1306 BUF zero,1,16bit-BP-BD-KS-stuck-2
+16bit-BP-BD-KS,stuck,n813,n813 AND inv812 inv811,n813 BUF zero,1,16bit-BP-BD-KS-stuck-3
+16bit-BP-BD-KS,rewire,n1253,n1253 AND inv1157 inv1152,n1253 AND inv1157 n591,1,16bit-BP-BD-KS-rewire-1
+16bit-BP-BD-KS,rewire,n827,n827 AND inv825 n729,n827 AND inv825 n718,1,16bit-BP-BD-KS-rewire-2
+16bit-BP-BD-KS,rewire,n1737,n1737 AND n450 a10,n1737 AND n450 n1106,1,16bit-BP-BD-KS-rewire-3
+16bit-BP-CT-BK,stuck,n627,n627 AND n42 a10,n627 BUF zero,1,16bit-BP-CT-BK-stuck-1
+16bit-BP-CT-BK,stuck,n1477,n1477 AND n1451 inv1445,n1477 BUF zero,1,16bit-BP-CT-BK-stuck-2
+16bit-BP-CT-BK,stuck,n1781,n1781 AND inv1780 inv1779,n1781 BUF zero,1,16bit-BP-CT-BK-stuck-3
+16bit-BP-CT-BK,rewire,n790,n790 AND inv789 inv788,n790 AND inv789 n429,1,16bit-BP-CT-BK-rewire-1
+16bit-BP-CT-BK,rewire,n722,n722 AND inv720 inv20,n722 AND inv720 n87,1,16bit-BP-CT-BK-rewire-2
+16bit-BP-CT-BK,rewire,n705,n705 AND inv704 inv703,n705 AND inv704 n456,1,16bit-BP-CT-BK-rewire-3
+16bit-BP-OS-CU,stuck,n1172,n1172 AND inv1171 inv1170,n1172 BUF zero,1,16bit-BP-OS-CU-stuck-1
+16bit-BP-OS-CU,stuck,n1791,n1791 AND inv1790 n1789,n1791 BUF zero,1,16bit-BP-OS-CU-stuck-2
+16bit-BP-OS-CU,stuck,n2068,n2068 AND inv1896 inv1877,n2068 BUF zero,1,16bit-BP-OS-CU-stuck-3
+16bit-BP-OS-CU,rewire,n2131,n2131 AND inv2097 inv2005,n2131 AND inv2097 n1190,1,16bit-BP-OS-CU-rewire-1
+16bit-BP-OS-CU,rewire,n1306,n1306 AND inv1305 inv1304,n1306 AND inv1305 n1043,1,16bit-BP-OS-CU-rewire-2
+16bit-BP-OS-CU,rewire,n1981,n1981 AND inv1976 n1839,n1981 AND inv1976 n1183,1,16bit-BP-OS-CU-rewire-3
+16bit-BP-OS-RL,stuck,n1453,n1453 AND inv1351 inv1326,n1453 BUF zero,1,16bit-BP-OS-RL-stuck-1
+16bit-BP-OS-RL,stuck,n1793,n1793 AND inv1792 inv1791,n1793 BUF zero,1,16bit-BP-OS-RL-stuck-2
+16bit-BP-OS-RL,stuck,n1729,n1729 AND inv1728 inv1727,n1729 BUF zero,1,16bit-BP-OS-RL-stuck-3
+16bit-BP-OS-RL,rewire,n1396,n1396 AND inv1395 inv1394,n1396 AND inv1395 n394,1,16bit-BP-OS-RL-rewire-1
+16bit-BP-OS-RL,rewire,n1925,n1925 AND inv1923 inv30,n1925 AND inv1923 n1591,1,16bit-BP-OS-RL-rewire-2
+16bit-BP-OS-RL,rewire,n1895,n1895 AND n1894 inv1521,n1895 AND n1894 n1480,1,16bit-BP-OS-RL-rewire-3
+16bit-BP-WT-CL,stuck,n1879,n1879 AND inv113 a15,n1879 BUF zero,1,16bit-BP-WT-CL-stuck-1
+16bit-BP-WT-CL,stuck,n2443,n2443 AND n2337 inv2330,n2443 BUF zero,1,16bit-BP-WT-CL-stuck-2
+16bit-BP-WT-CL,stuck,n1653,n1653 AND inv1652 inv1651,n1653 BUF zero,1,16bit-BP-WT-CL-stuck-3
+16bit-BP-WT-CL,rewire,n1446,n1446 AND n1445 n719,n1446 AND n1445 n1144,1,16bit-BP-WT-CL-rewire-1
+16bit-BP-WT-CL,rewire,n2292,n2292 AND inv2290 n2285,n2292 AND inv2290 n1817,1,16bit-BP-WT-CL-rewire-2
+16bit-BP-WT-CL,rewire,n1399,n1399 AND inv54 a14,n1399 AND inv54 n1318,1,16bit-BP-WT-CL-rewire-3
+16bit-BP-WT-CS,stuck,n1416,n1416 AND n1415 b15,n1416 BUF zero,1,16bit-BP-WT-CS-stuck-1
+16bit-BP-WT-CS,stuck,n1329,n1329 AND inv1327 n1322,n1329 BUF zero,1,16bit-BP-WT-CS-stuck-2
+16bit-BP-WT-CS,stuck,n1384,n1384 AND inv1383 inv1382,n1384 BUF zero,1,16bit-BP-WT-CS-stuck-3
+16bit-BP-WT-CS,rewire,n1884,n1884 AND n1883 inv1878,n1884 AND n1883 n1360,1,16bit-BP-WT-CS-rewire-1
+16bit-BP-WT-CS,rewire,n1309,n1309 AND inv1307 inv28,n1309 AND inv1307 n160,1,16bit-BP-WT-CS-rewire-2
+16bit-BP-WT-CS,rewire,n1237,n1237 AND inv1090 inv977,n1237 AND inv1090 n1122,1,16bit-BP-WT-CS-rewire-3
+16bit-SP-AR-BL,stuck,n946,n946 AND inv945 inv944,n946 BUF zero,1,16bit-SP-AR-BL-stuck-1
+16bit-SP-AR-BL,stuck,n1062,n1062 AND inv956 inv920,n1062 BUF zero,1,16bit-SP-AR-BL-stuck-2
+16bit-SP-AR-BL,stuck,n1306,n1306 AND inv1305 inv1304,n1306 BUF zero,1,16bit-SP-AR-BL-stuck-3
+16bit-SP-AR-BL,rewire,n964,n964 AND inv962 n905,n964 AND inv962 n168,1,16bit-SP-AR-BL-rewire-1
+16bit-SP-AR-BL,rewire,n1447,n1447 AND inv1445 n1416,n1447 AND inv1445 n1251,1,16bit-SP-AR-BL-rewire-2
+16bit-SP-AR-BL,rewire,n1426,n1426 AND b3 a13,n1426 AND b3 n657,1,16bit-SP-AR-BL-rewire-3
+16bit-SP-AR-CK,stuck,n1057,n1057 AND n1056 n1051,n1057 BUF zero,1,16bit-SP-AR-CK-stuck-1
+16bit-SP-AR-CK,stuck,n789,n789 AND inv787 inv782,n789 BUF zero,1,16bit-SP-AR-CK-stuck-2
+16bit-SP-AR-CK,stuck,n1707,n1707 AND inv1622 n1545,n1707 BUF zero,1,16bit-SP-AR-CK-stuck-3
+16bit-SP-AR-CK,rewire,n1440,n1440 AND n1439 inv1434,n1440 AND n1439 n443,1,16bit-SP-AR-CK-rewire-1
+16bit-SP-AR-CK,rewire,n768,n768 AND inv684 n643,n768 AND inv684 n201,1,16bit-SP-AR-CK-rewire-2
+16bit-SP-AR-CK,rewire,n1014,n1014 AND inv1013 inv1012,n1014 AND inv1013 n273,1,16bit-SP-AR-CK-rewire-3
+16bit-SP-AR-RC,stuck,n1685,n1685 AND inv1683 inv1678,n1685 BUF zero,1,16bit-SP-AR-RC-stuck-1
+16bit-SP-AR-RC,stuck,n730,n730 AND inv696 inv612,n730 BUF zero,1,16bit-SP-AR-RC-stuck-2
+16bit-SP-AR-RC,stuck,n1386,n1386 AND inv1385 n1384,n1386 BUF zero,1,16bit-SP-AR-RC-stuck-3
+16bit-SP-AR-RC,rewire,n1754,n1754 AND inv1607 n1590,n1754 AND inv1607 n461,1,16bit-SP-AR-RC-rewire-1
+16bit-SP-AR-RC,rewire,n909,n909 AND inv908 inv907,n909 AND inv908 n726,1,16bit-SP-AR-RC-rewire-2
+16bit-SP-AR-RC,rewire,n863,n863 AND inv829 inv733,n863 AND inv829 n491,1,16bit-SP-AR-RC-rewire-3
+16bit-SP-BD-KS,stuck,n1005,n1005 AND n878 n877,n1005 BUF zero,1,16bit-SP-BD-KS-stuck-1
+16bit-SP-BD-KS,stuck,n1284,n1284 AND inv1283 inv1282,n1284 BUF zero,1,16bit-SP-BD-KS-stuck-2
+16bit-SP-BD-KS,stuck,n1461,n1461 AND n1460 n1455,n1461 BUF zero,1,16bit-SP-BD-KS-stuck-3
+16bit-SP-BD-KS,rewire,n1926,n1926 AND inv1925 inv1924,n1926 AND inv1925 n428,1,16bit-SP-BD-KS-rewire-1
+16bit-SP-BD-KS,rewire,n1420,n1420 AND n1417 n775,n1420 AND n1417 n858,0,
+16bit-SP-BD-KS,rewire,n1542,n1542 AND n1383 n1379,n1542 AND n1383 n64,1,16bit-SP-BD-KS-rewire-2
+16bit-SP-BD-KS,rewire,n1146,n1146 AND inv1145 n1144,n1146 AND inv1145 n331,1,16bit-SP-BD-KS-rewire-3
+16bit-SP-CT-BK,stuck,n1851,n1851 AND n1850 inv1829,n1851 BUF zero,1,16bit-SP-CT-BK-stuck-1
+16bit-SP-CT-BK,stuck,n1191,n1191 AND inv1190 inv1189,n1191 BUF zero,1,16bit-SP-CT-BK-stuck-2
+16bit-SP-CT-BK,stuck,n1903,n1903 AND inv1806 inv1803,n1903 BUF zero,1,16bit-SP-CT-BK-stuck-3
+16bit-SP-CT-BK,rewire,n1274,n1274 AND b6 a10,n1274 AND b6 n119,1,16bit-SP-CT-BK-rewire-1
+16bit-SP-CT-BK,rewire,n945,n945 AND b8 a6,n945 AND b8 n471,1,16bit-SP-CT-BK-rewire-2
+16bit-SP-CT-BK,rewire,n1483,n1483 AND inv1482 inv1481,n1483 AND inv1482 n191,1,16bit-SP-CT-BK-rewire-3
+16bit-SP-OS-CU,stuck,n1702,n1702 AND inv1701 n1700,n1702 BUF zero,1,16bit-SP-OS-CU-stuck-1
+16bit-SP-OS-CU,stuck,n1040,n1040 AND inv927 inv899,n1040 BUF zero,1,16bit-SP-OS-CU-stuck-2
+16bit-SP-OS-CU,stuck,n1068,n1068 AND n921 n916,n1068 BUF zero,1,16bit-SP-OS-CU-stuck-3
+16bit-SP-OS-CU,rewire,n995,n995 AND inv994 n993,n995 AND inv994 n618,1,16bit-SP-OS-CU-rewire-1
+16bit-SP-OS-CU,rewire,n2011,n2011 AND inv2006 inv1838,n2011 AND inv2006 n427,1,16bit-SP-OS-CU-rewire-2
+16bit-SP-OS-CU,rewire,n1113,n1113 AND n1112 inv1099,n1113 AND n1112 n937,1,16bit-SP-OS-CU-rewire-3
+16bit-SP-OS-RL,stuck,n2155,n2155 AND inv2154 n2153,n2155 BUF zero,1,16bit-SP-OS-RL-stuck-1
+16bit-SP-OS-RL,stuck,n1070,n1070 AND inv1069 inv1068,n1070 BUF zero,1,16bit-SP-OS-RL-stuck-2
+16bit-SP-OS-RL,stuck,n945,n945 AND n800 n799,n945 BUF zero,1,16bit-SP-OS-RL-stuck-3
+16bit-SP-OS-RL,rewire,n1706,n1706 AND inv1705 inv1704,n1706 AND inv1705 n865,1,16bit-SP-OS-RL-rewire-1
+16bit-SP-OS-RL,rewire,n1360,n1360 AND inv1148 inv1127,n1360 AND inv1148 n946,1,16bit-SP-OS-RL-rewire-2
+16bit-SP-OS-RL,rewire,n1312,n1312 AND inv1310 n1301,n1312 AND inv1310 n444,1,16bit-SP-OS-RL-rewire-3
+16bit-SP-WT-CL,stuck,n2321,n2321 AND n2154 n2153,n2321 BUF zero,1,16bit-SP-WT-CL-stuck-1
+16bit-SP-WT-CL,stuck,n2611,n2611 AND inv2610 inv2609,n2611 BUF zero,1,16bit-SP-WT-CL-stuck-2
+16bit-SP-WT-CL,stuck,n1991,n1991 AND inv1989 n1860,n1991 BUF zero,1,16bit-SP-WT-CL-stuck-3
+16bit-SP-WT-CL,rewire,n1878,n1878 AND n1876 inv1875,n1878 AND n1876 n1649,1,16bit-SP-WT-CL-rewire-1
+16bit-SP-WT-CL,rewire,n2357,n2357 AND n2356 n1426,n2357 AND n2356 n1038,1,16bit-SP-WT-CL-rewire-2
+16bit-SP-WT-CL,rewire,n1589,n1589 AND n1401 n1397,n1589 AND n1401 n565,1,16bit-SP-WT-CL-rewire-3
+16bit-SP-WT-CS,stuck,n2201,n2201 AND n2199 inv2198,n2201 BUF zero,1,16bit-SP-WT-CS-stuck-1
+16bit-SP-WT-CS,stuck,n1928,n1928 AND inv1926 n1797,n1928 BUF zero,1,16bit-SP-WT-CS-stuck-2
+16bit-SP-WT-CS,stuck,n1991,n1991 AND inv1990 inv1989,n1991 BUF zero,1,16bit-SP-WT-CS-stuck-3
+16bit-SP-WT-CS,rewire,n1831,n1831 AND inv1830 n1829,n1831 AND inv1830 n334,1,16bit-SP-WT-CS-rewire-1
+16bit-SP-WT-CS,rewire,n1174,n1174 AND inv1173 n1172,n1174 AND inv1173 n869,1,16bit-SP-WT-CS-rewire-2
+16bit-SP-WT-CS,rewire,n1323,n1323 AND inv1321 n1316,n1323 AND inv1321 n652,1,16bit-SP-WT-CS-rewire-3

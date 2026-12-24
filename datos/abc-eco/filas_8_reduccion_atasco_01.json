@@ -1,0 +1,24 @@
+{
+ "caso": "filas_8_reduccion_atasco_01",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 0.798,
+ "intentos": [
+  {
+   "site": "n0190",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n0191",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.02 sec\nFound one feasible set of 3 divisors.  Time =     0.00 sec\nStarting cost = 3.\nMinimized support to 3 supp vars.  Time =     0.13 sec\nFinished enumerating 2 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       2\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.01 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       2\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.10 seconds.\nCompleted 50 iterations without improvement in 0.10 seconds.\nCompleted 50 iterations without improvement in 0.10 seconds.\nCompleted 50 iterations without improvement in 0.10 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       2\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 3  out = 1 : pi_in = 0  po_out = 0 : tfi = 108  tfo = 176\nAdded   : gate =   2 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   2\n\nPatch has 3 inputs: 0=n0023(w=1) 1=n0110(w=1) 2=n0188(w=1) \nTotal weight = 3  Total runtime =     0.61 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 3  out = 1 : pi_in = 0  po_out = 0 : tfi = 108  tfo = 176\n// Added   : gate =   2 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   2\n\nmodule patch ( t_0, n0023, n0110, n0188 );\n\n  output t_0;\n  input n0023, n0110, n0188;\n  wire ww1;\n\n  or ( ww1, n0188, n0110 );\n  and ( t_0, ww1, n0023 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "dabc4e70788af5ee1e47ab51e0781e255729aed396c7aa8de2d765fb63f4c9d5",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

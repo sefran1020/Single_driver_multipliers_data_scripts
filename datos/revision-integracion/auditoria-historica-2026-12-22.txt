@@ -1,0 +1,19 @@
+filas_8_final_reconexion_04 D g0356 errores antes y después 15900 0
+filas_8_reduccion_reconexion_03 D g0321 errores antes y después 5564 0
+filas_8_reduccion_reconexion_03 R g0321 errores antes y después 5564 0
+filas_8_reduccion_sustitucion_01 R g0422 errores antes y después 23418 0
+wallace_8_final_atasco_02 S g0536 errores antes y después 5440 0
+wallace_8_final_atasco_05 D p12 sin soporte de hasta tres señales
+wallace_8_final_atasco_05 R p12 sin soporte de hasta tres señales
+wallace_8_final_reconexion_02 R g0412 errores antes y después 13893 0
+E1 sobre la brecha registrada {('D', 'brecha'): 27, ('D', 'sin restauración'): 12, ('D', 'sin restauración interna'): 10, ('D', 'sin testigo anterior guardado'): 5, ('R', 'brecha'): 28, ('R', 'sin restauración'): 17, ('R', 'sin restauración interna'): 11, ('R', 'sin testigo anterior guardado'): 4, ('S', 'brecha'): 24, ('S', 'sin restauración'): 4, ('S', 'sin restauración interna'): 3, ('S', 'sin testigo anterior guardado'): 5}
+E1 con testigos posteriores {('D', 'NR'): 12, ('D', 'NR interna'): 10, ('D', 'brecha'): 27, ('D', 'brecha interna'): 24, ('R', 'NR'): 19, ('R', 'NR interna'): 13, ('R', 'brecha'): 30, ('R', 'brecha interna'): 24, ('S', 'NR'): 5, ('S', 'NR interna'): 4, ('S', 'brecha'): 25, ('S', 'brecha interna'): 21}
+D y R, intersección y unión 25 30
+20 enumeracion 99 41 (18, 0, 0)
+20 poda 99 70 (12, 6, 0)
+20 abc 99 74 (10, 6, 2)
+60 enumeracion 102 77 (13, 5, 0)
+60 poda 102 93 (6, 12, 0)
+60 abc 102 89 (9, 7, 2)
+E4 D 94 76 25 17
+E4 R 86 71 25 16

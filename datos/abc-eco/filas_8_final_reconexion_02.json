@@ -1,0 +1,33 @@
+{
+ "caso": "filas_8_final_reconexion_02",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 1.105,
+ "intentos": [
+  {
+   "site": "n0590",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 3 divisors.  Time =     0.00 sec\nStarting cost = 3.\nIter    1:  Next cost =     2.  Updating best solution.\nMinimized support to 2 supp vars.  Time =     0.02 sec\nFinished enumerating 2 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.11 seconds.\nCompleted 50 iterations without improvement in 0.11 seconds.\nCompleted 50 iterations without improvement in 0.11 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 0  po_out = 1 : tfi = 369  tfo = 2\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nPatch has 2 inputs: 2=n0588(w=1) 3=n0589(w=1) \nTotal weight = 2  Total runtime =     0.50 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nDisproved at least one output of the miter (zero-based number 10).\nNetworks are NOT EQUIVALENT.  Time =     0.00 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 0  po_out = 1 : tfi = 369  tfo = 2\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nmodule patch ( t_0, n0588, n0589 );\n\n  output t_0;\n  input n0588, n0589;\n  xor ( t_0, n0589, n0588 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "contraejemplo",
+    "motor": "replay",
+    "a": 5,
+    "b": 231,
+    "salida": 131,
+    "producto": 1155
+   }
+  },
+  {
+   "site": "n0591",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 2 divisors.  Time =     0.00 sec\nStarting cost = 2.\nMinimized support to 2 supp vars.  Time =     0.06 sec\nFinished enumerating 1 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.11 seconds.\nCompleted 50 iterations without improvement in 0.09 seconds.\nCompleted 50 iterations without improvement in 0.10 seconds.\nCompleted 50 iterations without improvement in 0.10 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 322  tfo = 26\nAdded   : gate =   2 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   1\n\nPatch has 2 inputs: 0=n0510(w=1) 2=n0589(w=1) \nTotal weight = 2  Total runtime =     0.49 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 322  tfo = 26\n// Added   : gate =   2 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   1\n\nmodule patch ( t_0, n0510, n0589 );\n\n  output t_0;\n  input n0510, n0589;\n  wire ww1;\n\n  not ( ww1, n0589 );\n  and ( t_0, ww1, n0510 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "3ae5cdc6c7d9e4eb509096cdcb76279ff745edc1afb1d18caa48f779528893e0",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

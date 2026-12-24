@@ -1,0 +1,73 @@
+{
+  "fecha": "2026-12-03T15:43:21-05:00",
+  "calibracion": "CALIBRATION OK 120",
+  "sha256": {
+    "datos/sexta-ronda/protocolo.md": "8ebee15254611527205d5b07c889711467b885a415cd4c10c9b37074f49cc971",
+    "analisis/sexta_ronda/e1_optimizado.py": "5a12102339a8dc2eef97b7a10bae44b5cc5f058b6b2ba54141664201fdf33e0f"
+  },
+  "adenda": {
+    "motivo": "campo ninguna_restauracion añadido tras la primera pasada; los demas campos coinciden en los 480 registros",
+    "sha256_script": "ece8bb3c7417a0e7afe5e402731dea183ff9e3f93595fbda29c8369b74b0a0d2"
+  },
+  "e2": {
+    "fecha": "2026-12-03T15:57:57-05:00",
+    "prueba": "seis casos de prueba antes del lote",
+    "sha256_script": "22f75faf51f875f1b29a48af1804b80d09d4a6916300428c6a9aa515b2896aeb"
+  },
+  "e3": {
+    "fecha": "2026-12-03T16:03:11-05:00",
+    "controles": "4 controles ok antes del lote",
+    "sha256_script": "22d1913c742d58b9ede2f1b2364c3f9ec08e5d64a4b38fa75c05b2a642ecccdb"
+  },
+  "e3b": {
+    "fecha": "2026-12-03T16:08:52-05:00",
+    "casos": 108,
+    "sha256_casos_concatenados": "c6cbcb218f36b099d4a198bd08451f5179bd316dd272ac6ac613d7325f7ba003",
+    "sha256": {
+      "datos/sexta-ronda/protocolo.md": "9890a63bdb391a94f6cecb91c4f63be83c3d83e2a45b736058159f046eb0d16a",
+      "analisis/sexta_ronda/e3b_confirmatorio.py": "06fc98d212a3bd194c423e0f8fde3d60cfe4a4e85d369757d1b0d1ccee18fa80",
+      "analisis/sexta_ronda/e3_publico.py": "22d1913c742d58b9ede2f1b2364c3f9ec08e5d64a4b38fa75c05b2a642ecccdb",
+      "analisis/sexta_ronda/e2_techo.py": "22f75faf51f875f1b29a48af1804b80d09d4a6916300428c6a9aa515b2896aeb",
+      "analisis/piloto_selector/selector.jl": "76ac54c47e53e54ce359f942a3637068787648129fc19ec9d479d23a9b1ead08",
+      "datos/sexta-ronda/e3b/manifiesto.json": "b937c815d3bea65559ccaaa1e841d7f0fea938ce332b9c9c2035f75c2cd207a7",
+      "datos/sexta-ronda/e3b/extracciones.csv": "800ae67cdde53ba6520219cb6c6d835a82fbe392b5055867090372a3b8fc25d9"
+    }
+  },
+  "e3c": {
+    "fecha": "2026-12-03T16:21:50-05:00",
+    "sha256": {
+      "datos/sexta-ronda/protocolo.md": "06dea7cc74c51d1fe17066c796b1a64807eeec840fef81fbd3a19ffcd403a6bf",
+      "analisis/sexta_ronda/e3c_abc.py": "3e06d01658ca2a08a2dcca4b6a66a3a23a2f809f6d5b3cbd853b869fa1102287",
+      "analisis/sexta_ronda/e3_publico.py": "22d1913c742d58b9ede2f1b2364c3f9ec08e5d64a4b38fa75c05b2a642ecccdb"
+    }
+  },
+  "e3d": {
+    "fecha": "2026-12-03T16:30:06-05:00",
+    "sha256": {
+      "datos/sexta-ronda/protocolo.md": "e1e8af87b9a2ffb85b4375bcee508d29fc1b022f6de2acd8c780d92336870955",
+      "analisis/sexta_ronda/e3d_plazo60.py": "c3bff48dda309009d4fbe90db50b70fbf600997cac2303031b449472c83e4025",
+      "analisis/sexta_ronda/e3c_abc.py": "3e06d01658ca2a08a2dcca4b6a66a3a23a2f809f6d5b3cbd853b869fa1102287",
+      "analisis/sexta_ronda/e3_publico.py": "22d1913c742d58b9ede2f1b2364c3f9ec08e5d64a4b38fa75c05b2a642ecccdb"
+    }
+  },
+  "e3e": {
+    "fecha": "2026-12-03T17:54:02-05:00",
+    "sha256": {
+      "datos/sexta-ronda/protocolo.md": "860c548a217925d5643d8475af47e065b3666a909e62767f9987c64119acea4f",
+      "analisis/sexta_ronda/e3e_ablacion.py": "6ef51c28f7d9c42532eba532f1bd890953c26c9f04911d1eb141647f4653acda",
+      "analisis/piloto_selector/selector_ablacion.jl": "09037b2551fd9257d7203a027badcf02c93031bc167d74f05696c9cc60abe20c",
+      "analisis/sexta_ronda/e3_publico.py": "22d1913c742d58b9ede2f1b2364c3f9ec08e5d64a4b38fa75c05b2a642ecccdb"
+    }
+  },
+  "e4": {
+    "fecha": "2026-12-03T18:05:14-05:00",
+    "prueba": "16bit-BP-DT-LF-stuck-1 en D y R antes del lote; sus dos registros se conservan",
+    "sha256": {
+      "datos/sexta-ronda/protocolo.md": "c958bc4030d7ca2ee8ecaeb17294a47b584d8313ca3a112fba8c4b6a27d95b0b",
+      "analisis/sexta_ronda/e4_publico_optimizado.py": "196a1a3d9c3f5f0dc77648816878fedd8f98e232c68493d08e455674941a1ed0",
+      "analisis/sexta_ronda/e3_publico.py": "22d1913c742d58b9ede2f1b2364c3f9ec08e5d64a4b38fa75c05b2a642ecccdb",
+      "analisis/sexta_ronda/e3c_abc.py": "3e06d01658ca2a08a2dcca4b6a66a3a23a2f809f6d5b3cbd853b869fa1102287",
+      "analisis/sexta_ronda/e2_techo.py": "22f75faf51f875f1b29a48af1804b80d09d4a6916300428c6a9aa515b2896aeb"
+    }
+  }
+}

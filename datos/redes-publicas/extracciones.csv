@@ -1,0 +1,13 @@
+diseno,familia,sitio,original,mutacion,detectado,caso
+16bit-BP-DT-LF,stuck,n1476,n1476 AND inv966 a4,n1476 BUF zero,1,16bit-BP-DT-LF-stuck-1
+16bit-BP-DT-LF,stuck,n896,n896 AND inv889 inv772,n896 BUF zero,1,16bit-BP-DT-LF-stuck-2
+16bit-BP-DT-LF,stuck,n1085,n1085 AND inv1083 n1059,n1085 BUF zero,1,16bit-BP-DT-LF-stuck-3
+16bit-BP-DT-LF,rewire,n1854,n1854 AND n1097 a6,n1854 AND n1097 n1776,1,16bit-BP-DT-LF-rewire-1
+16bit-BP-DT-LF,rewire,n1000,n1000 AND inv998 inv32,n1000 AND inv998 n385,1,16bit-BP-DT-LF-rewire-2
+16bit-BP-DT-LF,rewire,n1226,n1226 AND inv1225 inv1224,n1226 AND inv1225 n1060,1,16bit-BP-DT-LF-rewire-3
+16bit-SP-DT-LF,stuck,n1004,n1004 AND b4 a10,n1004 BUF zero,1,16bit-SP-DT-LF-stuck-1
+16bit-SP-DT-LF,stuck,n1568,n1568 AND inv1566 n1541,n1568 BUF zero,1,16bit-SP-DT-LF-stuck-2
+16bit-SP-DT-LF,stuck,n1994,n1994 AND inv1975 inv1930,n1994 BUF zero,1,16bit-SP-DT-LF-stuck-3
+16bit-SP-DT-LF,rewire,n1605,n1605 AND b3 a14,n1605 AND b3 n708,1,16bit-SP-DT-LF-rewire-1
+16bit-SP-DT-LF,rewire,n1512,n1512 AND inv1450 inv1445,n1512 AND inv1450 n965,1,16bit-SP-DT-LF-rewire-2
+16bit-SP-DT-LF,rewire,n829,n829 AND inv827 n822,n829 AND inv827 n508,1,16bit-SP-DT-LF-rewire-3

@@ -1,0 +1,21 @@
+{
+ "fecha": "2026-12-23T00:39:38-05:00",
+ "prueba": [
+  "16bit-BP-DT-LF-stuck-1-D.json",
+  "16bit-BP-DT-LF-stuck-1-R.json",
+  "16bit-SP-DT-LF-rewire-2-D.json",
+  "16bit-SP-DT-LF-rewire-2-R.json"
+ ],
+ "sha256": {
+  "datos/revision-integracion/e6/protocolo.md": "d5d255eb397bd207fc50172c0b50587c515fb1eb768899816516b0cbfcce3cc1",
+  "analisis/revision_integracion/e6_controles.py": "d1b0ae8751bffc417e11dca739a9f1885db34887419a9c977a26e6a8a7cb59ba",
+  "analisis/revision_integracion/selector_orden.jl": "397a677c30d8b3df53aa667941a279b25293410e65d950175c6113a391a5d594",
+  "analisis/piloto_selector/selector.jl": "76ac54c47e53e54ce359f942a3637068787648129fc19ec9d479d23a9b1ead08",
+  "analisis/piloto_16b/sintesis.jl": "95e1efa4dd96653448eeb97bd7a63e30872c0b96cf5b8a70aceb2b0ccd51327b",
+  "datos/abc-eco/abc.rc": "bbb7cc9c0c7015baa7e83b92c48f7123a4984fc89360ea95b7f4e2087f37fbde",
+  "analisis/sexta_ronda/e2_techo.py": "22f75faf51f875f1b29a48af1804b80d09d4a6916300428c6a9aa515b2896aeb",
+  "analisis/sexta_ronda/e3_publico.py": "22d1913c742d58b9ede2f1b2364c3f9ec08e5d64a4b38fa75c05b2a642ecccdb",
+  "analisis/sexta_ronda/e3c_abc.py": "3e06d01658ca2a08a2dcca4b6a66a3a23a2f809f6d5b3cbd853b869fa1102287",
+  "analisis/sexta_ronda/e4_publico_optimizado.py": "196a1a3d9c3f5f0dc77648816878fedd8f98e232c68493d08e455674941a1ed0"
+ }
+}

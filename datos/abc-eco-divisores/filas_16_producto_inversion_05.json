@@ -1,0 +1,13 @@
+{
+ "caso": "filas_16_producto_inversion_05",
+ "adapter": 6,
+ "estado": "tiempo",
+ "segundos": 60.011,
+ "intentos": [
+  {
+   "site": "n0024",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "caso": "filas_16_producto_atasco_04",
+ "adapter": 6,
+ "estado": "tiempo",
+ "segundos": 60.06,
+ "intentos": [
+  {
+   "site": "n0025",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n0026",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  }
+ ]
+}

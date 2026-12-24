@@ -1,0 +1,76 @@
+{
+ "confirmatorio": {
+  "selector_20": {
+   "verificados": 99
+  },
+  "sin_ordenacion_20": {
+   "verificados": 70,
+   "selector_gana": 12,
+   "empata": 6,
+   "pierde": 0,
+   "p_signos_bilateral": 0.00048828125
+  },
+  "abc_20": {
+   "verificados": 74,
+   "selector_gana": 10,
+   "empata": 6,
+   "pierde": 2,
+   "p_signos_bilateral": 0.03857421875
+  },
+  "enumeracion_20": {
+   "verificados": 41,
+   "selector_gana": 18,
+   "empata": 0,
+   "pierde": 0,
+   "p_signos_bilateral": 7.62939453125e-06
+  },
+  "selector_60": {
+   "verificados": 102
+  },
+  "sin_ordenacion_60": {
+   "verificados": 93,
+   "selector_gana": 6,
+   "empata": 12,
+   "pierde": 0,
+   "p_signos_bilateral": 0.03125
+  },
+  "abc_60": {
+   "verificados": 89,
+   "selector_gana": 9,
+   "empata": 7,
+   "pierde": 2,
+   "p_signos_bilateral": 0.0654296875
+  },
+  "enumeracion_60": {
+   "verificados": 77,
+   "selector_gana": 13,
+   "empata": 5,
+   "pierde": 0,
+   "p_signos_bilateral": 0.000244140625
+  }
+ },
+ "optimizado": {
+  "D": {
+   "defectos": 120,
+   "con_nodo": 94,
+   "selector": 76,
+   "enumeracion": 51,
+   "abc": 0,
+   "disenos": 20,
+   "selector_gana": 15,
+   "empata": 5,
+   "pierde": 0
+  },
+  "R": {
+   "defectos": 120,
+   "con_nodo": 86,
+   "selector": 71,
+   "enumeracion": 46,
+   "abc": 0,
+   "disenos": 20,
+   "selector_gana": 15,
+   "empata": 5,
+   "pierde": 0
+  }
+ }
+}

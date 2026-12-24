@@ -1,0 +1,18 @@
+{
+ "caso": "wallace_16_final_sustitucion_05",
+ "adapter": 6,
+ "estado": "tiempo",
+ "segundos": 60.032,
+ "intentos": [
+  {
+   "site": "n1435",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n1436",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  }
+ ]
+}

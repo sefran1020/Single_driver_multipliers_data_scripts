@@ -1,0 +1,147 @@
+{
+ "a": {
+  "D": {
+   "n": 94,
+   "abc": 46,
+   "selector": 76,
+   "enumeracion": 51,
+   "finales": {
+    "tiempo_agotado": 48,
+    "verificado_por_referencia": 46
+   },
+   "selector_abc": {
+    "solo_primero": 32,
+    "solo_segundo": 2,
+    "p": 6.938353180885315e-08
+   },
+   "abc_enumeracion": {
+    "solo_primero": 12,
+    "solo_segundo": 17,
+    "p": 0.45825831964612007
+   },
+   "selector_abc_por_diseno": {
+    "gana": 16,
+    "empata": 2,
+    "pierde": 2,
+    "p": 0.001312255859375
+   }
+  },
+  "R": {
+   "n": 86,
+   "abc": 60,
+   "selector": 71,
+   "enumeracion": 46,
+   "finales": {
+    "tiempo_agotado": 26,
+    "verificado_por_referencia": 60
+   },
+   "selector_abc": {
+    "solo_primero": 16,
+    "solo_segundo": 5,
+    "p": 0.02660369873046875
+   },
+   "abc_enumeracion": {
+    "solo_primero": 26,
+    "solo_segundo": 12,
+    "p": 0.03355243967962451
+   },
+   "selector_abc_por_diseno": {
+    "gana": 10,
+    "empata": 7,
+    "pierde": 3,
+    "p": 0.09228515625
+   }
+  }
+ },
+ "b": {
+  "selector": {
+   "verificados": 108,
+   "posicion_original": 99,
+   "frente_a_original": {
+    "solo_primero": 9,
+    "solo_segundo": 0,
+    "p": 0.00390625
+   },
+   "en_alterado": 108
+  },
+  "enumeracion": {
+   "verificados": 44,
+   "posicion_original": 41,
+   "frente_a_original": {
+    "solo_primero": 6,
+    "solo_segundo": 3,
+    "p": 0.5078125
+   },
+   "en_alterado": 44
+  },
+  "abc": {
+   "verificados": 79,
+   "posicion_original": 74,
+   "frente_a_original": {
+    "solo_primero": 6,
+    "solo_segundo": 1,
+    "p": 0.125
+   },
+   "en_alterado": 79
+  },
+  "selector_enumeracion": {
+   "solo_primero": 64,
+   "solo_segundo": 0,
+   "p": 1.0842021724855044e-19
+  },
+  "selector_enumeracion_por_diseno": {
+   "gana": 18,
+   "empata": 0,
+   "pierde": 0,
+   "p": 7.62939453125e-06
+  },
+  "selector_abc": {
+   "solo_primero": 29,
+   "solo_segundo": 0,
+   "p": 3.725290298461914e-09
+  },
+  "selector_abc_por_diseno": {
+   "gana": 13,
+   "empata": 5,
+   "pierde": 0,
+   "p": 0.000244140625
+  },
+  "ventaja_se_mantiene": true
+ },
+ "c": {
+  "enumeracion": 41,
+  "poda": 70,
+  "ordenacion": 98,
+  "selector": 99,
+  "poda_primero": [
+   29,
+   29
+  ],
+  "ordenacion_primero": [
+   57,
+   1
+  ],
+  "interaccion": -28,
+  "selector_ordenacion": {
+   "solo_primero": 1,
+   "solo_segundo": 0,
+   "p": 1.0
+  },
+  "ordenacion_poda": {
+   "solo_primero": 28,
+   "solo_segundo": 0,
+   "p": 7.450580596923828e-09
+  },
+  "ordenacion_enumeracion": {
+   "solo_primero": 57,
+   "solo_segundo": 0,
+   "p": 1.3877787807814457e-17
+  },
+  "selector_ordenacion_por_diseno": {
+   "gana": 1,
+   "empata": 17,
+   "pierde": 0,
+   "p": 1.0
+  }
+ }
+}

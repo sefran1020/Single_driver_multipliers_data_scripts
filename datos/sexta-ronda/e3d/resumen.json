@@ -1,0 +1,16 @@
+{
+ "selector": 102,
+ "abc": 89,
+ "enumeracion": 77,
+ "selector_vs_abc": {
+  "solo_selector": 18,
+  "solo_otro": 5,
+  "p": 0.010622024536132812
+ },
+ "selector_vs_enumeracion": {
+  "solo_selector": 25,
+  "solo_otro": 0,
+  "p": 5.960464477539063e-08
+ },
+ "ninguno": 1
+}

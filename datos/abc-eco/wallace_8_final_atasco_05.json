@@ -1,0 +1,41 @@
+{
+ "caso": "wallace_8_final_atasco_05",
+ "adapter": 6,
+ "estado": "candidato_refutado",
+ "segundos": 1.058,
+ "intentos": [
+  {
+   "site": "n0334",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 2 divisors.  Time =     0.00 sec\nStarting cost = 2.\nMinimized support to 2 supp vars.  Time =     0.06 sec\nFinished enumerating 2 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.12 seconds.\nCompleted 50 iterations without improvement in 0.11 seconds.\nCompleted 50 iterations without improvement in 0.11 seconds.\nCompleted 50 iterations without improvement in 0.10 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 58  tfo = 15\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nPatch has 2 inputs: 0=n0230(w=1) 1=n0253(w=1) \nTotal weight = 2  Total runtime =     0.51 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nDisproved at least one output of the miter (zero-based number 12).\nNetworks are NOT EQUIVALENT.  Time =     0.00 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 58  tfo = 15\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nmodule patch ( t_0, n0230, n0253 );\n\n  output t_0;\n  input n0230, n0253;\n  or ( t_0, n0253, n0230 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "contraejemplo",
+    "motor": "replay",
+    "a": 17,
+    "b": 241,
+    "salida": 1,
+    "producto": 4097
+   }
+  },
+  {
+   "site": "n0335",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n0336",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 2 divisors.  Time =     0.00 sec\nStarting cost = 2.\nMinimized support to 2 supp vars.  Time =     0.04 sec\nFinished enumerating 1 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.11 seconds.\nCompleted 50 iterations without improvement in 0.09 seconds.\nCompleted 50 iterations without improvement in 0.09 seconds.\nCompleted 50 iterations without improvement in 0.09 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      2/      1  \u001b[1;36mand =       1\u001b[0m  \u001b[1;35mlev =    1\u001b[0m \u001b[1;35m(1.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 58  tfo = 14\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nPatch has 2 inputs: 0=n0230(w=1) 1=n0253(w=1) \nTotal weight = 2  Total runtime =     0.45 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nDisproved at least one output of the miter (zero-based number 12).\nNetworks are NOT EQUIVALENT.  Time =     0.00 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 2  out = 1 : pi_in = 0  po_out = 0 : tfi = 58  tfo = 14\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  0  inv =  0  two-input =   1\n\nmodule patch ( t_0, n0230, n0253 );\n\n  output t_0;\n  input n0230, n0253;\n  and ( t_0, n0253, n0230 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "contraejemplo",
+    "motor": "replay",
+    "a": 17,
+    "b": 241,
+    "salida": 1,
+    "producto": 4097
+   }
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.zip
+*.tar.gz
+figuras/
+# netlists rebuilt from RevSCA-2.0: do not publish
+sana.tsv
+datos/sexta-ronda/e3b/casos/
+datos/sexta-ronda/e3*/corridas/*.tsv

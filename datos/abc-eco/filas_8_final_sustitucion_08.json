@@ -1,0 +1,19 @@
+{
+ "caso": "filas_8_final_sustitucion_08",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 0.455,
+ "intentos": [
+  {
+   "site": "n0555",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 1 divisors.  Time =     0.00 sec\nStarting cost = 1.\nMinimized support to 1 supp vars.  Time =     0.00 sec\nFinished enumerating 1 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.10 seconds.\nCompleted 50 iterations without improvement in 0.09 seconds.\nCompleted 50 iterations without improvement in 0.09 seconds.\nCompleted 50 iterations without improvement in 0.09 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 1  out = 1 : pi_in = 0  po_out = 1 : tfi = 77  tfo = 2\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  1  inv =  0  two-input =   0\n\nPatch has 1 inputs: 0=n0475(w=1) \nTotal weight = 1  Total runtime =     0.40 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 1  out = 1 : pi_in = 0  po_out = 1 : tfi = 77  tfo = 2\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  1  inv =  0  two-input =   0\n\nmodule patch ( t_0, n0475 );\n\n  output t_0;\n  input n0475;\n  buf ( t_0, n0475 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "b6418b83e60502a6f1942753f82a8d19c108722696134cab1e403562437d3a95",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

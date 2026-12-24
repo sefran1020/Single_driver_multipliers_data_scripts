@@ -1,0 +1,23 @@
+{
+  "design": "16bit-SP-DT-LF",
+  "width": 16,
+  "reference": "647e1e0e3a6ade401d881d9d247e4949d299d99d51d949a40c2f32e9316d076e",
+  "site": "n33",
+  "a": 27665,
+  "b": 671,
+  "expected": 18563215,
+  "observed": 18563214,
+  "pac": {
+    "sano": {
+      "estado": "tiempo_agotado",
+      "fase": "amulet",
+      "seconds": 120.01393537799999,
+      "amulet_log": "et2] slicing based on xor\n[amulet2] remove single occurence gates\n[amulet2] removed 1111 single occurence gates\n[amulet2] insert l5704 after l5720\n[amulet2] insert l5642 after l5654\n[amulet2] insert l5542 after l5558\n[amulet2] insert l5432 after l5444\n[amulet2] insert l5296 after l5306\n[amulet2] insert l5144 after l5150\n[amulet2] insert l4942 after l4958\n[amulet2] insert l4736 after l4748\n[amulet2] insert l4504 after l4514\n[amulet2] insert l4256 after l4262\n[amulet2] insert l3970 after l3980\n[amulet2] insert l3674 after l3680\n[amulet2] insert l3352 after l3356\n[amulet2] insert l2646 after l2662\n[amulet2] insert l2304 after l2316\n[amulet2] insert l1984 after l1994\n[amulet2] insert l1696 after l1702\n[amulet2] insert l1418 after l1428\n[amulet2] insert l1178 after l1184\n[amulet2] insert l960 after l964\n[amulet2] insert l586 after l596\n[amulet2] insert l442 after l448\n[amulet2] insert l320 after l324\n[amulet2] insert l150 after l154\n[amulet2] moved 0 gates to smaller slices\n[amulet2] remove gates that are not assigned to slices\n[amulet2] removed 335 gates that are not assigned to slices\n[amulet2] \n[amulet2] \n[amulet2] started reducing\n[amulet2] reducing by slice 31\n[amulet2] reducing by slice 30\n[amulet2] reducing by slice 29\n[amulet2] reducing by slice 28\n[amulet2] reducing by slice 27\n[amulet2] reducing by slice 26\n[amulet2] reducing by slice 25\n[amulet2] reducing by slice 24\n[amulet2] reducing by slice 23\nc\nc caught signal 'SIGTERM'(15)\nc\nc\nc raising signal 'SIGTERM'(15) again\n"
+    }
+  },
+  "cec": {
+    "sano": "ABC command line: \"cec sano.v sano.v\".\n\nNetworks are equivalent after structural hashing.  Time =     0.00 sec\n",
+    "restaurado": "ABC command line: \"cec sano.v restaurado.v\".\n\nNetworks are equivalent after structural hashing.  Time =     0.00 sec\n",
+    "defectuoso": "ABC command line: \"cec sano.v defectuoso.v\".\n\nNetworks are NOT EQUIVALENT.  Time =     0.01 sec\nVerification failed for at least 1 outputs:  p0\nOutput p0: Value in Network1 = 1. Value in Network2 = 0.\nInput pattern:  a0=1 b0=1\n"
+  }
+}

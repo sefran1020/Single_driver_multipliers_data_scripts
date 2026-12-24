@@ -1,0 +1,38 @@
+{
+ "caso": "wallace_16_final_reconexion_04",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 2.256,
+ "intentos": [
+  {
+   "site": "n1353",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\nWarning: The network does not have internal nodes.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.18 seconds.\nCompleted 50 iterations without improvement in 0.15 seconds.\nCompleted 50 iterations without improvement in 0.19 seconds.\nCompleted 50 iterations without improvement in 0.16 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1\nAdded   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nPatch has 0 inputs: \nTotal weight = 0  Total runtime =     0.71 sec\n\nFinished dumping resulting file \"out.v\".\n\nout.v (line 1520): Cannot find an actual net for the formal net  when instantiating network patch in box p0.\nReading network from file has failed.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1\n// Added   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nmodule patch ( t_0 );\n\n  output t_0;\n  input;\n  buf ( t_0,  1'b0 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "contraejemplo",
+    "motor": "replay",
+    "a": 65535,
+    "b": 1,
+    "salida": 66559,
+    "producto": 65535
+   }
+  },
+  {
+   "site": "n1354",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nECO does not exist.\nComputation did not succeed.\n\n",
+   "code": 0
+  },
+  {
+   "site": "n1355",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.02 sec\nFound one feasible set of 20 divisors.  Time =     0.11 sec\nStarting cost = 20.\nIter    3:  Next cost =     1.  Updating best solution.\nMinimized support to 1 supp vars.  Time =     0.30 sec\nFinished enumerating 1 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.02 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.20 seconds.\nCompleted 50 iterations without improvement in 0.17 seconds.\nCompleted 50 iterations without improvement in 0.20 seconds.\nCompleted 50 iterations without improvement in 0.17 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 1  out = 1 : pi_in = 0  po_out = 0 : tfi = 250  tfo = 89\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  1  inv =  0  two-input =   0\n\nPatch has 1 inputs: 1386=n1354(w=1) \nTotal weight = 1  Total runtime =     1.24 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 1  out = 1 : pi_in = 0  po_out = 0 : tfi = 250  tfo = 89\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  1  inv =  0  two-input =   0\n\nmodule patch ( t_0, n1354 );\n\n  output t_0;\n  input n1354;\n  buf ( t_0, n1354 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "9c2bd236b5347bd1f6cccf8f9afca80ff6612cf8e3b490ea451d4f5c6fe7c305",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

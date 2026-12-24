@@ -1,0 +1,22 @@
+[
+  {
+    "caso": "filas_16_reduccion_inversion_04",
+    "propuesta": 3,
+    "sha256": "55902c0d3037ad958817dd2525bdf5cfd1cea74a652aa54b543541c694a0c4d6",
+    "fija_sha256": "55a16412dce432ace3ae9f4bb07ef1f76bb17ac261558b0abe0c5b9ad5a93498",
+    "a": 21709,
+    "b": 32248,
+    "salida": 700137368,
+    "producto": 700071832
+  },
+  {
+    "caso": "filas_16_reduccion_reconexion_02",
+    "propuesta": 2,
+    "sha256": "f2dce555301296529533d9bfc9ccd4ea8e7793540fec54113f224382f6a1512b",
+    "fija_sha256": "90c71cb9a4df7d6cc32d0ab3ef5a65733ba85f9b1a8f6f30516b5b636768546f",
+    "a": 21709,
+    "b": 32248,
+    "salida": 700104600,
+    "producto": 700071832
+  }
+]

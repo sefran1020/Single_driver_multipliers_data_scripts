@@ -1,0 +1,115 @@
+{
+  "sha_cierre": "3db6885b77bc4fcf7d3f91da15a9f1083dde36cc2c4cd37710fac95dbf62bf85",
+  "fuentes": {
+    "analisis/campana/congelar.py": "1c730cc443c1dc55381589705fafd812745f4302a19214587c0a94a7ff6f40bb",
+    "analisis/campana/control.py": "abcd448bdf85d5cb974de230b3bdbcce072ab2146d2eb157da2d93d1dfa2f215",
+    "analisis/campana/corrida.py": "d929744c646da5129ad91df7d9a7ce8c2d4bd46d40bd89365f0fb6bc0e6c01f5",
+    "analisis/campana/reparar.jl": "7dbe2cd58a0b52e55d89b424bd557716e6fb1130d7652965648edb67cde6c652",
+    "analisis/campana/verificador.py": "42e38598c88ce9208b33dbdd0557cca8e1fe4d2fb05b8b813b0468cc3bbabf5c",
+    "analisis/piloto_16b/sintesis.jl": "95e1efa4dd96653448eeb97bd7a63e30872c0b96cf5b8a70aceb2b0ccd51327b",
+    "analisis/piloto_16b/exportar.py": "4f2d6f4914205667efc5408aa68082e442508ec3cbb1d2bde15f025c61028dc9",
+    "analisis/piloto_16b/redes.py": "cc0ca34ec011b100640fa44cc6398a8502d21dc0c441cc4dc8201e6ed6396c36",
+    "analisis/piloto_16b/formal.py": "58a9be48f1c5d03183d04e6215526c8cd30f6d9ac4c92142b911ab352f1ebd6e",
+    "analisis/piloto_ampliado/ampliar.py": "aedd713796f0e53829a24ec5a3e21ddff51be6548508e1f6a833385ecc8f980a",
+    "analisis/piloto/ejecutar.py": "abba444c76eb0bb8aed6f64f4ce8623b721f74532f0874ef47d10c8ca4dd5c74"
+  },
+  "entorno": {
+    "CPU": "Intel Core i7-13620H",
+    "WSL_CPU": 16,
+    "WSL_MemTotal_KiB": 57587844,
+    "distribucion": "Ubuntu 24.04",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "python": "3.12.3",
+    "julia": "1.12.4",
+    "z3": "5.4.1",
+    "psutil": "7.2.2",
+    "AMulet2": "35e21b46e45ca76b4f9987bd0a11532a17f5446d",
+    "Pacheck2": "3bcaa1a5c57255087d0535d25be0c4a801fed827"
+  },
+  "controles": [
+    {
+      "caso": "filas_8_producto_sustitucion",
+      "politica": "fija",
+      "estado": "certificado",
+      "segundos": 2.987,
+      "rss_pico_muestreado_bytes": 451301376,
+      "muestras": 58,
+      "codigo_salida": 0,
+      "parche_sha256": "337d71ae3a07bff0766ee8346fece276f782dd107e3886d209747c42f69a5053"
+    },
+    {
+      "caso": "filas_8_producto_sustitucion",
+      "politica": "guiada",
+      "estado": "certificado",
+      "segundos": 2.549,
+      "rss_pico_muestreado_bytes": 444723200,
+      "muestras": 50,
+      "codigo_salida": 0,
+      "parche_sha256": "337d71ae3a07bff0766ee8346fece276f782dd107e3886d209747c42f69a5053"
+    },
+    {
+      "caso": "filas_8_producto_sustitucion",
+      "politica": "pares",
+      "estado": "certificado",
+      "segundos": 2.574,
+      "rss_pico_muestreado_bytes": 453783552,
+      "muestras": 50,
+      "codigo_salida": 0,
+      "parche_sha256": "337d71ae3a07bff0766ee8346fece276f782dd107e3886d209747c42f69a5053"
+    },
+    {
+      "caso": "filas_8_producto_sustitucion",
+      "politica": "soporte_fijo",
+      "estado": "busqueda_agotada",
+      "segundos": 2.019,
+      "rss_pico_muestreado_bytes": 432656384,
+      "muestras": 39,
+      "codigo_salida": 0,
+      "parche_sha256": ""
+    },
+    {
+      "caso": "wallace_final_sustitucion",
+      "politica": "fija",
+      "estado": "certificado",
+      "segundos": 2.869,
+      "rss_pico_muestreado_bytes": 441126912,
+      "muestras": 56,
+      "codigo_salida": 0,
+      "parche_sha256": "6c78a4a2f6477c2d7e7d03aff9f7f6d3f551c94b63c67dbae234ff5ef545dad2"
+    },
+    {
+      "caso": "wallace_final_sustitucion",
+      "politica": "guiada",
+      "estado": "certificado",
+      "segundos": 2.501,
+      "rss_pico_muestreado_bytes": 440844288,
+      "muestras": 49,
+      "codigo_salida": 0,
+      "parche_sha256": "6c78a4a2f6477c2d7e7d03aff9f7f6d3f551c94b63c67dbae234ff5ef545dad2"
+    },
+    {
+      "caso": "wallace_final_sustitucion",
+      "politica": "pares",
+      "estado": "certificado",
+      "segundos": 2.406,
+      "rss_pico_muestreado_bytes": 441102336,
+      "muestras": 47,
+      "codigo_salida": 0,
+      "parche_sha256": "6c78a4a2f6477c2d7e7d03aff9f7f6d3f551c94b63c67dbae234ff5ef545dad2"
+    },
+    {
+      "caso": "wallace_final_sustitucion",
+      "politica": "soporte_fijo",
+      "estado": "busqueda_agotada",
+      "segundos": 2.034,
+      "rss_pico_muestreado_bytes": 434593792,
+      "muestras": 40,
+      "codigo_salida": 0,
+      "parche_sha256": ""
+    }
+  ],
+  "limites_activados": [
+    "tiempo_agotado",
+    "memoria_agotada"
+  ]
+}

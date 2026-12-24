@@ -1,0 +1,22 @@
+{
+ "caso": "filas_16_final_reconexion_02",
+ "adapter": 6,
+ "estado": "tiempo",
+ "segundos": 60.064,
+ "intentos": [
+  {
+   "site": "n2594",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 30 divisors.  Time =     0.00 sec\nStarting cost = 30.\nIter    0:  Next cost =     0.  Updating best solution.\nExceeded 256 words.\nMinimized support to 0 supp vars.  Time =     0.70 sec\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\nWarning: The network does not have internal nodes.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.14 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1\nAdded   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nPatch has 0 inputs: \nTotal weight = 0  Total runtime =     1.24 sec\n\nFinished dumping resulting file \"out.v\".\n\nout.v (line 2710): Cannot find an actual net for the formal net  when instantiating network patch in box p0.\nReading network from file has failed.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1\n// Added   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nmodule patch ( t_0 );\n\n  output t_0;\n  input;\n  buf ( t_0,  1'b0 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "contraejemplo",
+    "motor": "replay",
+    "a": 0,
+    "b": 65535,
+    "salida": 1048576,
+    "producto": 0
+   }
+  }
+ ]
+}

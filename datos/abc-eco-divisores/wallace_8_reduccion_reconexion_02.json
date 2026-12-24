@@ -1,0 +1,19 @@
+{
+ "caso": "wallace_8_reduccion_reconexion_02",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 1.161,
+ "intentos": [
+  {
+   "site": "n0248",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 14 divisors.  Time =     0.01 sec\nStarting cost = 14.\nIter    2:  Next cost =    10.  Updating best solution.\nIter    6:  Next cost =     3.  Updating best solution.\nMinimized support to 3 supp vars.  Time =     0.43 sec\nFinished enumerating 2 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.01 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.16 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.16 seconds.\nCompleted 50 iterations without improvement in 0.17 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      3/      1  \u001b[1;36mand =       3\u001b[0m  \u001b[1;35mlev =    2\u001b[0m \u001b[1;35m(2.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 3  out = 1 : pi_in = 0  po_out = 0 : tfi = 58  tfo = 23\nAdded   : gate =   4 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   3\n\nPatch has 3 inputs: 199=n0183(w=1) 239=n0223(w=1) 260=n0244(w=1) \nTotal weight = 3  Total runtime =     1.11 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 3  out = 1 : pi_in = 0  po_out = 0 : tfi = 58  tfo = 23\n// Added   : gate =   4 : c0 = 0  c1 = 0  buf =  0  inv =  1  two-input =   3\n\nmodule patch ( t_0, n0183, n0223, n0244 );\n\n  output t_0;\n  input n0183, n0223, n0244;\n  wire ww1, ww2, ww3;\n\n  not ( ww1, n0244 );\n  and ( ww2, ww1, n0183 );\n  and ( ww3, n0244, n0223 );\n  or ( t_0, ww3, ww2 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "4cf7b0170b7839013fe8b29914f394f6b0b5bbd2fb98af1993c068ca056dad28",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}

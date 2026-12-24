@@ -1,0 +1,33 @@
+{
+ "caso": "filas_16_reduccion_reconexion_05",
+ "adapter": 6,
+ "estado": "equivalente",
+ "segundos": 6.862,
+ "intentos": [
+  {
+   "site": "n1251",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 1283 divisors.  Time =     0.33 sec\nStarting cost = 1283.\nIter    0:  Next cost =     0.  Updating best solution.\nExceeded 256 words.\nMinimized support to 0 supp vars.  Time =     5.34 sec\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.00 sec\nWarning: The network does not have internal nodes.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.12 seconds.\nCompleted 50 iterations without improvement in 0.12 seconds.\nCompleted 50 iterations without improvement in 0.11 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      0/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1059\nAdded   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nPatch has 0 inputs: \nTotal weight = 0  Total runtime =     6.17 sec\n\nFinished dumping resulting file \"out.v\".\n\nout.v (line 2710): Cannot find an actual net for the formal net  when instantiating network patch in box p0.\nReading network from file has failed.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 0  out = 1 : pi_in = 0  po_out = 0 : tfi = 0  tfo = 1059\n// Added   : gate =   1 : c0 = 1  c1 = 0  buf =  0  inv =  0  two-input =   0\n\nmodule patch ( t_0 );\n\n  output t_0;\n  input;\n  buf ( t_0,  1'b0 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "contraejemplo",
+    "motor": "replay",
+    "a": 65535,
+    "b": 0,
+    "salida": 128,
+    "producto": 0
+   }
+  },
+  {
+   "site": "n1252",
+   "log": "ABC command line: \"runeco F.v G.v weights.txt\".\n\n\nConsidering target 0 (out of 1)...\nProved that the problem has a solution.  Time =     0.00 sec\nFound one feasible set of 16 divisors.  Time =     0.03 sec\nStarting cost = 16.\nIter    1:  Next cost =     1.  Updating best solution.\nMinimized support to 1 supp vars.  Time =     0.15 sec\nFinished enumerating 1 cubes.\nTar00: \u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nThe ECO solution was verified successfully.  Time =     0.01 sec\n\u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\nCompleted 50 iterations without improvement in 0.12 seconds.\nCompleted 50 iterations without improvement in 0.14 seconds.\nCompleted 50 iterations without improvement in 0.13 seconds.\nCompleted 50 iterations without improvement in 0.12 seconds.\n\u001b[1;37mtop     \u001b[0m : i/o =      1/      1  \u001b[1;36mand =       0\u001b[0m  \u001b[1;35mlev =    0\u001b[0m \u001b[1;35m(0.00)\u001b[0m  mem = 0.00 MB\n\nPatch   : in = 1  out = 1 : pi_in = 0  po_out = 0 : tfi = 253  tfo = 978\nAdded   : gate =   1 : c0 = 0  c1 = 0  buf =  1  inv =  0  two-input =   0\n\nPatch has 1 inputs: 1283=n1251(w=1) \nTotal weight = 1  Total runtime =     0.73 sec\n\nFinished dumping resulting file \"out.v\".\n\nHierarchy reader flattened 1 instances of logic boxes and left 0 black boxes.\nNetworks are equivalent.  Time =     0.01 sec\n\n",
+   "code": 0,
+   "patch": "// Patch   : in = 1  out = 1 : pi_in = 0  po_out = 0 : tfi = 253  tfo = 978\n// Added   : gate =   1 : c0 = 0  c1 = 0  buf =  1  inv =  0  two-input =   0\n\nmodule patch ( t_0, n1251 );\n\n  output t_0;\n  input n1251;\n  buf ( t_0, n1251 );\n\nendmodule\n\n",
+   "check": {
+    "estado": "certificado",
+    "sha256": "e80dd9167d0255a2a4ae18846bb4ea5b173b7fbcf7d01afa73ffdbe081a4394f",
+    "motor": "AMulet2+Pacheck2"
+   }
+  }
+ ]
+}
